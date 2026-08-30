@@ -1,0 +1,282 @@
+{
+  "lessonId": "alg-g10-lesson-04",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "වීජීය භාග",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "වීජීය භාග",
+      "content": "අසමාන හර සහිත වීජීය භාග සරල කිරීම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණ",
+      "learningObjectives": [
+        "අසමාන හර සහිත වීජීය භාග සරල කිරීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "වීජීය භාග",
+      "content": "භාගයක ලවයේ, හරයේ හෝ ලවය සහ හරය දෙකේම වීජීය ප්‍රකාශන තිබිය හැක.",
+      "examples": [
+        "x/4",
+        "(2x + 1)/(x + 3)",
+        "x²/(1 + 6y)",
+        "(x² + x + 1)/(x³ - 3x)"
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "review",
+      "subtopicId": "review",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය",
+      "instruction": "මීට පෙර ඉගෙන ගත් වීජීය භාග එකතු කිරීමේ සහ අඩු කිරීමේ ක්‍රම භාවිත කර පහත භාග සරල කරන්න.",
+      "questions": [
+        "(i) x/3 + x/3",
+        "(ii) (x + 1)/5 + (2x + 3)/3",
+        "(iii) x/3 + x/2 + x/4",
+        "(iv) (x + 3)/3 + (x + 3)/6",
+        "(v) 2/a + 3/a - 1/a",
+        "(vi) 5/(x + 2) - (3x + 1)/(x + 2)"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "section",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "අසමාන වීජීය පද සහිත හර වල භාග සරල කිරීම",
+      "content": "හරයේ ඇති වීජීය පද අසමාන වූ විට පළමුව පොදු හරයක් සොයාගෙන, සමාන භාග බවට පරිවර්තනය කර පසුව සරල කරයි."
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "concept",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "පොදු හරයක් අවශ්‍ය වන්නේ ඇයි?",
+      "content": "2/x + 3/(2x) හි හර x සහ 2x අසමාන බැවින් කෙළින්ම එකතු කළ නොහැක. පොදු හරය 2x වේ."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "worked_example",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "වැඩ කළ උදාහරණය: 2/x + 3/(2x)",
+      "question": "2/x + 3/(2x) සරල කරන්න.",
+      "steps": [
+        "හර x සහ 2x වේ.",
+        "පොදු හරය 2x වේ.",
+        "2/x = (2 × 2)/(x × 2) = 4/(2x).",
+        "එබැවින් 2/x + 3/(2x) = 4/(2x) + 3/(2x).",
+        "ලවයන් එකතු කරන්න: 4 + 3 = 7."
+      ],
+      "answer": "7/(2x)"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "උදාහරණය 1",
+      "question": "5/(3a) - 3/(4a) සරල කරන්න.",
+      "steps": [
+        "පොදු හරය 12a වේ.",
+        "5/(3a) = 20/(12a).",
+        "3/(4a) = 9/(12a).",
+        "ලවයන් අඩු කරන්න."
+      ],
+      "answer": "11/(12a)"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "උදාහරණය 2",
+      "question": "2/(3x) + 5/(4y²) සරල කරන්න.",
+      "steps": [
+        "පොදු හරය 12xy² භාවිත කරන්න.",
+        "2/(3x) = 8y²/(12xy²).",
+        "5/(4y²) = 15x/(12xy²).",
+        "ලවයන් එකතු කරන්න."
+      ],
+      "answer": "(8y² + 15x)/(12xy²)"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "උදාහරණය 3",
+      "question": "3b/(4a) + 2a/(3b) + a/(2b) සරල කරන්න.",
+      "steps": [
+        "පොදු හරය 12ab² භාවිත කරන්න.",
+        "සෑම භාගයක්ම පොදු හරයට පරිවර්තනය කරන්න.",
+        "සමාන ලවයන් 9b³, 8a²b සහ 6a²b වේ.",
+        "ලවයන් එකතු කරන්න."
+      ],
+      "answer": "(9b³ + 14a²b)/(12ab²)"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "practice",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "අභ්‍යාසය 13.1",
+      "instruction": "Simplify the following algebraic fractions.",
+      "questions": [
+        "a. 3/x + 1/(3x)",
+        "b. 7/(4a) - 1/(2a)",
+        "c. 3/(5m) + 5/(4m²)",
+        "d. 1/p + 1/q",
+        "e. 7/(3x) - 5/(4x)",
+        "f. 3/(2a) + 2/a - 1/(3a)",
+        "g. 4/(3x) - 3/(4x) + 4/(2x)",
+        "h. 5/m + n/(3m)",
+        "i. a/b - b/a",
+        "j. 1/(4a²) + 3/(5a)",
+        "k. 3m/(2n) - 4/(5m)",
+        "l. 3/(2a²) - 5/(4b) + 4b/3"
+      ]
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "section",
+      "subtopicId": "unequal-binomial-expressions-in-denominators",
+      "title": "අසමාන ද්විපද ප්‍රකාශන සහිත හර වල වීජීය භාග සරල කිරීම",
+      "content": "මීට පෙර කළ ආකාරයටම හරයේ ඇති වීජීය ප්‍රකාශනවල LCM සොයා, පොදු හරයක් ඇති සමාන භාග බවට පරිවර්තනය කර සරල කරයි."
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "concept",
+      "subtopicId": "unequal-binomial-expressions-in-denominators",
+      "title": "උදාහරණය 1: 1/(p + 1) + 1/(p + 5)",
+      "steps": [
+        "(p + 1) සහ (p + 5) හි LCM එක (p + 1)(p + 5) වේ.",
+        "භාග දෙකම පොදු හරයට පරිවර්තනය කරන්න.",
+        "ලවයන්: (p + 5) + (p + 1).",
+        "එය 2p + 6 ලෙස සරල කරන්න.",
+        "ලවය සාධක කරන්න."
+      ],
+      "answer": "2(p + 3)/[(p + 1)(p + 5)]"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "unequal-binomial-expressions-in-denominators",
+      "title": "උදාහරණය 2: 4/(x + 3) - 3/(x + 4)",
+      "steps": [
+        "(x + 3) සහ (x + 4) හි LCM එක (x + 3)(x + 4) වේ.",
+        "භාග දෙකම පොදු හරයට පරිවර්තනය කරන්න.",
+        "4(x + 4) - 3(x + 3) = 4x + 16 - 3x - 9.",
+        "ලවය සරල කරන්න."
+      ],
+      "answer": "(x + 7)/[(x + 3)(x + 4)]"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "factorising-quadratic-denominators",
+      "title": "හරයේ වර්ගජ ප්‍රකාශන ඇති විට",
+      "content": "හරයේ වර්ගජ ප්‍රකාශන තිබේ නම් ඒවා පළමුව සාධක ආකාරයට ලියා පසුව හරවල LCM සොයාගත යුතුය."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "factorising-quadratic-denominators",
+      "title": "උදාහරණය 3",
+      "question": "1/(x + 2) + 1/(x² - 3x - 10) සරල කරන්න.",
+      "steps": [
+        "x² - 3x - 10 = (x - 5)(x + 2) ලෙස සාධක කරන්න.",
+        "LCM එක (x + 2)(x - 5) වේ.",
+        "1/(x + 2) = (x - 5)/[(x + 2)(x - 5)].",
+        "දෙවන භාගය එකතු කරන්න.",
+        "x - 5 + 1 = x - 4."
+      ],
+      "answer": "(x - 4)/[(x + 2)(x - 5)]"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "factorising-quadratic-denominators",
+      "title": "උදාහරණය 4",
+      "question": "1/(x - 1) + 3/(x + 1) - 2/(x² - 1) සරල කරන්න.",
+      "steps": [
+        "x² - 1 = (x - 1)(x + 1) ලෙස සාධක කරන්න.",
+        "පොදු හරය (x - 1)(x + 1) භාවිත කරන්න.",
+        "ලවයන්: (x + 1) + 3(x - 1) - 2.",
+        "ලවය 4x - 4 ලෙස සරල කරන්න.",
+        "4(x - 1) සාධක කර පොදු සාධකය ඉවත් කරන්න."
+      ],
+      "answer": "4/(x + 1)"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "practice",
+      "subtopicId": "unequal-binomial-expressions-in-denominators",
+      "title": "අභ්‍යාසය 13.2 (A)",
+      "instruction": "පහත වීජීය භාග සරල කරන්න.",
+      "questions": [
+        "a. 1/a + 2/(a + 2)",
+        "b. 5/x + 3/(x + 1)",
+        "c. 1/(x + 1) + 2/(x + 3)",
+        "d. 5 + 2/(x + 3)",
+        "e. 5/(4x + 1) - 1/[3(2x + 1)]",
+        "f. 8/(x + 5) - 3/(5 - x)",
+        "g. 2/(x + 5) + 3/(x - 2) + 1/x",
+        "h. 2/(1 - x) - 3/(5 - x)",
+        "i. 3/[2(y - 2)] + 2/[3(y - 2)]",
+        "j. 1/(m - 3) - 2/(2m - 1)",
+        "k. 3/(x - 6) - 2/(2x - 5)",
+        "l. 4/[3(x + 1)] - 2/[5(x - 1)]"
+      ]
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "practice",
+      "subtopicId": "factorising-quadratic-denominators",
+      "title": "අභ්‍යාසය 13.2 (B)",
+      "instruction": "පහත වීජීය භාග සරල කරන්න. අවශ්‍ය විට හරයේ වර්ගජ ප්‍රකාශන සාධක කරන්න.",
+      "questions": [
+        "a. (x + 3)/(x² - 1) + 1/(x + 1)",
+        "b. (t - 1)/(t + 1) + 1/(t² - 1)",
+        "c. 1/(x + 1) + 1/(x + 1)² + 1/(x² - 1)",
+        "d. 1/(a - 3) + 1/(a² - a - 6)",
+        "e. 1/(x + 3) + 1/(x² + x - 6)",
+        "f. 3/(x² + x - 2) - 1/(x² - x - 6)",
+        "g. 4/(p² + p - 6) - 2/(p² + 5p + 6)",
+        "h. 1/(x² + 4x + 4) - 1/[(x - 2)(x + 2)]",
+        "i. 3/(a² + 5a + 6) + 1/(a² + 4a + 3)",
+        "j. 1/(2a + 1) + 1/(a² + 3a + 2)"
+      ]
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "common_mistakes",
+      "title": "සාමාන්‍ය වැරදි",
+      "mistakes": [
+        "පොදු හරයක් සෑදීමට පෙර ලවයන් එකතු කිරීම හෝ අඩු කිරීම.",
+        "වීජීය හර සඳහා වැරදි LCM එකක් භාවිත කිරීම.",
+        "LCM සෙවීමට පෙර වර්ගජ හරය සාධක කිරීමට අමතක කිරීම.",
+        "වීජීය ලවයක් අඩු කරන විට වරහන් නැති කර දැමීම.",
+        "අවසාන භාගයේ පොදු සාධක ඉවත් කර සරල නොකිරීම."
+      ]
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "summary",
+      "title": "පාඩම් සාරාංශය",
+      "points": [
+        "වීජීය භාගවල ලවයේ, හරයේ හෝ දෙකේම වීජීය ප්‍රකාශන තිබිය හැක.",
+        "අසමාන වීජීය පද සහිත හර ඇති විට පළමුව පොදු හරයක් සොයන්න.",
+        "අසමාන ද්විපද හර සඳහා වීජීය සාධක මත LCM සොයන්න.",
+        "හරයේ වර්ගජ ප්‍රකාශන තිබේ නම් ඒවා පළමුව සාධක කරන්න.",
+        "පොදු හරයට පරිවර්තනය කළ පසු ලවයන් එකතු හෝ අඩු කර සරල කරන්න.",
+        "අවසාන වීජීය භාගය හැකි තරම් සරල ආකාරයට ලබා දෙන්න."
+      ]
+    }
+  ]
+}

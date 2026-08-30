@@ -1,0 +1,426 @@
+{
+  "lessonId": "alg-g10-lesson-01",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Binomial Expressions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Binomial Expressions",
+      "content": "Multiplying two binomial expressions and expanding the square of a binomial expression."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Multiply two binomial expressions.",
+        "Expand the square of a binomial expression."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "review",
+      "title": "Review Exercise",
+      "content": "Recall the facts learned earlier about simplifying algebraic expressions.",
+      "questions": [
+        "Simplify: 2 × 3a",
+        "Simplify: 4 × (-2x)",
+        "Simplify: (-3) × 2x",
+        "Simplify: 2x × 3y",
+        "Simplify: 3a × (-5b)",
+        "Simplify: (-2m) × 4n",
+        "Simplify: (-4p) × (-2q)",
+        "Simplify: 3x × 5x",
+        "Simplify: (-5a) × 3a"
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "review",
+      "title": "Review: Expanding Algebraic Expressions",
+      "questions": [
+        "2(x + 1)",
+        "3(b + 3)",
+        "4(y - 2)",
+        "-3(a + 2)",
+        "-2(x - 2)",
+        "x(2x + 3)",
+        "2y(y + 1)",
+        "-2x(4x + 1)",
+        "2(a - b - 3c)",
+        "-3b(a - b)"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "review",
+      "title": "Review: Expand and Simplify",
+      "questions": [
+        "x(x + 2) + 2(x + 1)",
+        "y(y + 3) + 3(y - 2)",
+        "x(x + 1) - 3(x - 1)",
+        "m(m - 3n) - n(m - 3n)",
+        "(x + 5)(x + 8)",
+        "(7 + a)(3 + a)",
+        "(x - 5)(x + 8)",
+        "(x + 5)(x - 8)",
+        "(2 + m)(3 - m)",
+        "(x - 5)(x - 8)"
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "section",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Product of Two Binomial Expressions",
+      "content": "A binomial expression is an expression of the form ax + by, containing two terms. In this lesson, the product of two binomial expressions is expanded and simplified."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "concept",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Meaning of the Product",
+      "content": "When multiplying two binomial expressions, each term in one binomial must be multiplied by each term in the other binomial."
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example 1: (3x + 2)(2x + 3)",
+      "question": "Expand and simplify (3x + 2)(2x + 3).",
+      "steps": [
+        "(3x + 2)(2x + 3) = 3x(2x + 3) + 2(2x + 3)",
+        "= 6x² + 9x + 4x + 6",
+        "= 6x² + 13x + 6"
+      ],
+      "answer": "6x² + 13x + 6"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "concept",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Area Verification",
+      "content": "The product (3x + 2)(2x + 3) can also be verified using the areas of four smaller rectangles: 6x², 4x, 9x and 6. Their sum is 6x² + 13x + 6."
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example 2: (3x - 2)(2x + 5)",
+      "steps": [
+        "3x(2x + 5) - 2(2x + 5)",
+        "= 6x² + 15x - 4x - 10",
+        "= 6x² + 11x - 10"
+      ],
+      "answer": "6x² + 11x - 10"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example 3: (2x + y)(x + 3y)",
+      "steps": [
+        "2x(x + 3y) + y(x + 3y)",
+        "= 2x² + 6xy + xy + 3y²",
+        "= 2x² + 7xy + 3y²"
+      ],
+      "answer": "2x² + 7xy + 3y²"
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example 4: (3x + 2y)(3x - 2y)",
+      "steps": [
+        "3x(3x - 2y) + 2y(3x - 2y)",
+        "= 9x² - 6xy + 6xy - 4y²",
+        "= 9x² - 4y²"
+      ],
+      "answer": "9x² - 4y²"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example 5: (5a - 2b)(2a - 3b)",
+      "steps": [
+        "5a(2a - 3b) - 2b(2a - 3b)",
+        "= 10a² - 15ab - 4ab + 6b²",
+        "= 10a² - 19ab + 6b²"
+      ],
+      "answer": "10a² - 19ab + 6b²"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example 6: (a + b)(1/3 a - 1/4 b)",
+      "steps": [
+        "a(1/3 a - 1/4 b) + b(1/3 a - 1/4 b)",
+        "= 1/3 a² - 1/4 ab + 1/3 ab - 1/4 b²",
+        "= 1/3 a² + 1/12 ab - 1/4 b²"
+      ],
+      "answer": "1/3 a² + 1/12 ab - 1/4 b²"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "practice",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Exercise 4.1: Product of Binomial Expressions",
+      "questions": [
+        "(x + 2)(x + 2)",
+        "(x - 3)(x - 3)",
+        "(2x + 3)(x + 2)",
+        "(2p - 5)(p - 3)",
+        "(3x - 1)(3x + 1)",
+        "(-3x + 2)(2x - 3y)",
+        "(2a + b)(3a + 2b)",
+        "(3x - 5y)(4x + 3y)",
+        "(7 - 7k - 5l)(3k + 4l)",
+        "(4m - 3n)(4m - 3n)",
+        "(5x - 2y)(5x - 2y)",
+        "(1/2 x + y)(2x + 3y)",
+        "(1/3 p + 1/2 q)(2/3 p - 3/4 q)",
+        "(3x + 4y)(5a + 3b)"
+      ]
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example Application: Rectangular Field",
+      "question": "A rectangular field has length (2a + 7)m and breadth (2a - 3)m. Determine the area of the field in terms of a.",
+      "steps": [
+        "Area = length × breadth.",
+        "Area = (2a + 7)(2a - 3).",
+        "Expand the product.",
+        "4a² + 8a - 21."
+      ],
+      "answer": "4a² + 8a - 21 m²"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example Application: Flower Beds",
+      "question": "A square-shaped flower bed has side x. A rectangular flower bed has length 3 m more than the square and breadth 2 m less. Express its area in terms of x.",
+      "steps": [
+        "Length of the rectangular bed = x + 3.",
+        "Breadth = x - 2.",
+        "Area = (x + 3)(x - 2).",
+        "Expand and simplify."
+      ],
+      "answer": "x² + x - 6"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "product-of-two-binomial-expressions",
+      "title": "Example Application: Fruit Cost",
+      "question": "A child buys a mandarins at x rupees each and three times as many apples. An apple costs twice the price of a mandarin. Write the cost of the apples in terms of a and x.",
+      "steps": [
+        "Number of apples = 3a.",
+        "Price of one apple = 2x.",
+        "Cost of apples = 3a × 2x."
+      ],
+      "answer": "6ax"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "section",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Square of a Binomial Expression",
+      "content": "When the two binomial expressions being multiplied are equal, their product is the square of the binomial expression. For example, (x + 2)(x + 2) = (x + 2)²."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "concept",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Square of a Sum",
+      "content": "(a + b)² = (a + b)(a + b) = a² + 2ab + b²."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "concept",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Square of a Difference",
+      "content": "(a - b)² = (a - b)(a - b) = a² - 2ab + b²."
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "concept",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Important Formulae",
+      "formulas": [
+        "(a + b)² = a² + 2ab + b²",
+        "(a - b)² = a² - 2ab + b²"
+      ],
+      "content": "The square of the first term, twice the product of the first and second terms, and the square of the second term form the expansion."
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 1: (x + 2)²",
+      "steps": [
+        "(x + 2)² = (x + 2)(x + 2)",
+        "= x² + 2x + 2x + 4",
+        "= x² + 4x + 4"
+      ],
+      "answer": "x² + 4x + 4"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 2: (x + 3)²",
+      "steps": [
+        "(x + 3)² = x² + 2 × x × 3 + 3²",
+        "= x² + 6x + 9"
+      ],
+      "answer": "x² + 6x + 9"
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 3: (y - 2)²",
+      "steps": [
+        "(y - 2)² = y² - 2 × y × 2 + 2²",
+        "= y² - 4y + 4"
+      ],
+      "answer": "y² - 4y + 4"
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 4: (3x + 5y)²",
+      "steps": [
+        "(3x + 5y)² = (3x)² + 2(3x)(5y) + (5y)²",
+        "= 9x² + 30xy + 25y²"
+      ],
+      "answer": "9x² + 30xy + 25y²"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 5: (3a - 2b)²",
+      "steps": [
+        "(3a - 2b)² = (3a)² - 2(3a)(2b) + (2b)²",
+        "= 9a² - 12ab + 4b²"
+      ],
+      "answer": "9a² - 12ab + 4b²"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 6: (-y + 5)²",
+      "steps": [
+        "(-y + 5)² = (-y)² - 2(y)(5) + 5²",
+        "= y² - 10y + 25"
+      ],
+      "answer": "y² - 10y + 25"
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 7: (-2x - 3y)²",
+      "steps": [
+        "(-2x - 3y)² = (-2x)² + 2(-2x)(3y) + (3y)²",
+        "= 4x² + 12xy + 9y²"
+      ],
+      "answer": "4x² + 12xy + 9y²"
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 8: 105²",
+      "steps": [
+        "105² = (100 + 5)²",
+        "= 100² + 2 × 100 × 5 + 5²",
+        "= 10000 + 1000 + 25"
+      ],
+      "answer": "11025"
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 9: 99²",
+      "steps": [
+        "99² = (100 - 1)²",
+        "= 100² - 2 × 100 × 1 + 1²",
+        "= 10000 - 200 + 1"
+      ],
+      "answer": "9801"
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Example 10: Verify by Substitution",
+      "question": "Verify (x + y)² = x² + 2xy + y² for x = 5 and y = 2.",
+      "steps": [
+        "L.H.S. = (5 + 2)² = 7² = 49.",
+        "R.H.S. = 5² + 2(5)(2) + 2² = 25 + 20 + 4 = 49.",
+        "Therefore L.H.S. = R.H.S."
+      ],
+      "answer": "The identity is verified."
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "practice",
+      "subtopicId": "square-of-binomial-expression",
+      "title": "Exercise 4.2: Match the Expression and Expansion",
+      "questions": [
+        "(x + 5)²",
+        "(x - 5)²",
+        "(2x + 5)²",
+        "(2x + y)²",
+        "(-2x + 5)²",
+        "(x - 2y)²",
+        "(-2x + y)²",
+        "(2x + 3y)²",
+        "(2x - 3y)²",
+        "(-2y - x)²"
+      ],
+      "instruction": "Match each square of a binomial expression in Column A with its corresponding expansion in Column B."
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Multiplying only the first terms and forgetting the cross-products.",
+        "Forgetting the sign of the middle term in (a - b)².",
+        "Writing (a + b)² = a² + b² and omitting 2ab.",
+        "Not simplifying like terms after expanding.",
+        "Using the wrong formula for a square of a binomial."
+      ]
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "To multiply two binomials, multiply each term in one bracket by each term in the other.",
+        "The product of two equal binomials is the square of a binomial.",
+        "(a + b)² = a² + 2ab + b².",
+        "(a - b)² = a² - 2ab + b².",
+        "The formulae can also be used to calculate numerical squares efficiently.",
+        "Identities can be verified by substituting suitable values."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "lessonId": "alg-g10-lesson-02",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonNumber": 2,
+  "title": "Factors of Quadratic Expressions",
+  "languages": [
+    "en",
+    "si"
+  ],
+  "availableLanguages": {
+    "en": true,
+    "si": true
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "lessonId": "alg-g8-lesson-02",
+  "grade": 8,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "සමීකරණ",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "සමීකරණ",
+      "content": "සරල රේඛීය සමීකරණ ගොඩනැගීම සහ විසඳීම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණු",
+      "learningObjectives": [
+        "ax + b = c ආකාරයේ සරල සමීකරණ ගොඩනැගීම.",
+        "එක් වරහන් යුගලයක් සහිත සමීකරණ ගොඩනැගීම.",
+        "සරල රේඛීය සමීකරණ විසඳීම.",
+        "එක් වරහන් යුගලයක් සහිත සමීකරණ විසඳීම.",
+        "ලැබුණු විසඳුම ආදේශ කර නිවැරදි බව පරීක්ෂා කිරීම.",
+        "දෛනික ගැටලු සඳහා සරල සමීකරණ භාවිත කිරීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "meaning-of-equation",
+      "title": "සමීකරණයක් යනු කුමක්ද?",
+      "content": "සමීකරණයක් යනු ගණිත ප්‍රකාශන දෙකක් සමාන බව පෙන්වන ප්‍රකාශයකි. = සංකේතයෙන් දෙපසම එකම අගයක් ඇති බව පෙන්වයි."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "example",
+      "subtopicId": "meaning-of-equation",
+      "title": "Example 1: x + 5 = 8",
+      "question": "x + 5 = 8 හි නොදන්නා අගය සහ සම්බන්ධතාවය හඳුනා ගන්න.",
+      "steps": [
+        "x යනු නොදන්නා අගයයි.",
+        "වම් පස x + 5 වේ.",
+        "සමීකරණය අනුව x + 5 හි අගය 8 ට සමාන විය යුතුය."
+      ],
+      "answer": "The equation is satisfied when x makes both sides equal."
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "concept",
+      "subtopicId": "constructing-equations",
+      "title": "ax + b = c ආකාරයේ සමීකරණ ගොඩනැගීම",
+      "content": "නොදන්නා අගයක ගුණිතයක් ස්ථාවර අගයක් සමඟ එකතු හෝ අඩු කර දන්නා අගයකට සමාන කළ විට ax + b = c ආකාරයේ සමීකරණයක් ලැබේ."
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "example",
+      "subtopicId": "constructing-equations",
+      "title": "Example 2: Multiplication and Addition",
+      "question": "x සංඛ්‍යාව 5 න් ගුණ කර 3ක් එකතු කළ විට 18 ලැබේ. සමීකරණය ගොඩනගන්න.",
+      "steps": [
+        "x න් 5 ගුණය 5x වේ.",
+        "එයට 3ක් එකතු කළ විට 5x + 3 වේ.",
+        "ප්‍රතිඵලය 18 වේ."
+      ],
+      "answer": "5x + 3 = 18"
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "constructing-equations",
+      "title": "Example 3: Multiplication and Subtraction",
+      "question": "x සංඛ්‍යාවක තුන් ගුණයෙන් 4ක් අඩු කළ විට 11 ලැබේ. සමීකරණය ගොඩනගන්න.",
+      "steps": [
+        "x හි තුන් ගුණය 3x වේ.",
+        "4ක් අඩු කළ විට 3x - 4 වේ.",
+        "එය 11 ට සමාන වේ."
+      ],
+      "answer": "3x - 4 = 11"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "concept",
+      "subtopicId": "solving-linear-equations",
+      "title": "සමීකරණයක් විසඳීම",
+      "content": "සමීකරණය සත්‍ය කරන නොදන්නා අගය එහි විසඳුමයි. නොදන්නා අගය වෙන් කිරීමට ප්‍රතිලෝම ගණිත ක්‍රියා භාවිත කළ හැක."
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "solving-linear-equations",
+      "title": "Example 4: x + 5 = 8",
+      "question": "x + 5 = 8 විසඳන්න.",
+      "steps": [
+        "දෙපසින් 5 අඩු කරන්න.",
+        "x = 8 - 5."
+      ],
+      "answer": "x = 3"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "solving-linear-equations",
+      "title": "Example 5: 5x + 3 = 18",
+      "question": "5x + 3 = 18 විසඳන්න.",
+      "steps": [
+        "දෙපසින් 3 අඩු කරන්න: 5x = 15.",
+        "දෙපසම 5 න් බෙදන්න."
+      ],
+      "answer": "x = 3"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "solving-linear-equations",
+      "title": "Example 6: 3x - 4 = 11",
+      "question": "3x - 4 = 11 විසඳන්න.",
+      "steps": [
+        "දෙපසට 4 එකතු කරන්න: 3x = 15.",
+        "දෙපසම 3 න් බෙදන්න."
+      ],
+      "answer": "x = 5"
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "practice",
+      "subtopicId": "solving-linear-equations",
+      "title": "අභ්‍යාසය: විසඳන්න",
+      "questions": [
+        "x + 7 = 12",
+        "4x + 2 = 18",
+        "6x - 5 = 25",
+        "2x + 9 = 19"
+      ]
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "concept",
+      "subtopicId": "parentheses-in-equations",
+      "title": "වරහන් සහිත සමීකරණ",
+      "content": "සමීකරණයක එක් වරහන් යුගලයක් තිබිය හැක. පළමුව පිටත සංඛ්‍යාව වරහන් ඇතුළත සෑම පදයකටම ගුණ කර වරහන් ඉවත් කරයි."
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "parentheses-in-equations",
+      "title": "Example 7: 2(x + 3) = 14",
+      "question": "2(x + 3) = 14 විසඳන්න.",
+      "steps": [
+        "දෙපසම 2 න් බෙදන්න: x + 3 = 7.",
+        "දෙපසින් 3 අඩු කරන්න."
+      ],
+      "answer": "x = 4"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "example",
+      "subtopicId": "parentheses-in-equations",
+      "title": "Example 8: 3(x - 2) = 15",
+      "question": "3(x - 2) = 15 විසඳන්න.",
+      "steps": [
+        "දෙපසම 3 න් බෙදන්න: x - 2 = 5.",
+        "දෙපසට 2 එකතු කරන්න."
+      ],
+      "answer": "x = 7"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "parentheses-in-equations",
+      "title": "Example 9: 2(x + 4) + 3 = 15",
+      "question": "2(x + 4) + 3 = 15 විසඳන්න.",
+      "steps": [
+        "3 අඩු කරන්න: 2(x + 4) = 12.",
+        "2 න් බෙදන්න: x + 4 = 6.",
+        "4 අඩු කරන්න."
+      ],
+      "answer": "x = 2"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "concept",
+      "subtopicId": "checking-solutions",
+      "title": "විසඳුම පරීක්ෂා කිරීම",
+      "content": "ලැබුණු නොදන්නා අගය මුල් සමීකරණයට ආදේශ කර දෙපස අගයන් සමානදැයි පරීක්ෂා කර විසඳුම නිවැරදිද බලන්න."
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "checking-solutions",
+      "title": "Example 10: Check x = 3",
+      "question": "5x + 3 = 18 හි x = 3 විසඳුම පරීක්ෂා කරන්න.",
+      "steps": [
+        "x = 3 ආදේශ කරන්න.",
+        "වම් පස = 5(3) + 3 = 18.",
+        "දකුණු පස = 18.",
+        "දෙපස සමාන වේ."
+      ],
+      "answer": "x = 3 is correct."
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "concept",
+      "subtopicId": "word-problems",
+      "title": "ගැටලු විසඳීමට සමීකරණ භාවිත කිරීම",
+      "content": "වචන ගැටලුවකදී නොදන්නා අගය හඳුනාගෙන, සම්බන්ධතාවය වීජීය ප්‍රකාශනයක් ලෙස ලියා, පසුව සමීකරණය විසඳිය හැක."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "word-problems",
+      "title": "Example 11: Consecutive Number Idea",
+      "question": "සංඛ්‍යාවකට 7ක් එකතු කළ විට 20 ලැබේ. සංඛ්‍යාව සොයන්න.",
+      "steps": [
+        "නොදන්නා සංඛ්‍යාව x ලෙස ගන්න.",
+        "x + 7 = 20 ලෙස සමීකරණය ලියන්න.",
+        "දෙපසින් 7 අඩු කරන්න."
+      ],
+      "answer": "x = 13"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "word-problems",
+      "title": "Example 12: Age Problem",
+      "question": "යම් පුද්ගලයෙකුගේ වයසට 5ක් එකතු කළ විට 17 වේ. වයස සොයන්න.",
+      "steps": [
+        "වයස x ලෙස ගන්න.",
+        "x + 5 = 17 ලෙස ලියන්න.",
+        "5 අඩු කරන්න."
+      ],
+      "answer": "x = 12"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "word-problems",
+      "title": "Example 13: Cost Problem",
+      "question": "එක සමාන භාණ්ඩ 3ක මුළු මිල රු. 24කි. එක් භාණ්ඩයක මිල සොයන්න.",
+      "steps": [
+        "එක් භාණ්ඩයක මිල x ලෙස ගන්න.",
+        "3x = 24 ලෙස ලියන්න.",
+        "3 න් බෙදන්න."
+      ],
+      "answer": "x = 8"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "word-problems",
+      "title": "Example 14: Rectangle Perimeter",
+      "question": "දිග x cm සහ පළල 3 cm වන සෘජුකෝණාස්‍රයක පරිමිතිය 18 cm නම් x සොයන්න.",
+      "steps": [
+        "පරිමිතිය = 2(දිග + පළල).",
+        "2(x + 3) = 18 ලෙස ලියන්න.",
+        "2 න් බෙදා 3 අඩු කරන්න."
+      ],
+      "answer": "x = 6"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "practice",
+      "subtopicId": "word-problems",
+      "title": "අභ්‍යාසය: ගැටලු සඳහා සමීකරණ",
+      "questions": [
+        "A number plus 9 is 16.",
+        "Four times a number is 28.",
+        "Twice a number plus 3 is 15.",
+        "A rectangle with width 4 cm has perimeter 20 cm. Find its length."
+      ]
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "common_mistakes",
+      "title": "සාමාන්‍ය වැරදි",
+      "mistakes": [
+        "සමීකරණයේ එක් පැත්තක් පමණක් වෙනස් කිරීම.",
+        "ප්‍රතිලෝම ගණිත ක්‍රියාව වැරදි ලෙස භාවිත කිරීම.",
+        "වරහන් වැරදි ලෙස ඉවත් කිරීම.",
+        "අවසාන විසඳුම පරීක්ෂා නොකිරීම.",
+        "වචන ගැටලුවට නොගැලපෙන සමීකරණයක් ලිවීම."
+      ]
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "summary",
+      "title": "පාඩම් සාරාංශය",
+      "points": [
+        "සමීකරණයක් ප්‍රකාශන දෙකක් සමාන බව පෙන්වයි.",
+        "සරල සමීකරණ ax + b = c ආකාරයට ලිවිය හැක.",
+        "නොදන්නා අගය වෙන් කිරීමට ප්‍රතිලෝම ක්‍රියා භාවිත කරයි.",
+        "වරහන් ඇති විට ඒවා පරෙස්සමින් ඉවත් කළ යුතුය.",
+        "ආදේශ කර විසඳුම පරීක්ෂා කළ යුතුය.",
+        "වචන ගැටලු සමීකරණ බවට පරිවර්තනය කර විසඳිය හැක."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "lessonId": "alg-g10-lesson-03",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonNumber": 3,
+  "title": "Least Common Multiple of Algebraic Expressions",
+  "languages": [
+    "en",
+    "si"
+  ],
+  "availableLanguages": {
+    "en": true,
+    "si": true
+  }
+}

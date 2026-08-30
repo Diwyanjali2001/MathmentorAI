@@ -1,0 +1,288 @@
+{
+  "lessonId": "alg-g10-lesson-03",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Least Common Multiple of Algebraic Expressions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Least Common Multiple of Algebraic Expressions",
+      "content": "Finding the least common multiple (LCM) of numbers, algebraic terms and algebraic expressions."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objective",
+      "learningObjectives": [
+        "Find the least common multiple of several algebraic expressions."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "lcm-of-numbers",
+      "title": "Finding the Least Common Multiple of Numbers",
+      "content": "The least common multiple (LCM) of several whole numbers is the smallest number which is divisible by all those numbers."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "example",
+      "subtopicId": "lcm-of-numbers",
+      "title": "Example: LCM of 6, 8 and 12",
+      "steps": [
+        "6 = 2 × 3 = 2¹ × 3¹",
+        "8 = 2 × 2 × 2 = 2³",
+        "12 = 2 × 2 × 3 = 2² × 3",
+        "The distinct prime factors are 2 and 3.",
+        "Take the greatest power of each: 2³ and 3¹.",
+        "LCM = 2³ × 3 = 24."
+      ],
+      "answer": "24"
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "concept",
+      "subtopicId": "lcm-of-numbers",
+      "title": "Steps for Finding the LCM of Numbers",
+      "points": [
+        "Write each number as a product of its prime factors.",
+        "From all factors, select the greatest power of each prime number.",
+        "Multiply all these powers together to obtain the required LCM."
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-numbers",
+      "title": "Review Exercise",
+      "questions": [
+        "Find the LCM of 12, 18 and 24.",
+        "Find the LCM of 6, 10 and 15.",
+        "Find the LCM of 20, 30 and 60.",
+        "Find the LCM of 8, 12 and 24.",
+        "Find the LCM of 24, 36 and 48."
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-numbers",
+      "title": "Application Problems",
+      "questions": [
+        "Three ice-cream vans arrive every 3 days, 6 days and 8 days respectively. If they arrive together on a certain day, after how many days will they arrive together again?",
+        "Three people visit Galle Face every 3, 6 and 8 days respectively. If they meet on Sunday 8 December 2013, after how many days will they meet again?",
+        "When a number is divided by 5, 6 and 7, a remainder of 1 is obtained. Find the smallest such number."
+      ]
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "section",
+      "subtopicId": "lcm-of-algebraic-terms",
+      "title": "12.1 Finding the Least Common Multiple of Algebraic Terms",
+      "content": "The LCM of several algebraic terms is obtained by considering the distinct numerical and algebraic factors and taking the greatest power of each factor."
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "lcm-of-algebraic-terms",
+      "title": "Example: LCM of 4a², 6ab and 8b",
+      "steps": [
+        "4a² = 2² × a²",
+        "6ab = 2 × 3 × a × b",
+        "8b = 2³ × b",
+        "Distinct factors are 2, 3, a and b.",
+        "Greatest powers are 2³, 3¹, a² and b¹.",
+        "LCM = 2³ × 3 × a² × b."
+      ],
+      "answer": "24a²b"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "concept",
+      "subtopicId": "lcm-of-algebraic-terms",
+      "title": "Rule for Algebraic Terms",
+      "content": "The least common multiple is obtained by taking the product of the largest powers of all the distinct factors of the given algebraic terms."
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-algebraic-terms",
+      "title": "Exercise 12.1",
+      "questions": [
+        "Find the LCM of xy and xy².",
+        "Find the LCM of a²b and ab².",
+        "Find the LCM of 6, 3a, 8b.",
+        "Find the LCM of 2a, 8x, 10x².",
+        "Find the LCM of 4m, 8mn, 12m².",
+        "Find the LCM of 6p, 4pq, 12pq².",
+        "Find the LCM of 4, 6x²y, 8x²y.",
+        "Find the LCM of m²n, nm, nm².",
+        "Find the LCM of ab, 4a²b, 8a²b².",
+        "Find the LCM of 5xy, 10x²y, 2xy²."
+      ]
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "section",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "12.2 Finding the Least Common Multiple of Algebraic Expressions Which Include Binomial Expressions",
+      "content": "To find the LCM of algebraic expressions that include binomial expressions, first factorise the expressions and then use the greatest power of each distinct factor."
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "Example: LCM of 2x + 4 and 3x - 9",
+      "steps": [
+        "2x + 4 = 2(x + 2)",
+        "3x - 9 = 3(x - 3)",
+        "Distinct factors are 2, 3, (x + 2) and (x - 3).",
+        "Each factor occurs to power 1.",
+        "LCM = 2 × 3 × (x + 2)(x - 3)."
+      ],
+      "answer": "6(x + 2)(x - 3)"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "Example 1: 15x², 20(x + 1), 10(x + 1)²",
+      "steps": [
+        "15x² = 3 × 5 × x²",
+        "20(x + 1) = 2² × 5 × (x + 1)",
+        "10(x + 1)² = 2 × 5 × (x + 1)²",
+        "Distinct factors are 2, 3, 5, x and (x + 1).",
+        "Take the greatest power of each factor."
+      ],
+      "answer": "60x²(x + 1)²"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "example",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "Example 2: (b - a), 2(a - b), 4a²(a - b)²",
+      "steps": [
+        "b - a = -(a - b)",
+        "2(a - b) = 2 × (a - b)",
+        "4a²(a - b)² = 2² × a² × (a - b)²",
+        "The distinct factors are 2, (-1), a and (a - b).",
+        "Use the greatest powers of these factors."
+      ],
+      "answer": "-4a²(a - b)²"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "note",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "Important Sign Note",
+      "content": "Although a - b = -(b - a), we have (a - b)² = (b - a)². This can simplify the process of finding the LCM."
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "Exercise 12.2",
+      "questions": [
+        "Find the LCM of 3x + 6 and 2x - 4.",
+        "Find the LCM of 2a + 8 and 3a + 12.",
+        "Find the LCM of p - 4 and 8 - 2p.",
+        "Find the LCM of 8(x + 5)² and 20(x + 5)².",
+        "Find the LCM of 3x, 15(x + 1), 9(x - 1).",
+        "Find the LCM of a², 2(a - b), (b - a).",
+        "Find the LCM of 3x, 2x + 3, (x - 2).",
+        "Find the LCM of 3(x - 2), 5(x - 3), 9(x - 3)².",
+        "Find the LCM of (t - 1), (1 - t)².",
+        "Find the LCM of 2a - 4, 12(a - 2)², 8(a + 2)(2 - a)²."
+      ]
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "section",
+      "subtopicId": "lcm-of-algebraic-expressions-further",
+      "title": "12.3 Finding the Least Common Multiple of Algebraic Expressions Described Further",
+      "content": "The LCM method can be extended by first factorising expressions such as differences of two squares and trinomial quadratic expressions."
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "section",
+      "subtopicId": "lcm-difference-of-two-squares",
+      "title": "When There is a Difference of Two Squares",
+      "content": "Factor the difference of two squares first, then identify the distinct factors and take the greatest power of each."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "lcm-difference-of-two-squares",
+      "title": "Example 1: 2x - 6, 4x(x - 3)² and 6(x² - 9)",
+      "steps": [
+        "2x - 6 = 2(x - 3)",
+        "4x(x - 3)² = 2² × x × (x - 3)²",
+        "6(x² - 9) = 2 × 3 × (x - 3)(x + 3)",
+        "Distinct factors are 2, 3, x, (x - 3) and (x + 3).",
+        "Take their greatest powers."
+      ],
+      "answer": "12x(x + 3)(x - 3)²"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "section",
+      "subtopicId": "lcm-quadratic-trinomials",
+      "title": "When There are Trinomial Quadratic Expressions",
+      "content": "Factorise the quadratic trinomial expressions first, then form the LCM from the distinct factors and their greatest powers."
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "lcm-quadratic-trinomials",
+      "title": "Example 2: 3(x + 2)², x² + 5x + 6, 2x² + 7x + 3",
+      "steps": [
+        "3(x + 2)² remains as 3(x + 2)².",
+        "x² + 5x + 6 = (x + 2)(x + 3).",
+        "2x² + 7x + 3 = (x + 3)(2x + 1).",
+        "Distinct factors are 3, (x + 2), (x + 3) and (2x + 1).",
+        "Take the greatest powers of each factor."
+      ],
+      "answer": "3(x + 3)(2x + 1)(x + 2)²"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-algebraic-expressions-further",
+      "title": "Practice: Finding LCMs After Factorising",
+      "questions": [
+        "Find the LCM of expressions involving a difference of two squares.",
+        "Find the LCM of expressions involving factorised quadratic trinomials.",
+        "First factorise every expression, then identify distinct factors and greatest powers."
+      ]
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Choosing a lower power when a higher power of the same factor occurs.",
+        "Forgetting to factorise binomial or quadratic expressions before finding the LCM.",
+        "Treating (a - b) and (b - a) as completely different without considering the factor -1.",
+        "Missing a distinct factor from one of the given expressions.",
+        "Not taking the greatest power of a repeated factor."
+      ]
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "For numbers, express each number as a product of prime factors and select the greatest power of each prime.",
+        "For algebraic terms, do the same with numerical and algebraic factors.",
+        "For algebraic expressions, factorise first.",
+        "The LCM is the product of the greatest powers of all distinct factors.",
+        "Differences of two squares and quadratic trinomials should be factorised before forming the LCM."
+      ]
+    }
+  ]
+}

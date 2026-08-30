@@ -1,0 +1,90 @@
+{
+  "grade": 9,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessons": [
+    {
+      "lessonId": "alg-g9-lesson-01",
+      "lessonTitle": "Algebraic Expressions",
+      "order": 1,
+      "subtopics": [
+        {
+          "id": "substitution",
+          "name": "Substitution",
+          "order": 1
+        },
+        {
+          "id": "product-of-binomial-expressions",
+          "name": "Product of Two Binomial Expressions",
+          "order": 2
+        },
+        {
+          "id": "verifying-expansion-using-area",
+          "name": "Verifying Expansion Using Areas",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "lessonId": "alg-g9-lesson-02",
+      "lessonTitle": "Factors of Algebraic Expressions",
+      "order": 2,
+      "subtopics": [
+        {
+          "id": "common-factors",
+          "name": "Common Factors",
+          "order": 1
+        },
+        {
+          "id": "four-term-factorisation",
+          "name": "Factorising Algebraic Expressions with Four Terms",
+          "order": 2
+        },
+        {
+          "id": "quadratic-trinomial-factorisation",
+          "name": "Factorising Quadratic Expressions of the Form x² + bx + c",
+          "order": 3
+        },
+        {
+          "id": "difference-of-two-squares",
+          "name": "Factorising a Difference of Two Squares",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "lessonId": "alg-g9-lesson-03",
+      "lessonTitle": "Algebraic Fractions",
+      "order": 3,
+      "subtopics": [
+        {
+          "id": "identifying-algebraic-fractions",
+          "name": "Identifying Algebraic Fractions",
+          "order": 1
+        },
+        {
+          "id": "adding-subtracting-integral-equal-denominators",
+          "name": "Adding and Subtracting Algebraic Fractions with Equal Integral Denominators",
+          "order": 2
+        },
+        {
+          "id": "adding-subtracting-integral-unequal-denominators",
+          "name": "Adding and Subtracting Algebraic Fractions with Unequal Integral Denominators",
+          "order": 3
+        },
+        {
+          "id": "adding-subtracting-equal-algebraic-denominators",
+          "name": "Adding and Subtracting Algebraic Fractions with Equal Algebraic Denominators",
+          "order": 4
+        },
+        {
+          "id": "adding-subtracting-unequal-algebraic-denominators",
+          "name": "Adding and Subtracting Algebraic Fractions with Unequal Algebraic Denominators",
+          "order": 5
+        }
+      ]
+    }
+  ]
+}

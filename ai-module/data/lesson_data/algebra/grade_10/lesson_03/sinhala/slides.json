@@ -1,0 +1,288 @@
+{
+  "lessonId": "alg-g10-lesson-03",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "වීජීය ප්‍රකාශනවල ලඝු පොදු ගුණාකාරය",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "වීජීය ප්‍රකාශනවල ලඝු පොදු ගුණාකාරය",
+      "content": "සංඛ්‍යා, වීජීය පද සහ වීජීය ප්‍රකාශනවල ලඝු පොදු ගුණාකාරය (LCM) සෙවීම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණ",
+      "learningObjectives": [
+        "වීජීය ප්‍රකාශන කිහිපයක ලඝු පොදු ගුණාකාරය සෙවීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "lcm-of-numbers",
+      "title": "සංඛ්‍යාවල ලඝු පොදු ගුණාකාරය සෙවීම",
+      "content": "පූර්ණ සංඛ්‍යා කිහිපයක LCM යනු එම සියලු සංඛ්‍යාවලින් බෙදෙන කුඩාම සංඛ්‍යාවයි."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "example",
+      "subtopicId": "lcm-of-numbers",
+      "title": "උදාහරණය: 6, 8 සහ 12 හි LCM",
+      "steps": [
+        "6 = 2 × 3 = 2¹ × 3¹",
+        "8 = 2 × 2 × 2 = 2³",
+        "12 = 2 × 2 × 3 = 2² × 3",
+        "වෙනස් ප්‍රාථමික සාධක 2 සහ 3 වේ.",
+        "විශාලතම ඝාතයන් 2³ සහ 3¹ ගන්න.",
+        "LCM = 2³ × 3 = 24."
+      ],
+      "answer": "24"
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "concept",
+      "subtopicId": "lcm-of-numbers",
+      "title": "සංඛ්‍යාවල LCM සෙවීමේ පියවර",
+      "points": [
+        "සෑම සංඛ්‍යාවක්ම එහි ප්‍රාථමික සාධකවල ගුණිතයක් ලෙස ලියන්න.",
+        "සියලු සාධක අතරින් එක් එක් ප්‍රාථමික සංඛ්‍යාවේ විශාලතම ඝාතය තෝරන්න.",
+        "එම ඝාත සියල්ල ගුණ කර LCM ලබා ගන්න."
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-numbers",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය",
+      "questions": [
+        "12, 18 සහ 24 හි LCM සොයන්න.",
+        "6, 10 සහ 15 හි LCM සොයන්න.",
+        "20, 30 සහ 60 හි LCM සොයන්න.",
+        "8, 12 සහ 24 හි LCM සොයන්න.",
+        "24, 36 සහ 48 හි LCM සොයන්න."
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-numbers",
+      "title": "යෙදුම් ගැටලු",
+      "questions": [
+        "අයිස්ක්‍රීම් වෑන් තුනක් දින 3, 6 සහ 8කට වරක් පැමිණේ. එකම දිනක පැමිණි විට නැවත එකට පැමිණෙන්නේ දින කීයකින්ද?",
+        "පුද්ගලයන් තිදෙනෙකු දින 3, 6 සහ 8කට වරක් Galle Face වෙත පැමිණේ. එකට හමුවූ පසු නැවත හමුවන්නේ දින කීයකින්ද?",
+        "සංඛ්‍යාවක් 5, 6 සහ 7 න් බෙදූ විට ඉතිරි 1 වේ. එවැනි කුඩාම සංඛ්‍යාව සොයන්න."
+      ]
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "section",
+      "subtopicId": "lcm-of-algebraic-terms",
+      "title": "12.1 වීජීය පදවල ලඝු පොදු ගුණාකාරය සෙවීම",
+      "content": "වීජීය පද කිහිපයක LCM සෙවීමේදී විවිධ සංඛ්‍යාත්මක සහ වීජීය සාධක සලකා, එක් එක් සාධකයේ විශාලතම ඝාතය ගනී."
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "lcm-of-algebraic-terms",
+      "title": "උදාහරණය: 4a², 6ab සහ 8b හි LCM",
+      "steps": [
+        "4a² = 2² × a²",
+        "6ab = 2 × 3 × a × b",
+        "8b = 2³ × b",
+        "වෙනස් සාධක 2, 3, a සහ b වේ.",
+        "විශාලතම ඝාතයන් 2³, 3¹, a² සහ b¹ වේ.",
+        "LCM = 2³ × 3 × a² × b."
+      ],
+      "answer": "24a²b"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "concept",
+      "subtopicId": "lcm-of-algebraic-terms",
+      "title": "වීජීය පද සඳහා LCM නියමය",
+      "content": "දී ඇති වීජීය පදවල ඇති සියලුම වෙනස් සාධකවල විශාලතම ඝාතයන්ගේ ගුණිතය ලබා ගැනීමෙන් LCM සොයා ගනී."
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-algebraic-terms",
+      "title": "අභ්‍යාසය 12.1",
+      "questions": [
+        "Find the LCM of xy and xy².",
+        "Find the LCM of a²b and ab².",
+        "Find the LCM of 6, 3a, 8b.",
+        "Find the LCM of 2a, 8x, 10x².",
+        "Find the LCM of 4m, 8mn, 12m².",
+        "Find the LCM of 6p, 4pq, 12pq².",
+        "Find the LCM of 4, 6x²y, 8x²y.",
+        "Find the LCM of m²n, nm, nm².",
+        "Find the LCM of ab, 4a²b, 8a²b².",
+        "Find the LCM of 5xy, 10x²y, 2xy²."
+      ]
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "section",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "12.2 ද්විපද ප්‍රකාශන ඇතුළත් වීජීය ප්‍රකාශනවල LCM",
+      "content": "ද්විපද ප්‍රකාශන අඩංගු වීජීය ප්‍රකාශනවල LCM සෙවීමට පළමුව ප්‍රකාශන සාධක කර, එක් එක් වෙනස් සාධකයේ විශාලතම ඝාතය ගනී."
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "උදාහරණය: 2x + 4 සහ 3x - 9 හි LCM",
+      "steps": [
+        "2x + 4 = 2(x + 2)",
+        "3x - 9 = 3(x - 3)",
+        "වෙනස් සාධක 2, 3, (x + 2) සහ (x - 3) වේ.",
+        "එක් එක් සාධකයේ ඝාතය 1 ය.",
+        "LCM = 2 × 3 × (x + 2)(x - 3)."
+      ],
+      "answer": "6(x + 2)(x - 3)"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "උදාහරණය 1: 15x², 20(x + 1), 10(x + 1)²",
+      "steps": [
+        "15x² = 3 × 5 × x²",
+        "20(x + 1) = 2² × 5 × (x + 1)",
+        "10(x + 1)² = 2 × 5 × (x + 1)²",
+        "වෙනස් සාධක 2, 3, 5, x සහ (x + 1) වේ.",
+        "එක් එක් සාධකයේ විශාලතම ඝාතය ගන්න."
+      ],
+      "answer": "60x²(x + 1)²"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "example",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "උදාහරණය 2: (b - a), 2(a - b), 4a²(a - b)²",
+      "steps": [
+        "b - a = -(a - b)",
+        "2(a - b) = 2 × (a - b)",
+        "4a²(a - b)² = 2² × a² × (a - b)²",
+        "වෙනස් සාධක 2, (-1), a සහ (a - b) වේ.",
+        "එම සාධකවල විශාලතම ඝාතයන් භාවිත කරන්න."
+      ],
+      "answer": "-4a²(a - b)²"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "note",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "වැදගත් ලකුණු සටහන",
+      "content": "a - b = -(b - a) වුවත් (a - b)² = (b - a)² වේ. මෙය LCM සෙවීමේදී ක්‍රියාවලිය සරල කරයි."
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-algebraic-expressions",
+      "title": "අභ්‍යාසය 12.2",
+      "questions": [
+        "Find the LCM of 3x + 6 and 2x - 4.",
+        "Find the LCM of 2a + 8 and 3a + 12.",
+        "Find the LCM of p - 4 and 8 - 2p.",
+        "Find the LCM of 8(x + 5)² and 20(x + 5)².",
+        "Find the LCM of 3x, 15(x + 1), 9(x - 1).",
+        "Find the LCM of a², 2(a - b), (b - a).",
+        "Find the LCM of 3x, 2x + 3, (x - 2).",
+        "Find the LCM of 3(x - 2), 5(x - 3), 9(x - 3)².",
+        "Find the LCM of (t - 1), (1 - t)².",
+        "Find the LCM of 2a - 4, 12(a - 2)², 8(a + 2)(2 - a)²."
+      ]
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "section",
+      "subtopicId": "lcm-of-algebraic-expressions-further",
+      "title": "12.3 වීජීය ප්‍රකාශනවල LCM සෙවීම – වැඩිදුර",
+      "content": "වර්ග දෙකක වෙනස සහ ත්‍රිපද වර්ගජ ප්‍රකාශන වැනි ප්‍රකාශන පළමුව සාධක කර LCM සෙවීම සිදු කළ හැක."
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "section",
+      "subtopicId": "lcm-difference-of-two-squares",
+      "title": "වර්ග දෙකක වෙනසක් ඇති විට",
+      "content": "වර්ග දෙකක වෙනසක් පළමුව සාධක කර, පසුව විවිධ සාධක සහ ඒවායේ විශාලතම ඝාතයන් ලබා ගන්න."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "lcm-difference-of-two-squares",
+      "title": "උදාහරණය 1: 2x - 6, 4x(x - 3)² සහ 6(x² - 9)",
+      "steps": [
+        "2x - 6 = 2(x - 3)",
+        "4x(x - 3)² = 2² × x × (x - 3)²",
+        "6(x² - 9) = 2 × 3 × (x - 3)(x + 3)",
+        "වෙනස් සාධක 2, 3, x, (x - 3) සහ (x + 3) වේ.",
+        "විශාලතම ඝාතයන් ගන්න."
+      ],
+      "answer": "12x(x + 3)(x - 3)²"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "section",
+      "subtopicId": "lcm-quadratic-trinomials",
+      "title": "ත්‍රිපද වර්ගජ ප්‍රකාශන ඇති විට",
+      "content": "වර්ගජ ත්‍රිපද ප්‍රකාශන පළමුව සාධක කර, පසුව විවිධ සාධක සහ ඒවායේ විශාලතම ඝාතයන් භාවිතයෙන් LCM සොයන්න."
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "lcm-quadratic-trinomials",
+      "title": "උදාහරණය 2: 3(x + 2)², x² + 5x + 6, 2x² + 7x + 3",
+      "steps": [
+        "3(x + 2)² එලෙසම පවතී.",
+        "x² + 5x + 6 = (x + 2)(x + 3).",
+        "2x² + 7x + 3 = (x + 3)(2x + 1).",
+        "වෙනස් සාධක 3, (x + 2), (x + 3) සහ (2x + 1) වේ.",
+        "එක් එක් සාධකයේ විශාලතම ඝාතය ගන්න."
+      ],
+      "answer": "3(x + 3)(2x + 1)(x + 2)²"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "practice",
+      "subtopicId": "lcm-of-algebraic-expressions-further",
+      "title": "අභ්‍යාසය: සාධක කිරීමෙන් පසු LCM සෙවීම",
+      "questions": [
+        "Find the LCM of expressions involving a difference of two squares.",
+        "Find the LCM of expressions involving factorised quadratic trinomials.",
+        "First factorise every expression, then identify distinct factors and greatest powers."
+      ]
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "common_mistakes",
+      "title": "සාමාන්‍ය වැරදි",
+      "mistakes": [
+        "එකම සාධකයක විශාල ඝාතයක් තිබියදී කුඩා ඝාතයක් තෝරා ගැනීම.",
+        "LCM සෙවීමට පෙර ද්විපද හෝ වර්ගජ ප්‍රකාශන සාධක කිරීමට අමතක කිරීම.",
+        "(a - b) සහ (b - a) අතර (-1) සාධකය සලකා නොබැලීම.",
+        "දී ඇති එක් ප්‍රකාශනයක සාධකයක් මඟ හැරීම.",
+        "නැවත නැවත ඇති සාධකයක විශාලතම ඝාතය නොගැනීම."
+      ]
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "summary",
+      "title": "පාඩම් සාරාංශය",
+      "points": [
+        "සංඛ්‍යාවලදී සෑම සංඛ්‍යාවක්ම ප්‍රාථමික සාධකවල ගුණිතයක් ලෙස ලියා එක් එක් ප්‍රාථමිකයේ විශාලතම ඝාතය ගන්න.",
+        "වීජීය පද සඳහාද සංඛ්‍යාත්මක සහ වීජීය සාධක සමඟ එම ක්‍රමය භාවිත කරයි.",
+        "වීජීය ප්‍රකාශන සඳහා පළමුව සාධක කරන්න.",
+        "LCM යනු සියලු වෙනස් සාධකවල විශාලතම ඝාතයන්ගේ ගුණිතයයි.",
+        "වර්ග දෙකක වෙනස සහ වර්ගජ ත්‍රිපද පළමුව සාධක කර පසුව LCM ගන්න."
+      ]
+    }
+  ]
+}

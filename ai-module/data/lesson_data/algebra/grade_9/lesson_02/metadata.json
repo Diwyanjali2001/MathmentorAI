@@ -1,0 +1,18 @@
+{
+  "lessonId": "alg-g9-lesson-02",
+  "grade": 9,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonNumber": 2,
+  "title": "Factors of Algebraic Expressions",
+  "languages": [
+    "en",
+    "si"
+  ],
+  "availableLanguages": {
+    "en": true,
+    "si": true
+  }
+}

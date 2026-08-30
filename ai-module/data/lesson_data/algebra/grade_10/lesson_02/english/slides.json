@@ -1,0 +1,417 @@
+{
+  "lessonId": "alg-g10-lesson-02",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Factors of Quadratic Expressions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Factors of Quadratic Expressions",
+      "content": "Factorising trinomial quadratic expressions and expressions that are a difference of two squares."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Find the factors of trinomial quadratic expressions.",
+        "Find the factors of the difference of two squares."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "common-factors",
+      "title": "Factors of Algebraic Expressions",
+      "content": "An algebraic expression can be written as a product of its factors. For example, 2x + 6 = 2(x + 3), so 2 and x + 3 are factors. Similarly, 4x² + 6x = 2x(2x + 3)."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "Example: Factorising by Grouping",
+      "question": "Factorise a² - 2a + ab - 2b.",
+      "steps": [
+        "Group the terms: a(a - 2) + b(a - 2).",
+        "Take the common factor (a - 2)."
+      ],
+      "answer": "(a - 2)(a + b)"
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "practice",
+      "subtopicId": "common-factors",
+      "title": "Review Exercise: Factorise",
+      "questions": [
+        "3x + 12",
+        "p² - p",
+        "x² + 3xy",
+        "2a - 4a²",
+        "p²q - pq",
+        "2pq - 4p²q",
+        "3m²n + n²",
+        "2a² - 4ab",
+        "2a² - 8ab - 2b²",
+        "5x² - 10x²y² - 15x²y",
+        "3x²y - 6x²y² + 6xy²",
+        "a²bc + ab²c - abc²"
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "practice",
+      "subtopicId": "common-factors",
+      "title": "Review Exercise: Grouping",
+      "questions": [
+        "x(a + b) + y(a + b)",
+        "2a(3x + y) - b(3x + y)",
+        "p(2a - 3b) + q(2a - 3b)",
+        "2(x - 3) - xy + 3y",
+        "3b + 3a + b + 4y",
+        "x² - x - 4x + 4y",
+        "a² - 2ab - 5a + 10b",
+        "m - 3mn - n + 3n²"
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "section",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Defining Trinomial Quadratic Expressions",
+      "content": "A trinomial quadratic expression can be written in the form ax² + bx + c, where a, b and c are constants and a is non-zero. The coefficient of x² is a, the coefficient of x is b, and c is the constant term."
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Recognising a Quadratic Trinomial",
+      "content": "x² + 2x - 3 is a trinomial quadratic expression. 4 + 2x - x² can also be treated as a trinomial quadratic expression after arranging it as -x² + 2x + 4."
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Quadratic in Another Variable",
+      "content": "An expression such as x² + 2xy - y² can be considered quadratic in x or quadratic in y. If it is considered quadratic in y, it is convenient to write it as -y² + 2xy + x²."
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "The Product of First and Last Terms",
+      "content": "For x² + 5x + 6, the product of the first and last terms is x² × 6 = 6x². The middle term 5x must be written as the sum of two terms whose product is 6x²."
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Choosing the Pair of Middle Terms",
+      "content": "Choose two terms whose product equals the product of the first and last terms and whose sum equals the middle term."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 1: x² + 7x + 10",
+      "steps": [
+        "The product of the first and last terms is 10x².",
+        "Choose 2x and 5x because their product is 10x² and their sum is 7x.",
+        "x² + 7x + 10 = x² + 2x + 5x + 10.",
+        "= x(x + 2) + 5(x + 2)."
+      ],
+      "answer": "(x + 2)(x + 5)"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 2: a² - 8a + 12",
+      "steps": [
+        "The product of the first and last terms is 12a².",
+        "Choose -2a and -6a because their product is 12a² and their sum is -8a.",
+        "a² - 8a + 12 = a² - 2a - 6a + 12.",
+        "= a(a - 2) - 6(a - 2)."
+      ],
+      "answer": "(a - 2)(a - 6)"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 3: x² - 7x - 8",
+      "steps": [
+        "The product of the first and last terms is -8x².",
+        "Choose x and -8x because their product is -8x² and their sum is -7x.",
+        "x² - 7x - 8 = x² + x - 8x - 8.",
+        "= x(x + 1) - 8(x + 1)."
+      ],
+      "answer": "(x + 1)(x - 8)"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 4: -x² - x + 6",
+      "steps": [
+        "The expression can be written with a negative quadratic term.",
+        "Rewrite -x as 2x - 3x.",
+        "-x² - x + 6 = -x² + 2x - 3x + 6.",
+        "= x(-x + 2) + 3(-x + 2)."
+      ],
+      "answer": "(2 - x)(x + 3)"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 5: a² - 4ab - 5b²",
+      "steps": [
+        "Treat the expression as a quadratic in a.",
+        "The product of the first and last terms is -5a²b².",
+        "Choose ab and -5ab because their product is -5a²b² and their sum is -4ab.",
+        "a² - 4ab - 5b² = a² + ab - 5ab - 5b².",
+        "= a(a + b) - 5b(a + b)."
+      ],
+      "answer": "(a + b)(a - 5b)"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "concept",
+      "subtopicId": "accuracy-of-factors",
+      "title": "Checking the Accuracy of Factors",
+      "content": "After factorising, multiply the factors again. If the original quadratic expression is obtained, the factors are correct."
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "accuracy-of-factors",
+      "title": "Example: x² + 3x - 40",
+      "steps": [
+        "x² + 3x - 40 = x² + 8x - 5x - 40.",
+        "= x(x + 8) - 5(x + 8).",
+        "= (x + 8)(x - 5).",
+        "Multiplying the factors returns x² + 3x - 40."
+      ],
+      "answer": "(x + 8)(x - 5)"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "practice",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Exercise 7.1",
+      "questions": [
+        "Complete the product and sum table for selected pairs of algebraic terms.",
+        "Factor x² + 6x + 8.",
+        "Factor a² - 8a + 15.",
+        "Factor p² + 8p + 12.",
+        "Factor x² - 10x + 21.",
+        "Factor m² + 11m + 24.",
+        "Factor y² - 11y + 18.",
+        "Factor n² + 15n - 12.",
+        "Factor a² + 14a + 49.",
+        "Factor p² - 12p + 35.",
+        "Factor p² + 8p - 20.",
+        "Factor a² - 3a - 10.",
+        "Factor p² + p - 20.",
+        "Factor n² - 4n - 21.",
+        "Factor a² + 3a - 28.",
+        "Factor y² - 4y - 12.",
+        "Factor m² - 40 + 6m.",
+        "Factor 5p + p² - 24",
+        "Factor 45 + x² - 12x",
+        "Factor n² - 28 - 12n"
+      ]
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "section",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "Quadratic Expressions with Coefficient of x² Greater Than 1",
+      "content": "Consider trinomial quadratic expressions of the form ax² + bx + c where a is a positive integer greater than 1. The same idea is used, but the product of the first and last terms is acx²."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "Example 1: 3x² + 14x + 15",
+      "steps": [
+        "The product of the first and last terms is 45x².",
+        "Write 14x as 5x + 9x.",
+        "3x² + 5x + 9x + 15 = x(3x + 5) + 3(3x + 5)."
+      ],
+      "answer": "(3x + 5)(x + 3)"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "Example 2: 6x² + x - 15",
+      "steps": [
+        "The product of the first and last terms is -90x².",
+        "Write x as 10x - 9x.",
+        "6x² + 10x - 9x - 15 = 2x(3x + 5) - 3(3x + 5)."
+      ],
+      "answer": "(3x + 5)(2x - 3)"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "Example 3: 2a² + 13ab - 7b²",
+      "steps": [
+        "Treat the expression as a quadratic in a.",
+        "The product of the first and last terms is -14a²b².",
+        "Write 13ab as -ab + 14ab.",
+        "2a² - ab + 14ab - 7b² = a(2a - b) + 7b(2a - b)."
+      ],
+      "answer": "(2a - b)(a + 7b)"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "Example 4: x² + 5/2 x + 1",
+      "steps": [
+        "Write the expression with a common denominator: (2x² + 5x + 2)/2.",
+        "Factor the quadratic expression inside the brackets.",
+        "2x² + 5x + 2 = (2x + 1)(x + 2)."
+      ],
+      "answer": "1/2(2x + 1)(x + 2)"
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "practice",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "Exercise 7.2",
+      "questions": [
+        "Factor 2x² + 3x + 1.",
+        "Factor 5a² - 7a + 2.",
+        "Factor 2x² - x - 1.",
+        "Factor 4p² + 4p - 3.",
+        "Factor 6x² - 11x + 15y² as given.",
+        "Factor 2y² - 5ya + 3a².",
+        "Factor 2a² + 7ab + 6b².",
+        "Factor 5p² - 9pq - 2q².",
+        "Factor 2m² + 3mn - 2n².",
+        "Factor x²y² + 10xy + 16."
+      ]
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "section",
+      "subtopicId": "difference-of-two-squares",
+      "title": "The Difference of Two Squares",
+      "content": "(x - y)(x + y) = x² - y². Therefore x² - y² is a difference of two squares, and its factors are x - y and x + y."
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 1: Basic Difference of Squares",
+      "examples": [
+        {
+          "expression": "x² - 4",
+          "working": "x² - 2²",
+          "answer": "(x - 2)(x + 2)"
+        },
+        {
+          "expression": "4x² - 9",
+          "working": "(2x)² - 3²",
+          "answer": "(2x - 3)(2x + 3)"
+        },
+        {
+          "expression": "25a² - 16b²",
+          "working": "(5a)² - (4b)²",
+          "answer": "(5a - 4b)(5a + 4b)"
+        }
+      ]
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "concept",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Recognising a Difference of Two Squares",
+      "content": "An expression can be factorised by this method when it is the difference of two perfect squares. Both terms must be squares and the operation between them must be subtraction."
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "section",
+      "subtopicId": "difference-of-two-squares-further",
+      "title": "Difference of Two Squares Described Further",
+      "content": "Expressions containing binomial squares can also be factorised by considering them as a difference of two squares."
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares-further",
+      "title": "Example 1: (x + 2)² - y²",
+      "steps": [
+        "Use A² - B² = (A - B)(A + B).",
+        "Take A = x + 2 and B = y.",
+        "[(x + 2) - y][(x + 2) + y]."
+      ],
+      "answer": "(x + 2 - y)(x + 2 + y)"
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares-further",
+      "title": "Example 2: (a - 2)² - (a + 5)²",
+      "steps": [
+        "Use A² - B² = (A - B)(A + B).",
+        "A = a - 2 and B = a + 5.",
+        "[(a - 2) - (a + 5)][(a - 2) + (a + 5)].",
+        "Simplify both factors."
+      ],
+      "answer": "-7(2a + 3)"
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "practice",
+      "subtopicId": "difference-of-two-squares-further",
+      "title": "Exercise 7.4",
+      "questions": [
+        "(x + 1)² - 4",
+        "(y - 2)² - 9",
+        "(2a + 3)² - 49",
+        "(4x - 3y)² - 25",
+        "(2p + 3)² - 4q²",
+        "25 - (x + 3)²",
+        "4 - (a - 2)²",
+        "16 - (m + 2)²",
+        "(m + 2)² - (m + 1)²",
+        "(2x + 3)² - (x - 2)²"
+      ]
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Choosing middle terms whose product or sum is incorrect.",
+        "Forgetting to consider the coefficient of x² when it is greater than 1.",
+        "Changing signs incorrectly when factorising expressions with a negative quadratic term.",
+        "Applying the difference-of-two-squares formula to a sum of squares.",
+        "Forgetting that both quantities must be perfect squares.",
+        "Not multiplying the final factors to check the result."
+      ]
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "A trinomial quadratic expression has three terms with one quadratic term.",
+        "For x² + bx + c, choose two middle terms whose product equals the product of the first and last terms and whose sum equals the middle term.",
+        "For ax² + bx + c, use the product acx² when choosing the two middle terms.",
+        "A difference of two squares follows a² - b² = (a - b)(a + b).",
+        "The factors should be checked by multiplying them back together."
+      ]
+    }
+  ]
+}

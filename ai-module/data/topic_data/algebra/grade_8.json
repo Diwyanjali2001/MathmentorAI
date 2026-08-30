@@ -1,0 +1,21 @@
+{
+  "grade": 8,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessons": [
+    {
+      "lessonId": "alg-g8-lesson-01",
+      "lessonTitle": "Algebraic Expressions",
+      "order": 1,
+      "subtopics": []
+    },
+    {
+      "lessonId": "alg-g8-lesson-02",
+      "lessonTitle": "Equations",
+      "order": 2,
+      "subtopics": []
+    }
+  ]
+}

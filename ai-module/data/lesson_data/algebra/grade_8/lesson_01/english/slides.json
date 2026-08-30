@@ -1,0 +1,444 @@
+{
+  "lessonId": "alg-g8-lesson-01",
+  "grade": 8,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Algebraic Expressions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Algebraic Expressions",
+      "content": "Constructing, simplifying and finding the value of algebraic expressions."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Construct algebraic expressions using up to three unknowns.",
+        "Construct algebraic expressions using several mathematical operations.",
+        "Construct expressions containing parentheses.",
+        "Multiply an algebraic expression without parentheses by a number.",
+        "Multiply a binomial algebraic expression by an algebraic term.",
+        "Simplify algebraic expressions using addition, subtraction and parentheses.",
+        "Substitute integer values for unknowns and find the value of an expression."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "constructing-expressions",
+      "title": "Constructing Algebraic Expressions",
+      "content": "An algebraic expression may contain unknowns, constants, coefficients, mathematical operations and terms. Grade 8 extends earlier work by using several operations and more than one unknown."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "concept",
+      "subtopicId": "constructing-expressions",
+      "title": "Several Unknowns",
+      "content": "Different unknown quantities can be represented by different letters. An expression can contain two or three unknowns."
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 1: Three Quantities",
+      "question": "Three quantities are represented by x, y and z. Construct an expression for their total.",
+      "steps": [
+        "Represent the three quantities by x, y and z.",
+        "The total means add the quantities.",
+        "Write the expression."
+      ],
+      "answer": "x + y + z"
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 2: Total Cost",
+      "question": "If one item costs a rupees and another item costs b rupees, construct an expression for their total cost.",
+      "steps": [
+        "Represent the first cost by a.",
+        "Represent the second cost by b.",
+        "Add the two costs."
+      ],
+      "answer": "a + b"
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 3: Difference",
+      "question": "Two quantities are x and y. Construct an expression for the difference between them.",
+      "steps": [
+        "Identify the two quantities.",
+        "Difference means subtract one from the other.",
+        "Write the expression."
+      ],
+      "answer": "x - y"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 4: Several Operations",
+      "question": "Construct an expression for three times x, plus twice y, minus z.",
+      "steps": [
+        "Three times x is 3x.",
+        "Twice y is 2y.",
+        "Combine the operations in order."
+      ],
+      "answer": "3x + 2y - z"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "concept",
+      "subtopicId": "parentheses",
+      "title": "Parentheses in Algebraic Expressions",
+      "content": "Parentheses group terms together. They show that the grouped expression should be treated as one quantity in the operation outside the parentheses."
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "parentheses",
+      "title": "Example 5: Grouped Expression",
+      "question": "Write an expression for three times the sum of x and 5.",
+      "steps": [
+        "The sum of x and 5 is (x + 5).",
+        "Multiply the whole group by 3."
+      ],
+      "answer": "3(x + 5)"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "parentheses",
+      "title": "Example 6: Difference in a Group",
+      "question": "Write an expression for twice the difference between a and b.",
+      "steps": [
+        "The difference is (a - b).",
+        "Multiply the grouped expression by 2."
+      ],
+      "answer": "2(a - b)"
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "parentheses",
+      "title": "Example 7: Three Unknowns with Parentheses",
+      "question": "Construct an expression for x plus twice the sum of y and z.",
+      "steps": [
+        "The sum of y and z is (y + z).",
+        "Twice the sum is 2(y + z).",
+        "Add x."
+      ],
+      "answer": "x + 2(y + z)"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "parentheses",
+      "title": "Example 8: A Word Problem",
+      "question": "A rectangle has length (x + 3) cm and width y cm. Write an expression for the perimeter.",
+      "steps": [
+        "Perimeter = 2(length + width).",
+        "Substitute the expressions for length and width.",
+        "Keep the grouped expression inside the parentheses."
+      ],
+      "answer": "2((x + 3) + y)"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "practice",
+      "subtopicId": "parentheses",
+      "title": "Practice: Construct Expressions",
+      "questions": [
+        "Four times the sum of x and 2.",
+        "Three times the difference between a and b.",
+        "The sum of x, y and twice z.",
+        "Twice the sum of p and q, plus 5."
+      ]
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "multiplication-by-number",
+      "title": "Multiplying an Expression by a Number",
+      "content": "When a number is outside parentheses, it multiplies every term inside the parentheses when the parentheses are removed."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "multiplication-by-number",
+      "title": "Example 9: 3(x + 4)",
+      "question": "Expand 3(x + 4).",
+      "steps": [
+        "Multiply 3 by x.",
+        "Multiply 3 by 4.",
+        "Add the results."
+      ],
+      "answer": "3x + 12"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "multiplication-by-number",
+      "title": "Example 10: 5(2x - 3)",
+      "question": "Expand 5(2x - 3).",
+      "steps": [
+        "Multiply 5 by 2x.",
+        "Multiply 5 by -3.",
+        "Combine the results."
+      ],
+      "answer": "10x - 15"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "multiplication-by-number",
+      "title": "Example 11: -2(x + 5)",
+      "question": "Expand -2(x + 5).",
+      "steps": [
+        "Multiply -2 by x.",
+        "Multiply -2 by 5.",
+        "Write the simplified expression."
+      ],
+      "answer": "-2x - 10"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "multiplication-by-number",
+      "title": "Example 12: Fractional Number",
+      "question": "Expand (1/2)(4x + 6).",
+      "steps": [
+        "Multiply 1/2 by 4x.",
+        "Multiply 1/2 by 6."
+      ],
+      "answer": "2x + 3"
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "concept",
+      "subtopicId": "multiplying-by-term",
+      "title": "Multiplying a Binomial by an Algebraic Term",
+      "content": "An algebraic term outside parentheses multiplies each term inside the parentheses."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "multiplying-by-term",
+      "title": "Example 13: 2x(x + 3)",
+      "question": "Expand 2x(x + 3).",
+      "steps": [
+        "Multiply 2x by x.",
+        "Multiply 2x by 3.",
+        "Combine the products."
+      ],
+      "answer": "2x² + 6x"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "multiplying-by-term",
+      "title": "Example 14: y(3x + 5)",
+      "question": "Expand y(3x + 5).",
+      "steps": [
+        "Multiply y by 3x.",
+        "Multiply y by 5."
+      ],
+      "answer": "3xy + 5y"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "multiplying-by-term",
+      "title": "Example 15: -3a(2b - 4)",
+      "question": "Expand -3a(2b - 4).",
+      "steps": [
+        "Multiply -3a by 2b.",
+        "Multiply -3a by -4.",
+        "Combine the terms."
+      ],
+      "answer": "-6ab + 12a"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "practice",
+      "subtopicId": "multiplying-by-term",
+      "title": "Practice: Remove Parentheses",
+      "questions": [
+        "Expand 4(x + 3).",
+        "Expand 2(3x - 5).",
+        "Expand -3(a + 2).",
+        "Expand x(2y + 4)."
+      ]
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "concept",
+      "subtopicId": "simplifying-expressions",
+      "title": "Simplifying Expressions with Parentheses",
+      "content": "To simplify expressions with parentheses, first remove parentheses by multiplying the outside term or number through the bracket, then combine like terms."
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 16: Simplify 3(x + 2) + 4x",
+      "question": "Simplify 3(x + 2) + 4x.",
+      "steps": [
+        "Expand 3(x + 2) to get 3x + 6.",
+        "Combine 3x and 4x.",
+        "Keep the constant term."
+      ],
+      "answer": "7x + 6"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 17: Simplify 5(a - 2) + 3a",
+      "question": "Simplify 5(a - 2) + 3a.",
+      "steps": [
+        "Expand 5(a - 2).",
+        "Combine the a terms.",
+        "Keep the constant."
+      ],
+      "answer": "8a - 10"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 18: Simplify 2(x + y) + 3x - y",
+      "question": "Simplify 2(x + y) + 3x - y.",
+      "steps": [
+        "Expand 2(x + y).",
+        "Collect x terms.",
+        "Collect y terms."
+      ],
+      "answer": "5x + y"
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 19: Simplify 3(a + b) - 2(a - b)",
+      "question": "Simplify 3(a + b) - 2(a - b).",
+      "steps": [
+        "Expand both brackets carefully.",
+        "Collect a terms.",
+        "Collect b terms."
+      ],
+      "answer": "a + 5b"
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "practice",
+      "subtopicId": "simplifying-expressions",
+      "title": "Practice: Simplify",
+      "questions": [
+        "3(x + 4) + 2x.",
+        "4(a - 3) + a.",
+        "2(x + y) + x - y.",
+        "5(p - q) - 2(p + q)."
+      ]
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "concept",
+      "subtopicId": "substitution",
+      "title": "Substituting Integer Values",
+      "content": "To find the value of an algebraic expression, replace each unknown by its given integer value and then calculate the expression."
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 20: One Unknown",
+      "question": "Find the value of 3x + 5 when x = 2.",
+      "steps": [
+        "Replace x by 2.",
+        "Calculate 3(2) + 5."
+      ],
+      "answer": "11"
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 21: Two Unknowns",
+      "question": "Find the value of 2x + 3y when x = 2 and y = -1.",
+      "steps": [
+        "Replace x by 2 and y by -1.",
+        "Calculate 2(2) + 3(-1)."
+      ],
+      "answer": "1"
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 22: Three Unknowns",
+      "question": "Find the value of x + 2y - 3z when x = 4, y = 1 and z = 2.",
+      "steps": [
+        "Substitute x = 4, y = 1 and z = 2.",
+        "Calculate 4 + 2(1) - 3(2)."
+      ],
+      "answer": "0"
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 23: Parentheses",
+      "question": "Find the value of 2(x + y) when x = 3 and y = 4.",
+      "steps": [
+        "Substitute x = 3 and y = 4.",
+        "Calculate 2(3 + 4)."
+      ],
+      "answer": "14"
+    },
+    {
+      "slideNumber": 36,
+      "slideType": "practice",
+      "subtopicId": "substitution",
+      "title": "Practice: Find the Value",
+      "questions": [
+        "Find the value of 4x - 3 when x = 5.",
+        "Find the value of 2a + 3b when a = 2 and b = 4.",
+        "Find the value of x - y + z when x = 5, y = 2 and z = -1.",
+        "Find the value of 3(p - q) when p = 6 and q = 2."
+      ]
+    },
+    {
+      "slideNumber": 37,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Multiplying the outside number by only the first term inside parentheses.",
+        "Changing the sign of a term incorrectly when removing parentheses.",
+        "Combining unlike terms.",
+        "Forgetting to substitute every unknown.",
+        "Making arithmetic errors after substitution."
+      ]
+    },
+    {
+      "slideNumber": 38,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "Expressions can contain up to three unknowns and several operations.",
+        "Parentheses group terms into a single quantity.",
+        "Every term inside a parenthesis must be multiplied when the parenthesis is removed.",
+        "Like terms are combined when simplifying.",
+        "Integer values can be substituted for unknowns to find the value of an expression."
+      ]
+    }
+  ]
+}

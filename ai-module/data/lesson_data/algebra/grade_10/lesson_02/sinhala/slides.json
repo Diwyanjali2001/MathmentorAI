@@ -1,0 +1,416 @@
+{
+  "lessonId": "alg-g10-lesson-02",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "වර්ගජ ප්‍රකාශනවල සාධක",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "වර්ගජ ප්‍රකාශනවල සාධක",
+      "content": "ත්‍රිපද වර්ගජ ප්‍රකාශන සහ වර්ග දෙකක වෙනසක් වන ප්‍රකාශන සාධක කිරීම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණු",
+      "learningObjectives": [
+        "ත්‍රිපද වර්ගජ ප්‍රකාශනවල සාධක සෙවීම.",
+        "වර්ග දෙකක වෙනසෙහි සාධක සෙවීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "common-factors",
+      "title": "වීජීය ප්‍රකාශනවල සාධක",
+      "content": "වීජීය ප්‍රකාශනයක් එහි සාධකවල ගුණිතයක් ලෙස ලිවිය හැක. උදාහරණයක් ලෙස 2x + 6 = 2(x + 3) බැවින් 2 සහ x + 3 එහි සාධක වේ."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "උදාහරණය: කාණ්ඩ කිරීමෙන් සාධක කිරීම",
+      "question": "a² - 2a + ab - 2b සාධක කරන්න.",
+      "steps": [
+        "a(a - 2) + b(a - 2) ලෙස කාණ්ඩ කරන්න.",
+        "පොදු සාධකය (a - 2) පිටතට ගන්න."
+      ],
+      "answer": "(a - 2)(a + b)"
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "practice",
+      "subtopicId": "common-factors",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය: සාධක කරන්න",
+      "questions": [
+        "3x + 12",
+        "p² - p",
+        "x² + 3xy",
+        "2a - 4a²",
+        "p²q - pq",
+        "2pq - 4p²q",
+        "3m²n + n²",
+        "2a² - 4ab",
+        "2a² - 8ab - 2b²",
+        "5x² - 10x²y² - 15x²y",
+        "3x²y - 6x²y² + 6xy²",
+        "a²bc + ab²c - abc²"
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "practice",
+      "subtopicId": "common-factors",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය: කාණ්ඩ කිරීම",
+      "questions": [
+        "x(a + b) + y(a + b)",
+        "2a(3x + y) - b(3x + y)",
+        "p(2a - 3b) + q(2a - 3b)",
+        "2(x - 3) - xy + 3y",
+        "3b + 3a + b + 4y",
+        "x² - x - 4x + 4y",
+        "a² - 2ab - 5a + 10b",
+        "m - 3mn - n + 3n²"
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "section",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "ත්‍රිපද වර්ගජ ප්‍රකාශන හඳුනා ගැනීම",
+      "content": "ත්‍රිපද වර්ගජ ප්‍රකාශනයක් ax² + bx + c ආකාරයෙන් ලියිය හැක. මෙහි a, b, c නියත වන අතර a ශුන්‍ය නොවේ."
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "වර්ගජ ත්‍රිපදයක් හඳුනා ගැනීම",
+      "content": "x² + 2x - 3 වැනි ප්‍රකාශනයක් ත්‍රිපද වර්ගජ ප්‍රකාශනයකි. 4 + 2x - x² ද -x² + 2x + 4 ලෙස සකසා සලකා බැලිය හැක."
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "වෙනත් විචල්‍යයක් අනුව වර්ගජ ප්‍රකාශනයක්",
+      "content": "x² + 2xy - y² වැනි ප්‍රකාශනයක් x අනුව හෝ y අනුව වර්ගජ ප්‍රකාශනයක් ලෙස සලකා සාධක කළ හැක."
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "පළමු හා අවසාන පදවල ගුණිතය",
+      "content": "x² + 5x + 6 සඳහා පළමු හා අවසාන පදවල ගුණිතය x² × 6 = 6x² වේ. මධ්‍ය පදය 5x සඳහා 6x² ගුණිතය ලබා දෙන පද දෙකක් තෝරාගත යුතුය."
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "මධ්‍ය පද සඳහා පද යුගලය තෝරා ගැනීම",
+      "content": "පළමු හා අවසාන පදවල ගුණිතයට සමාන ගුණිතයක් සහ මධ්‍ය පදයට සමාන එකතුවක් ලබා දෙන පද දෙකක් තෝරන්න."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 1: x² + 7x + 10",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය 10x² වේ.",
+        "2x සහ 5x තෝරන්නේ ඒවායේ ගුණිතය 10x² සහ එකතුව 7x වන නිසාය.",
+        "x² + 7x + 10 = x² + 2x + 5x + 10.",
+        "= x(x + 2) + 5(x + 2)."
+      ],
+      "answer": "(x + 2)(x + 5)"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 2: a² - 8a + 12",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය 12a² වේ.",
+        "-2a සහ -6a තෝරන්න; ඒවායේ ගුණිතය 12a² සහ එකතුව -8a වේ.",
+        "a² - 8a + 12 = a² - 2a - 6a + 12.",
+        "= a(a - 2) - 6(a - 2)."
+      ],
+      "answer": "(a - 2)(a - 6)"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 3: x² - 7x - 8",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය -8x² වේ.",
+        "x සහ -8x තෝරන්න.",
+        "x² - 7x - 8 = x² + x - 8x - 8.",
+        "= x(x + 1) - 8(x + 1)."
+      ],
+      "answer": "(x + 1)(x - 8)"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 4: -x² - x + 6",
+      "steps": [
+        "-x² - x + 6 හි -x පදය 2x - 3x ලෙස ලියන්න.",
+        "-x² - x + 6 = -x² + 2x - 3x + 6.",
+        "= x(-x + 2) + 3(-x + 2)."
+      ],
+      "answer": "(2 - x)(x + 3)"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 5: a² - 4ab - 5b²",
+      "steps": [
+        "ප්‍රකාශනය a අනුව වර්ගජයක් ලෙස සලකන්න.",
+        "පළමු හා අවසාන පදවල ගුණිතය -5a²b² වේ.",
+        "ab සහ -5ab තෝරන්න.",
+        "a² - 4ab - 5b² = a² + ab - 5ab - 5b².",
+        "= a(a + b) - 5b(a + b)."
+      ],
+      "answer": "(a + b)(a - 5b)"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "concept",
+      "subtopicId": "accuracy-of-factors",
+      "title": "සාධකවල නිවැරදි බව පරීක්ෂා කිරීම",
+      "content": "සාධක කිරීමෙන් පසු සාධක දෙක නැවත ගුණ කරන්න. මුල් වර්ගජ ප්‍රකාශනය ලැබේ නම් සාධක නිවැරදිය."
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "accuracy-of-factors",
+      "title": "උදාහරණය: x² + 3x - 40",
+      "steps": [
+        "x² + 3x - 40 = x² + 8x - 5x - 40.",
+        "= x(x + 8) - 5(x + 8).",
+        "= (x + 8)(x - 5).",
+        "සාධක ගුණ කළ විට මුල් x² + 3x - 40 ලැබේ."
+      ],
+      "answer": "(x + 8)(x - 5)"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "practice",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "අභ්‍යාසය 7.1",
+      "questions": [
+        "Complete the product and sum table for selected pairs of algebraic terms.",
+        "Factor x² + 6x + 8.",
+        "Factor a² - 8a + 15.",
+        "Factor p² + 8p + 12.",
+        "Factor x² - 10x + 21.",
+        "Factor m² + 11m + 24.",
+        "Factor y² - 11y + 18.",
+        "Factor n² + 15n - 12.",
+        "Factor a² + 14a + 49.",
+        "Factor p² - 12p + 35.",
+        "Factor p² + 8p - 20.",
+        "Factor a² - 3a - 10.",
+        "Factor p² + p - 20.",
+        "Factor n² - 4n - 21.",
+        "Factor a² + 3a - 28.",
+        "Factor y² - 4y - 12.",
+        "Factor m² - 40 + 6m.",
+        "Factor 5p + p² - 24",
+        "Factor 45 + x² - 12x",
+        "Factor n² - 28 - 12n"
+      ]
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "section",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "x² හි සංගුණකය 1 ට වඩා වැඩි වර්ගජ ප්‍රකාශන",
+      "content": "ax² + bx + c ආකාරයේ, x² හි සංගුණකය 1 ට වඩා වැඩි වර්ගජ ප්‍රකාශන සලකා බලමු. මෙහි පළමු හා අවසාන පදවල ගුණිතය acx² වේ."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "උදාහරණය 1: 3x² + 14x + 15",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය 45x² වේ.",
+        "14x = 5x + 9x ලෙස ලියන්න.",
+        "3x² + 5x + 9x + 15 = x(3x + 5) + 3(3x + 5)."
+      ],
+      "answer": "(3x + 5)(x + 3)"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "උදාහරණය 2: 6x² + x - 15",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය -90x² වේ.",
+        "x = 10x - 9x ලෙස ලියන්න.",
+        "6x² + 10x - 9x - 15 = 2x(3x + 5) - 3(3x + 5)."
+      ],
+      "answer": "(3x + 5)(2x - 3)"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "උදාහරණය 3: 2a² + 13ab - 7b²",
+      "steps": [
+        "ප්‍රකාශනය a අනුව වර්ගජයක් ලෙස සලකන්න.",
+        "පළමු හා අවසාන පදවල ගුණිතය -14a²b² වේ.",
+        "13ab = -ab + 14ab ලෙස ලියන්න.",
+        "2a² - ab + 14ab - 7b² = a(2a - b) + 7b(2a - b)."
+      ],
+      "answer": "(2a - b)(a + 7b)"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "උදාහරණය 4: x² + 5/2 x + 1",
+      "steps": [
+        "පොදු හරයක් ගෙන (2x² + 5x + 2)/2 ලෙස ලියන්න.",
+        "වරහන් ඇතුළත වර්ගජ ප්‍රකාශනය සාධක කරන්න.",
+        "2x² + 5x + 2 = (2x + 1)(x + 2)."
+      ],
+      "answer": "1/2(2x + 1)(x + 2)"
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "practice",
+      "subtopicId": "quadratic-trinomial-general-a",
+      "title": "අභ්‍යාසය 7.2",
+      "questions": [
+        "Factor 2x² + 3x + 1.",
+        "Factor 5a² - 7a + 2.",
+        "Factor 2x² - x - 1.",
+        "Factor 4p² + 4p - 3.",
+        "Factor 6x² - 11x + 15y² as given.",
+        "Factor 2y² - 5ya + 3a².",
+        "Factor 2a² + 7ab + 6b².",
+        "Factor 5p² - 9pq - 2q².",
+        "Factor 2m² + 3mn - 2n².",
+        "Factor x²y² + 10xy + 16."
+      ]
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "section",
+      "subtopicId": "difference-of-two-squares",
+      "title": "වර්ග දෙකක වෙනස",
+      "content": "(x - y)(x + y) = x² - y² වේ. එබැවින් x² - y² වර්ග දෙකක වෙනසක් වන අතර එහි සාධක x - y සහ x + y වේ."
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 1: සරල වර්ග දෙකක වෙනස",
+      "examples": [
+        {
+          "expression": "x² - 4",
+          "working": "x² - 2²",
+          "answer": "(x - 2)(x + 2)"
+        },
+        {
+          "expression": "4x² - 9",
+          "working": "(2x)² - 3²",
+          "answer": "(2x - 3)(2x + 3)"
+        },
+        {
+          "expression": "25a² - 16b²",
+          "working": "(5a)² - (4b)²",
+          "answer": "(5a - 4b)(5a + 4b)"
+        }
+      ]
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "concept",
+      "subtopicId": "difference-of-two-squares",
+      "title": "වර්ග දෙකක වෙනස හඳුනා ගැනීම",
+      "content": "වර්ග දෙකක වෙනසෙහි ක්‍රමය භාවිත කළ හැක්කේ පද දෙකම සම්පූර්ණ වර්ග වන අතර ඒවා අතර අඩු කිරීමේ සංකේතය ඇති විටය."
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "section",
+      "subtopicId": "difference-of-two-squares-further",
+      "title": "වර්ග දෙකක වෙනස තවදුරටත්",
+      "content": "ද්විපද වර්ග දෙකක වෙනසක් ලෙස ඇති ප්‍රකාශන ද වර්ග දෙකක වෙනස ලෙස සලකා සාධක කළ හැක."
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares-further",
+      "title": "උදාහරණය 1: (x + 2)² - y²",
+      "steps": [
+        "A² - B² = (A - B)(A + B) සූත්‍රය භාවිත කරන්න.",
+        "A = x + 2 සහ B = y ලෙස ගන්න.",
+        "[(x + 2) - y][(x + 2) + y] ලෙස ලියන්න."
+      ],
+      "answer": "(x + 2 - y)(x + 2 + y)"
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares-further",
+      "title": "උදාහරණය 2: (a - 2)² - (a + 5)²",
+      "steps": [
+        "A² - B² = (A - B)(A + B) සූත්‍රය භාවිත කරන්න.",
+        "A = a - 2 සහ B = a + 5 ලෙස ගන්න.",
+        "[(a - 2) - (a + 5)][(a - 2) + (a + 5)] ලෙස ලියන්න.",
+        "සාධක දෙක සරල කරන්න."
+      ],
+      "answer": "-7(2a + 3)"
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "practice",
+      "subtopicId": "difference-of-two-squares-further",
+      "title": "අභ්‍යාසය 7.4",
+      "questions": [
+        "(x + 1)² - 4",
+        "(y - 2)² - 9",
+        "(2a + 3)² - 49",
+        "(4x - 3y)² - 25",
+        "(2p + 3)² - 4q²",
+        "25 - (x + 3)²",
+        "4 - (a - 2)²",
+        "16 - (m + 2)²",
+        "(m + 2)² - (m + 1)²",
+        "(2x + 3)² - (x - 2)²"
+      ]
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "common_mistakes",
+      "title": "සාමාන්‍ය වැරදි",
+      "mistakes": [
+        "ගුණිතය හෝ එකතුව නිවැරදි නොවන මධ්‍ය පද තෝරා ගැනීම.",
+        "x² හි සංගුණකය 1 ට වඩා වැඩි විට එය සැලකිල්ලට නොගැනීම.",
+        "ඍණ වර්ගජ පදයක් ඇති විට ලකුණු වැරදි ලෙස වෙනස් කිරීම.",
+        "වර්ග දෙකක එකතුවකට වර්ග දෙකක වෙනසෙහි සූත්‍රය භාවිත කිරීම.",
+        "වර්ග දෙකම සම්පූර්ණ වර්ග විය යුතු බව අමතක කිරීම.",
+        "අවසාන සාධක ගුණ කර ප්‍රතිඵලය පරීක්ෂා නොකිරීම."
+      ]
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "summary",
+      "title": "පාඩම් සාරාංශය",
+      "points": [
+        "ත්‍රිපද වර්ගජ ප්‍රකාශනයක පද තුනක් ඇති අතර එක් පදයක් වර්ගජ පදයකි.",
+        "x² + bx + c සඳහා පළමු හා අවසාන පදවල ගුණිතයට සමාන ගුණිතයක් සහ මධ්‍ය පදයට සමාන එකතුවක් දෙන පද දෙකක් තෝරන්න.",
+        "ax² + bx + c සඳහා acx² ගුණිතය භාවිත කර මධ්‍ය පද බෙදන්න.",
+        "වර්ග දෙකක වෙනස සඳහා a² - b² = (a - b)(a + b) සූත්‍රය භාවිත කරයි.",
+        "අවසාන සාධක නැවත ගුණ කර නිවැරදි බව පරීක්ෂා කළ යුතුය."
+      ]
+    }
+  ]
+}

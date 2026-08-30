@@ -1,0 +1,390 @@
+{
+  "lessonId": "alg-g9-lesson-01",
+  "grade": 9,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Algebraic Expressions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Algebraic Expressions",
+      "content": "Finding values of algebraic expressions by substitution, expanding products of two binomial expressions, and verifying the expansion using areas."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Find the value of simple algebraic expressions by substituting directed numbers.",
+        "Expand the product of two binomial expressions of the form (x ± a)(x ± b).",
+        "Verify the expansion of the product of two binomial expressions by considering areas."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "review",
+      "title": "Review Exercise: Expanding Expressions",
+      "content": "Expand the following expressions.",
+      "questions": [
+        "5(x + 2)",
+        "3(y + 1)",
+        "4(2m + 3)",
+        "3(x - 1)",
+        "4(3 - y)",
+        "2(3x - 2y)",
+        "-2(y + 3)",
+        "-3(2 + x)",
+        "-5(2a + 3b)",
+        "-4(m - 2)",
+        "-(5 - y)",
+        "-10(-3b - 2c)"
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "review",
+      "title": "Review Exercise: Multiplication of Algebraic Terms",
+      "content": "Expand the following expressions.",
+      "questions": [
+        "x(a + 2)",
+        "y(2b - 3)",
+        "a(2x + 3y)",
+        "2a(x + 5)",
+        "2b(y - 2)",
+        "3p(2x - y)",
+        "(-3q)(p + 8)",
+        "(-2x)(3 - 2y)",
+        "(-5m)(x - 2y)"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "review",
+      "title": "Review Exercise: Substitution",
+      "content": "Find the value when x = 3 and y = -2.",
+      "questions": [
+        "x + y",
+        "x - y",
+        "3x - 2y",
+        "-2x + y",
+        "2(x + y)",
+        "3(2x - y)"
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "review",
+      "title": "Review Exercise: Expand and Simplify",
+      "content": "Expand and simplify the following.",
+      "questions": [
+        "3(x + y) + 2(x - y)",
+        "5(a + b) + 4(a + c)",
+        "4(a + b) + 3(2a - b)",
+        "2(a - b) + (2a - b)",
+        "5(m + n) + 2(m + n)",
+        "3(m + n) - (m - n)",
+        "5(x - y) + 2(x + y)",
+        "2(3p - q) - 3(p - q)",
+        "-4(m + n) + 2(m + 2)",
+        "-4(a - b) - 2(a - b)"
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "section",
+      "subtopicId": "substitution",
+      "title": "5.1 Substitution",
+      "content": "Use directed numbers in place of unknowns to obtain the value of an algebraic expression."
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "concept",
+      "subtopicId": "substitution",
+      "title": "Substitution in a Real Situation",
+      "content": "20 adults and 16 children went on a trip. Each adult was given x amount of bread and each child was given y amount of bread. The total amount distributed is 20x + 16y."
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Bread Example",
+      "question": "If an adult was given half a loaf of bread and a child was given a quarter loaf, find the total number of loaves distributed.",
+      "steps": [
+        "x = 1/2 and y = 1/4.",
+        "Substitute into 20x + 16y.",
+        "20(1/2) + 16(1/4) = 10 + 4.",
+        "Total = 14."
+      ],
+      "answer": "14 loaves"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 1: a = 1/2",
+      "question": "Find the value of each expression when a = 1/2.",
+      "examples": [
+        {
+          "expression": "2a + 3",
+          "working": "2 × 1/2 + 3 = 1 + 3",
+          "answer": "4"
+        },
+        {
+          "expression": "6 - 4a",
+          "working": "6 - 4 × 1/2 = 6 - 2",
+          "answer": "4"
+        },
+        {
+          "expression": "3a - 1",
+          "working": "3 × 1/2 - 1 = 3/2 - 1 = 1/2",
+          "answer": "1/2"
+        }
+      ]
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 2: b = -2/3",
+      "question": "Find the value of each expression when b = -2/3.",
+      "examples": [
+        {
+          "expression": "3b + 5",
+          "working": "3 × (-2/3) + 5 = -2 + 5",
+          "answer": "3"
+        },
+        {
+          "expression": "5 - 6b",
+          "working": "5 - 6 × (-2/3) = 5 + 4",
+          "answer": "9"
+        },
+        {
+          "expression": "2b + 1/3",
+          "working": "2 × (-2/3) + 1/3 = -4/3 + 1/3",
+          "answer": "-1"
+        }
+      ]
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 3: x = 1/2, y = -1/4",
+      "question": "Find the value of each expression when x = 1/2 and y = -1/4.",
+      "examples": [
+        {
+          "expression": "2x + 4y",
+          "working": "2 × 1/2 + 4 × (-1/4) = 1 - 1",
+          "answer": "0"
+        },
+        {
+          "expression": "2x - 2y",
+          "working": "2 × 1/2 - 2 × (-1/4) = 1 + 1/2",
+          "answer": "1 1/2"
+        },
+        {
+          "expression": "4xy",
+          "working": "4 × 1/2 × (-1/4)",
+          "answer": "-1/2"
+        },
+        {
+          "expression": "-2xy",
+          "working": "-2 × 1/2 × (-1/4)",
+          "answer": "1/4"
+        }
+      ]
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "practice",
+      "subtopicId": "substitution",
+      "title": "Exercise 5.1: Substitution",
+      "questions": [
+        "Find the value when x = 1/4: 4x, 2x, 3x, -8x.",
+        "Find the value when y = -1/3: 3y, 2y, -6y, -4y.",
+        "Find the value when a = -2 and b = 1/2: a + 2b, 4b - a, 3a + b.",
+        "Find the value when x = 2/3 and y = 3/4: 3x + 4y, 3x - 2y, 8y - 6x.",
+        "Find the value when p = -1/2 and q = -3: 2p + q, 4p - q, 6pq - 2."
+      ]
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "section",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "5.2 The Product of Two Binomial Expressions",
+      "content": "A binomial expression is an algebraic expression that is a sum or difference of two terms. The product of two binomial expressions can be expanded by multiplying the terms in one bracket by the terms in the other."
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Algebraic Terms and Binomial Expressions",
+      "content": "Letters such as x, y, z, a, b and c are algebraic symbols. Products such as xy, ay and b/2 are algebraic terms. Expressions such as x + y, 2a + xyz, 4xy² - yz and -2x + 3xy are algebraic expressions. A binomial expression contains two terms."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "concept",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Area Model",
+      "content": "A square flower bed has side x units. Increasing one side by 3 units and the adjacent side by 2 units gives a larger rectangle with length x + 3 and breadth x + 2."
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Area Verification",
+      "question": "Find the area of the larger flower bed in two ways.",
+      "steps": [
+        "Using length × breadth: (x + 3)(x + 2).",
+        "Using the four smaller regions: x² + 2x + 3x + 6.",
+        "Simplify the second expression.",
+        "Therefore both methods give x² + 5x + 6."
+      ],
+      "answer": "(x + 3)(x + 2) = x² + 5x + 6"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "concept",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Multiplying Without a Figure",
+      "content": "Multiply the two terms in the second bracket by both terms in the first bracket: (x + 3)(x + 2) = x(x + 2) + 3(x + 2) = x² + 2x + 3x + 6 = x² + 5x + 6."
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "activity",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Activity 1: Remaining Rectangular Sheet",
+      "content": "A square metal sheet has side length x centimetres. Strips of width 2 centimetres and 3 centimetres are cut from two sides. The remaining rectangular sheet has dimensions (x - 2) and (x - 3). Use the area method to establish an expression for its area."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Example 1: (x + 5)(x + 3)",
+      "steps": [
+        "x(x + 3) + 5(x + 3)",
+        "= x² + 3x + 5x + 15",
+        "= x² + 8x + 15"
+      ],
+      "answer": "x² + 8x + 15"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Example 2: (x + 5)(x - 3)",
+      "steps": [
+        "x(x - 3) + 5(x - 3)",
+        "= x² - 3x + 5x - 15",
+        "= x² + 2x - 15"
+      ],
+      "answer": "x² + 2x - 15"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Example 3: (x - 5)(x + 3)",
+      "steps": [
+        "x(x + 3) - 5(x + 3)",
+        "= x² + 3x - 5x - 15",
+        "= x² - 2x - 15"
+      ],
+      "answer": "x² - 2x - 15"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Example 4: (x - 5)(x - 3)",
+      "steps": [
+        "x(x - 3) - 5(x - 3)",
+        "= x² - 3x - 5x + 15",
+        "= x² - 8x + 15"
+      ],
+      "answer": "x² - 8x + 15"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "example",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Example 5: Verification",
+      "question": "Show that (x + 8)(x - 3) = x² + 5x - 24 when x = 5.",
+      "steps": [
+        "L.H.S. = (5 + 8)(5 - 3) = 13 × 2 = 26.",
+        "R.H.S. = 5² + 5(5) - 24 = 25 + 25 - 24 = 26.",
+        "L.H.S. = R.H.S."
+      ],
+      "answer": "The equality is verified."
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "practice",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Exercise 5.2: Products of Binomial Expressions",
+      "questions": [
+        "(x + 2)(x + 4)",
+        "(x + 1)(x + 3)",
+        "(a + 3)(a + 2)",
+        "(m + 3)(m + 5)",
+        "(p - 4)(p - 3)",
+        "(k - 3)(k - 3)",
+        "Draw rectangles for selected products and verify the answers by calculating areas.",
+        "(x + 2)(x - 5)",
+        "(x + 3)(x - 7)",
+        "(m + 6)(m - 1)",
+        "(x - 2)(x + 3)",
+        "(x - 3)(x - 4)",
+        "(m - 7)(m + 8)",
+        "(x - 3)(x + 4)",
+        "(x - 2)(x + 5)",
+        "(m - 1)(m + 2)",
+        "(x - 3)(2 - x)",
+        "(5 - x)(x - 4)",
+        "(m - 8)(m - 2)",
+        "(x - y)(x - y)",
+        "(5 - x)(2 - x)",
+        "(2 - x)(3 - x)"
+      ]
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "practice",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Exercise 5.2: Verification",
+      "questions": [
+        "Verify (x + 5)(x + 6) = x² + 11x + 30 for x = 3 and x = -2.",
+        "Verify (x - 2)(x + 3) = x² + x - 6 for x = 1, 4 and 0.",
+        "Verify (2 - x)(4 - x) = x² - 6x + 8 for x = 2, 3 and -2.",
+        "A rectangular decorative paper is 15 cm by 8 cm. Two strips of width x cm are cut off. Find the remaining area for x < 8.",
+        "A rectangular flower bed has length x m and breadth 2 m. Reduce the length by 2 m and add x m to the breadth. Construct the area expression for x > 2."
+      ]
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "practice",
+      "subtopicId": "product-of-binomial-expressions",
+      "title": "Miscellaneous Exercise",
+      "questions": [
+        "Write and simplify the shaded area in the given figures.",
+        "If (x + a)(x + 4) = x² + bx + 12, find a and b."
+      ]
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "Directed numbers can be substituted for unknowns to find the value of an algebraic expression.",
+        "A binomial expression is a sum or difference of two terms.",
+        "The product of two binomial expressions is found by multiplying each term in one bracket by each term in the other.",
+        "The product expansion can be verified using areas.",
+        "For expressions of the form (x ± a)(x ± b), the middle terms arise from the cross-products."
+      ]
+    }
+  ]
+}

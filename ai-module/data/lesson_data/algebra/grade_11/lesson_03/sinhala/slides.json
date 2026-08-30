@@ -1,0 +1,471 @@
+{
+  "lessonId": "alg-g11-lesson-03",
+  "grade": 11,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "සමීකරණ",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "සමීකරණ",
+      "content": "භාගීය සංගුණක සහිත සමගාමී සමීකරණ සහ වර්ගජ සමීකරණ විසඳීමේ ක්‍රම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණු",
+      "learningObjectives": [
+        "භාගීය සංගුණක සහිත සමගාමී සමීකරණ ගොඩනැගීම.",
+        "භාගීය සංගුණක සහිත සමගාමී සමීකරණ විසඳීම.",
+        "සාධක කිරීම, වර්ගය සම්පූර්ණ කිරීම සහ වර්ගජ සූත්‍රය භාවිතයෙන් වර්ගජ සමීකරණ විසඳීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "section",
+      "subtopicId": "review-simultaneous-equations",
+      "title": "සමගාමී සමීකරණ විසඳීම",
+      "content": "භාගීය සංගුණක හඳුන්වාදීමට පෙර මීට පෙර ඉගෙන ගත් සමගාමී සමීකරණ විසඳීමේ ක්‍රම නැවත මතක් කර ගනිමු."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "practice",
+      "subtopicId": "review-simultaneous-equations",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය",
+      "questions": [
+        "6x + 2y = 1 ; 4x - y = 3",
+        "a + 2b = 3 ; 2a + 3b = 4",
+        "m - 4n = 6 ; 3m + 2n = 4",
+        "9p - 2q = 13 ; 7p - 3q = 0",
+        "2x + 3y = 12 ; 3x - 4y = 1",
+        "3a + 12 = 2b ; 13 + 2a = 3b"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "practice",
+      "subtopicId": "review-simultaneous-equations",
+      "title": "පුනරීක්ෂණය: සමීකරණ ගොඩනැගීම",
+      "questions": [
+        "Sarath has twenty, two-rupee and five-rupee coins, which total Rs 55. Let x be the number of two-rupee coins and y the number of five-rupee coins. Construct two equations and solve.",
+        "Malini and Nalini have a certain amount of money. Adding Rs 30 to the sum of their amounts gives Rs 175. Nalini has Rs 95 less than twice the amount Malini has. Let x be Malini's amount and y Nalini's amount. Construct and solve the equations.",
+        "It costs Rs 65 to buy two books and a pen. One such book costs twice the cost of the pen. Construct two simultaneous equations and find the price of a book and a pen."
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "section",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "13.1 භාගීය සංගුණක සහිත සමගාමී සමීකරණ",
+      "content": "නොදන්නා අගයන්ගේ සංගුණක භාග වශයෙන් ඇති විට පළමුව සමීකරණ ගොඩනගා, සුදුසු ලඝු පොදු ගුණාකාරයකින් ගුණ කර භාග ඉවත් කරයි."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "උදාහරණය 1: සමීකරණ ගොඩනැගීම",
+      "question": "Kamal සහ Nimal සතු මුදල් පිළිබඳ ගැටලුව අනුව සමගාමී සමීකරණ දෙකක් ගොඩනගන්න.",
+      "steps": [
+        "Let Kamal's amount be Rs x and Nimal's amount be Rs y.",
+        "1/2 x + 1/3 y = 20.",
+        "1/4 x = 1/6 y, so 1/4 x - 1/6 y = 0.",
+        "The two equations have fractional coefficients."
+      ],
+      "answer": "1/2 x + 1/3 y = 20 ; 1/4 x - 1/6 y = 0"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "භාග ඉවත් කිරීම",
+      "content": "හරවල ලඝු පොදු ගුණාකාර භාවිත කර සෑම සමීකරණයකම භාග ඉවත් කර නිඛිල සංගුණක ඇති සමාන සමීකරණ ලබා ගන්න.",
+      "steps": [
+        "Equation 1 is multiplied by 6.",
+        "Equation 2 is multiplied by 12."
+      ]
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "උදාහරණය 1: නිඛිල සංගුණක සහිත සමීකරණ",
+      "steps": [
+        "පළමු සමීකරණය 6 න් ගුණ කරන්න: 3x + 2y = 120.",
+        "දෙවන සමීකරණය 12 න් ගුණ කරන්න: 3x - 2y = 0.",
+        "දැන් නිඛිල සංගුණක ඇති සමාන සමීකරණ විසඳන්න."
+      ],
+      "answer": "3x + 2y = 120 ; 3x - 2y = 0"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "උදාහරණය 1: සමීකරණ විසඳීම",
+      "steps": [
+        "සමීකරණ දෙක එකතු කරන්න: (3x + 2y) + (3x - 2y) = 120.",
+        "6x = 120.",
+        "x = 20.",
+        "x = 20, 3x - 2y = 0 තුළ ආදේශ කරන්න.",
+        "60 - 2y = 0, එබැවින් y = 30."
+      ],
+      "answer": "Kamal = Rs 20 ; Nimal = Rs 30"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "විසඳුම පරීක්ෂා කිරීම",
+      "content": "නොදන්නා අගයන් ලබාගත් පසු මුල් සමීකරණ දෙකටම ආදේශ කර වම් පස සහ දකුණු පස සමානදැයි පරීක්ෂා කරන්න."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "උදාහරණය 2: ආදේශ කිරීමේ ක්‍රමය",
+      "question": "1/6 a - 1/5 b = -2 සහ 1/3 a + 1/4 b = 9 විසඳන්න.",
+      "steps": [
+        "පළමු සමීකරණයේ a විෂය කර ගන්න.",
+        "1/6 a = -2 + 1/5 b.",
+        "a = -12 + 6/5 b.",
+        "මෙය දෙවන සමීකරණයට ආදේශ කරන්න.",
+        "ඉතිරි භාග සඳහා 20 පොදු හරය භාවිත කරන්න.",
+        "b = 20.",
+        "b = 20 ආදේශ කර a = 12 ලබා ගන්න."
+      ],
+      "answer": "a = 12, b = 20"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "උදාහරණය 2: විසඳුම පරීක්ෂා කිරීම",
+      "steps": [
+        "Substitute a = 12 and b = 20 into the first equation.",
+        "Left-hand side = -2 = right-hand side.",
+        "Substitute a = 12 and b = 20 into the second equation.",
+        "Left-hand side = 9 = right-hand side."
+      ],
+      "answer": "The solution a = 12, b = 20 is correct."
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "උදාහරණය 3",
+      "question": "1/2 m + 2/3 n = 1 සහ 5/6 m + 1/3 n = 4 විසඳන්න.",
+      "steps": [
+        "Multiply the second equation by 2 so that the coefficient of n can be eliminated.",
+        "10/6 m + 2/3 n = 8.",
+        "Subtract the first equation.",
+        "7/6 m = 7.",
+        "m = 6.",
+        "Substitute m = 6 into the first equation.",
+        "3 + 2/3 n = 1.",
+        "n = -3."
+      ],
+      "answer": "m = 6, n = -3"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "practice",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "අභ්‍යාසය 13.1",
+      "questions": [
+        "Solve: 3/5 a + 1/3 b = 3 ; 1/2 a - 1/3 b = 8.",
+        "Solve: 3/5 x - 1/2 y = 9 ; 1/4 x - 1/2 y = 2.",
+        "Solve: 1/3 x + 1/2 y = 4 ; 1/2 x - y = 1.",
+        "Solve: 2/7 p - 1/3 q = 5 ; 1/2 p - 2/3 q = 12.",
+        "Solve: m/4 + 5n/3 = 36 ; 3m/8 - 5n/12 = -2.",
+        "Solve: 2x/3 + 3y/2 = -1 ; 4x - 5y = 22.",
+        "Construct and solve equations for a school association contributing 1/2 of refreshments and 1/3 of decorations, with the given total amounts in the problem."
+      ],
+      "instruction": "පහත භාගීය සංගුණක සහිත සමගාමී සමීකරණ විසඳන්න."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "section",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "13.2 සාධක කිරීමෙන් වර්ගජ සමීකරණ විසඳීම",
+      "content": "ax² + bx + c = 0 ආකාරයේ වර්ගජ සමීකරණයක් සාධක කළ හැකි විට, එක් එක් සාධකය ශුන්‍යයට සමාන කර මූල සොයා ගත හැක."
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "උදාහරණය 1: x² - 5x + 6 = 0",
+      "steps": [
+        "(x - 2)(x - 3) = 0 ලෙස සාධක කරන්න.",
+        "x - 2 = 0 හෝ x - 3 = 0."
+      ],
+      "answer": "x = 2 or x = 3"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "උදාහරණය 2: 2x² + 3x - 9 = 0",
+      "steps": [
+        "2x² + 6x - 3x - 9 = 0.",
+        "2x(x + 3) - 3(x + 3) = 0.",
+        "(2x - 3)(x + 3) = 0.",
+        "එක් එක් සාධකය ශුන්‍යයට සමාන කරන්න."
+      ],
+      "answer": "x = 3/2 or x = -3"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "උදාහරණය 3: භාග ඇතුළත් වර්ගජ සමීකරණය",
+      "question": "3/(2x - 1) - 2/(3x + 2) = 1 හි මූල සොයන්න.",
+      "steps": [
+        "පොදු හරය (2x - 1)(3x + 2) ගන්න.",
+        "3(3x + 2) - 2(2x - 1) = (2x - 1)(3x + 2) ලෙස ලියන්න.",
+        "විහිදවා සරල කිරීමෙන් 3x² - 5x - 5 = 0 ලබා ගන්න.",
+        "(3x - 5)(x + 1) = 0 ලෙස සාධක කරන්න.",
+        "එක් එක් සාධකය ශුන්‍යයට සමාන කරන්න."
+      ],
+      "answer": "x = 5/3 or x = -1"
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "උදාහරණය 4: අසන්න අනුක්‍රමික පූර්ණ සංඛ්‍යා",
+      "question": "අනුක්‍රමික පූර්ණ සංඛ්‍යා දෙකක ගුණිතය 12කි. එම සංඛ්‍යා දෙක සොයන්න.",
+      "steps": [
+        "Let the smaller integer be x.",
+        "The other integer is x + 1.",
+        "x(x + 1) = 12.",
+        "x² + x - 12 = 0.",
+        "(x - 3)(x + 4) = 0.",
+        "x = 3 or x = -4."
+      ],
+      "answer": "3 and 4, or -4 and -3"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "උදාහරණය 5: සෘජුකෝණාස්‍රයක වර්ගඵලය",
+      "question": "සෘජුකෝණාස්‍රාකාර ඉඩමක වර්ගඵලය 150 m² වන අතර දිග පළලට වඩා 5 m වැඩිය. දිග සහ පළල සොයන්න.",
+      "steps": [
+        "Let the width be x m.",
+        "Length = x + 5 m.",
+        "Area: x(x + 5) = 150.",
+        "x² + 5x - 150 = 0.",
+        "(x - 10)(x + 15) = 0.",
+        "A length cannot be negative, so x = 10."
+      ],
+      "answer": "Width = 10 m; Length = 15 m"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "practice",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "අභ්‍යාසය 13.2",
+      "questions": [
+        "x(x + 5) = 0",
+        "3/4 x(x + 1) = 0",
+        "(x - 4)(x + 3) = 0",
+        "x² - 2x = 0",
+        "x²/2 = 3x",
+        "x² + 7x + 12 = 0",
+        "(x - 2)(2x + 3) = x² + 2x + 4",
+        "4/x + 3/(x + 1) = 3",
+        "2/(x - 1) + 3/(x + 1) = 1",
+        "x² - 4 = 0",
+        "Solve x² - 12 = 0 by factoring.",
+        "Solve x² - 21 = 11 by factoring.",
+        "Solve x² + 17 = 37 by factoring.",
+        "The square of a number minus twice the number is 15. Find the number.",
+        "The product of two consecutive even integers is 120. Find the two integers."
+      ],
+      "instruction": "පහත වර්ගජ සමීකරණ විසඳන්න."
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "section",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "13.3 වර්ගය සම්පූර්ණ කිරීමෙන් වර්ගජ සමීකරණ විසඳීම",
+      "content": "සාධක කිරීම පහසු නොවන වර්ගජ ප්‍රකාශන සඳහා වර්ගය සම්පූර්ණ කිරීමෙන් ප්‍රකාශනය පරිපූර්ණ වර්ගයක් බවට පත් කරයි."
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "activity",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "ක්‍රියාකාරකම: සම්පූර්ණ වර්ගයක් සෑදීම",
+      "instruction": "පහත ප්‍රකාශන පරිපූර්ණ වර්ග බවට පත් කිරීමට එකතු කළ යුතු නියතය සොයන්න.",
+      "questions": [
+        "x² + 6x + ... = (x + 3)²",
+        "x² + 8x + ...",
+        "x² - 14x + ...",
+        "x² + 3x + ...",
+        "x² + bx + ...",
+        "(x + ...)² = x² + 2ax + ...",
+        "(x + b)² = x² + ... + b²",
+        "(x + m)² = x² + ... + m²"
+      ]
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "උදාහරණය 1: x² + 2x - 3 = 0",
+      "steps": [
+        "නියතය අනෙක් පසට ගෙන x² + 2x = 3 ලෙස ලියන්න.",
+        "x හි සංගුණකයේ අර්ධය 1 වේ.",
+        "දෙපසට 1 එකතු කරන්න.",
+        "x² + 2x + 1 = 4.",
+        "(x + 1)² = 4.",
+        "x + 1 = ±2."
+      ],
+      "answer": "x = 1 or x = -3"
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "උදාහරණය 2: x² - 4x + 1 = 0",
+      "steps": [
+        "x² - 4x = -1.",
+        "දෙපසට 4 එකතු කරන්න.",
+        "(x - 2)² = 3.",
+        "දෙපසම වර්ගමූල ගන්න.",
+        "x - 2 = ±√3.",
+        "√3 ≈ 1.73 භාවිත කළ විට x ≈ 3.73 හෝ 0.27."
+      ],
+      "answer": "x = 2 ± √3 ≈ 3.73 or 0.27"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "උදාහරණය 3: 2x² + 6x - 5 = 0",
+      "steps": [
+        "2 න් බෙදන්න: x² + 3x - 5/2 = 0.",
+        "x² + 3x = 5/2.",
+        "(3/2)² දෙපසට එකතු කරන්න.",
+        "(x + 3/2)² = 19/4.",
+        "x + 3/2 = ±√19/2.",
+        "√19 ≈ 4.36 භාවිත කළ විට x ≈ 0.68 හෝ -3.68."
+      ],
+      "answer": "x = (-3 ± √19)/2 ≈ 0.68 or -3.68"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "practice",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "අභ්‍යාසය 13.3",
+      "questions": [
+        "Solve x² - 2x - 4 = 0 by completing the square.",
+        "Solve x² + 8x - 2 = 0 by completing the square.",
+        "Solve x² - 6x = 4 by completing the square.",
+        "Solve x² + 4x - 8 = 0 by completing the square.",
+        "Solve x(x + 8) = 8 by completing the square.",
+        "Solve x² + x = 4 by completing the square.",
+        "Solve 2x² + 5x = 4 by completing the square.",
+        "Solve 3x² = 3x + 1/2 by completing the square.",
+        "Solve 2/(x + 3) + 1/(2x + 3) = 1 by forming a suitable quadratic equation and solving."
+      ]
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "section",
+      "subtopicId": "quadratic-formula",
+      "title": "13.4 වර්ගජ සූත්‍රය භාවිතයෙන් වර්ගජ සමීකරණ විසඳීම",
+      "content": "ax² + bx + c = 0 ආකාරයේ වර්ගජ සමීකරණයක් සඳහා වර්ගජ සූත්‍රය මඟින් මූල දෙක සෘජුව ලබා ගත හැක."
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "formula",
+      "subtopicId": "quadratic-formula",
+      "title": "වර්ගජ සූත්‍රය ලබා ගැනීම",
+      "formula": "x = (-b ± √(b² - 4ac)) / (2a)",
+      "steps": [
+        "ax² + bx + c = 0 න් ආරම්භ කරන්න.",
+        "a මගින් බෙදන්න.",
+        "(b/2a)² දෙපසට එකතු කර වර්ගය සම්පූර්ණ කරන්න.",
+        "වර්ගමූල ගෙන සරල කර x සඳහා සූත්‍රය ලබා ගන්න."
+      ]
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "concept",
+      "subtopicId": "quadratic-formula",
+      "title": "a, b සහ c හඳුනා ගැනීම",
+      "content": "ax² + bx + c = 0 හි a යනු x² හි සංගුණකය, b යනු x හි සංගුණකය සහ c යනු නියත පදයයි. ± ලකුණ නිසා x සඳහා අගයන් දෙකක් ලැබිය හැක."
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "quadratic-formula",
+      "title": "උදාහරණය 1: 2x² + 7x + 3 = 0",
+      "steps": [
+        "a = 2, b = 7, c = 3.",
+        "x = (-b ± √(b² - 4ac))/(2a) වෙත ආදේශ කරන්න.",
+        "x = (-7 ± √(49 - 24))/4.",
+        "x = (-7 ± 5)/4.",
+        "x = -1/2 හෝ x = -3."
+      ],
+      "answer": "x = -1/2 or x = -3"
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "example",
+      "subtopicId": "quadratic-formula",
+      "title": "උදාහරණය 2: 4x² - 7x + 2 = 0",
+      "steps": [
+        "a = 4, b = -7, c = 2.",
+        "x = (7 ± √17)/8.",
+        "√17 ≈ 4.12 භාවිත කරන්න.",
+        "x ≈ 1.39 හෝ x ≈ 0.36."
+      ],
+      "answer": "x ≈ 1.39 or x ≈ 0.36"
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "example",
+      "subtopicId": "quadratic-formula",
+      "title": "උදාහරණය 3: x² + 2x - 1 = 0",
+      "steps": [
+        "a = 1, b = 2, c = -1.",
+        "x = (-2 ± √8)/2.",
+        "√8 = 2√2.",
+        "√2 ≈ 1.414 භාවිත කරන්න.",
+        "x ≈ 0.414 හෝ x ≈ -2.414."
+      ],
+      "answer": "x ≈ 0.41 or x ≈ -2.41"
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "common_mistakes",
+      "title": "සාමාන්‍ය වැරදි",
+      "mistakes": [
+        "භාගීය සංගුණක නිවැරදිව ඉවත් නොකර සමගාමී සමීකරණ විසඳීම.",
+        "එක් නොදන්නා අගයක් ලැබුණු පසු අනෙක් සමීකරණය භාවිත නොකිරීම.",
+        "වර්ගජ සමීකරණයක මූල දෙකක් ලැබිය හැකි බව අමතක කිරීම.",
+        "සාධක කිරීමේදී සමීකරණය ශුන්‍යයට සමාන ආකාරයකට නොගැනීම.",
+        "වර්ගය සම්පූර්ණ කිරීමේදී එකතු කළ යුතු නියතය වැරදි ලෙස තෝරා ගැනීම.",
+        "වර්ගජ සූත්‍රයට a, b, c වැරදි ලෙස ආදේශ කිරීම."
+      ]
+    },
+    {
+      "slideNumber": 36,
+      "slideType": "summary",
+      "title": "පාඩම් සාරාංශය",
+      "points": [
+        "භාගීය සංගුණක සහිත සමගාමී සමීකරණ සුදුසු LCM භාවිතයෙන් නිඛිල සංගුණක සහිත සමාන සමීකරණ බවට පත් කළ හැක.",
+        "සමගාමී සමීකරණ එකතු කිරීම, අඩු කිරීම හෝ ආදේශ කිරීමෙන් විසඳිය හැක.",
+        "සුදුසු සාධක ඇති විට වර්ගජ සමීකරණ සාධක කිරීමෙන් විසඳිය හැක.",
+        "වර්ගය සම්පූර්ණ කිරීමෙන් වර්ගජය පරිපූර්ණ වර්ගයක් බවට පත් කරයි.",
+        "ax² + bx + c = 0 සෘජුව විසඳීමට වර්ගජ සූත්‍රය භාවිත කළ හැක.",
+        "ලැබුණු මූල මුල් සමීකරණයට ආදේශ කර පරීක්ෂා කරන්න."
+      ]
+    }
+  ]
+}

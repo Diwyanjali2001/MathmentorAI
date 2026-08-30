@@ -1,0 +1,504 @@
+{
+  "lessonId": "alg-g9-lesson-02",
+  "grade": 9,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "වීජීය ප්‍රකාශනවල සාධක",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "වීජීය ප්‍රකාශනවල සාධක",
+      "content": "පොදු සාධක හඳුනා ගැනීම, පද හතරක් සහිත ප්‍රකාශන සාධක කිරීම, වර්ගජ ත්‍රිපද සාධක කිරීම සහ වර්ග දෙකක වෙනසක් ලෙස ඇති ප්‍රකාශන සාධක කිරීම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණු",
+      "learningObjectives": [
+        "සාධක ද්විපද ප්‍රකාශන වන විට පද හතරක් සහිත වීජීය ප්‍රකාශන සාධක කිරීම.",
+        "x² + bx + c ආකාරයේ වර්ගජ ත්‍රිපද සාධක කිරීම.",
+        "වර්ග දෙකක වෙනසක් ලෙස ලියන වීජීය ප්‍රකාශන සාධක කිරීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "common-factors",
+      "title": "සාධකයක් යනු කුමක්ද?",
+      "content": "සාධකයක් යනු දෙන ලද ප්‍රකාශනය ලබා ගැනීමට තවත් සාධකයක් සමඟ ගුණ කරන සංඛ්‍යාවක්, වීජීය පදයක් හෝ වීජීය ප්‍රකාශනයකි. 2xy යනු 2, x සහ y ගුණයෙන් සෑදෙන බැවින් ඒවා 2xy හි සාධක වේ."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "concept",
+      "subtopicId": "common-factors",
+      "title": "පොදු සාධක",
+      "content": "2x + 2y හි පද දෙකටම 2 පොදු සාධකයකි. එබැවින් එය 2(x + y) ලෙස ලියිය හැක. සාධක කිරීම යනු ප්‍රකාශනයක් එහි සාධකවල ගුණිතයක් ලෙස ලිවීමයි."
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "concept",
+      "subtopicId": "common-factors",
+      "title": "විශාලතම පොදු සාධකය",
+      "content": "පද කිහිපයක සංඛ්‍යාත්මක පොදු සාධකයක් තිබේ නම් හැකි විට එහි විශාලතම පොදු සාධකය භාවිත කරන්න. උදාහරණයක් ලෙස 6x + 6y = 6(x + y)."
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "උදාහරණය 1: 3x + 12",
+      "question": "3x + 12 සාධක කරන්න.",
+      "steps": [
+        "3x සහ 12 හි විශාලතම පොදු සාධකය 3 වේ.",
+        "3 වරහනට පිටතට ගන්න.",
+        "සෑම පදයක්ම 3 න් බෙදන්න."
+      ],
+      "answer": "3(x + 4)"
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "උදාහරණය 2: 6a + 12b - 18",
+      "question": "6a + 12b - 18 සාධක කරන්න.",
+      "steps": [
+        "විශාලතම පොදු සාධකය 6 වේ.",
+        "සෑම පදයක්ම 6 න් බෙදන්න.",
+        "පොදු සාධකය වරහනෙන් පිටත ලියන්න."
+      ],
+      "answer": "6(a + 2b - 3)"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "උදාහරණය 3: -2x - 6y",
+      "question": "-2x - 6y සාධක කරන්න.",
+      "steps": [
+        "-2 පොදු සාධකයක් ලෙස ගන්න.",
+        "සෑම පදයක්ම -2 න් බෙදන්න.",
+        "ඉතිරි ප්‍රකාශනය වරහන තුළ ලියන්න."
+      ],
+      "answer": "-2(x + 3y)"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "උදාහරණය 4: 3x - 6xy",
+      "question": "3x - 6xy සාධක කරන්න.",
+      "steps": [
+        "විශාලතම පොදු සාධකය 3x වේ.",
+        "3x මගින් සෑම පදයක්ම බෙදන්න.",
+        "ලැබෙන ප්‍රකාශනය වරහන තුළ ලියන්න."
+      ],
+      "answer": "3x(1 - 2y)"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "practice",
+      "subtopicId": "common-factors",
+      "title": "අභ්‍යාසය: පොදු සාධක",
+      "questions": [
+        "8x + 12y",
+        "9a + 18y",
+        "3m + 6",
+        "20a - 30b",
+        "4p - 20q",
+        "12 - 4k",
+        "3a + 15b - 12",
+        "12a - 8b + 4",
+        "9 - 3b - 6c",
+        "-12x + 4y",
+        "-8a - 4b",
+        "-6 + 3m",
+        "ab + ac",
+        "p - pq",
+        "ab + ac - ad",
+        "3x + 6xy",
+        "6ab - 9bc",
+        "4ap + 4bp - 4ap",
+        "x³ + 2x",
+        "3m - 2nm²",
+        "6s - 12s²t"
+      ]
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "section",
+      "subtopicId": "four-term-factorisation",
+      "title": "පද හතරක් සහිත ප්‍රකාශන සාධක කිරීම",
+      "content": "පද හතරක් සහිත සමහර වීජීය ප්‍රකාශන පද යුගල දෙකකට කාණ්ඩ කර සාධක කළ හැක. එක් එක් යුගලයට පොදු සාධකයක් ගෙන පසුව පොදු ද්විපද සාධකය ලබා ගන්න."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "concept",
+      "subtopicId": "four-term-factorisation",
+      "title": "පද හතර සඳහා වර්ගඵල ආකෘතිය",
+      "content": "විශාල සෘජුකෝණාස්‍රයක් කුඩා සෘජුකෝණාස්‍ර හතරකට බෙදූ විට ax, bx, ay, by වර්ගඵල ලැබේ. එබැවින් ax + ay + bx + by = (a + b)(x + y)."
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "concept",
+      "subtopicId": "four-term-factorisation",
+      "title": "කණ්ඩායම් කිරීමේ ක්‍රමය",
+      "content": "පද හතර කාණ්ඩ දෙකකට බෙදා එක් එක් කාණ්ඩයෙන් පොදු සාධකයක් ගන්න. පසුව කාණ්ඩ දෙකටම පොදු ද්විපද සාධකය පිටතට ගන්න."
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "four-term-factorisation",
+      "title": "උදාහරණය 1: 3x + 6y + kx + 2ky",
+      "question": "3x + 6y + kx + 2ky සාධක කරන්න.",
+      "steps": [
+        "(3x + 6y) + (kx + 2ky) ලෙස කාණ්ඩ කරන්න.",
+        "3(x + 2y) + k(x + 2y) ලෙස සාධක කරන්න.",
+        "පොදු ද්විපද සාධකය පිටතට ගන්න."
+      ],
+      "answer": "(x + 2y)(3 + k)"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "example",
+      "subtopicId": "four-term-factorisation",
+      "title": "උදාහරණය 2: a² - 3a + ab - 3b",
+      "question": "a² - 3a + ab - 3b සාධක කරන්න.",
+      "steps": [
+        "(a² - 3a) + (ab - 3b) ලෙස කාණ්ඩ කරන්න.",
+        "a(a - 3) + b(a - 3) ලෙස සාධක කරන්න.",
+        "පොදු ද්විපද සාධකය පිටතට ගන්න."
+      ],
+      "answer": "(a - 3)(a + b)"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "four-term-factorisation",
+      "title": "උදාහරණය 3: x² + xy - x - y",
+      "question": "x² + xy - x - y සාධක කරන්න.",
+      "steps": [
+        "(x² + xy) - (x + y) ලෙස කාණ්ඩ කරන්න.",
+        "x(x + y) - 1(x + y) ලෙස සාධක කරන්න.",
+        "පොදු ද්විපද සාධකය පිටතට ගන්න."
+      ],
+      "answer": "(x + y)(x - 1)"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "four-term-factorisation",
+      "title": "උදාහරණය 4: ax + bx + ay + by",
+      "question": "ax + bx + ay + by සාධක කරන්න.",
+      "steps": [
+        "(ax + bx) + (ay + by) ලෙස කාණ්ඩ කරන්න.",
+        "x(a + b) + y(a + b) ලෙස සාධක කරන්න.",
+        "පොදු ද්විපද සාධකය පිටතට ගන්න."
+      ],
+      "answer": "(a + b)(x + y)"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "practice",
+      "subtopicId": "four-term-factorisation",
+      "title": "අභ්‍යාසය: පද හතරක් සාධක කිරීම",
+      "questions": [
+        "ax + ay + 3x + 3y",
+        "ax - 8a + 3x - 24",
+        "mp - mq - np + nq",
+        "ak + al - bk - bl",
+        "x² + 4x - 3x - 12",
+        "y² - 7y - 2y + 14",
+        "a² - 8a + 2a - 16",
+        "b² + 5b - 2b - 10",
+        "5 + 5x - y - xy",
+        "ax - a - x + 1"
+      ]
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "section",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "ත්‍රිපද වර්ගජ ප්‍රකාශන සාධක කිරීම",
+      "content": "පද තුනක් ඇති සහ ඒවායින් එක් පදයක් වර්ගජ පදයක් වන ප්‍රකාශනයක් වර්ගජ ත්‍රිපදයක් ලෙස හැඳින්වේ. x² + bx + c ආකාරයේ සමහර ප්‍රකාශන ද්විපද දෙකක ගුණිතයක් ලෙස ලිවිය හැක."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "මධ්‍ය පද ක්‍රමය",
+      "content": "x² + bx + c සාධක කිරීමට x² හා c හි ගුණිතයට ගැළපෙන අතර මධ්‍ය පදය bx ලබා දෙන පද දෙකක් සොයන්න. මධ්‍ය පදය පද දෙකකට බෙදා පසුව කාණ්ඩ කිරීමෙන් සාධක කරන්න."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 1: x² + 5x + 6",
+      "question": "x² + 5x + 6 සාධක කරන්න.",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය 6x² වේ.",
+        "5x = 2x + 3x ලෙස ලියන්න.",
+        "x² + 2x + 3x + 6 = x(x + 2) + 3(x + 2).",
+        "පොදු සාධකය පිටතට ගන්න."
+      ],
+      "answer": "(x + 2)(x + 3)"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 2: x² - 8x + 12",
+      "question": "x² - 8x + 12 සාධක කරන්න.",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය 12x² වේ.",
+        "-8x = -2x - 6x ලෙස ලියන්න.",
+        "x(x - 2) - 6(x - 2).",
+        "පොදු සාධකය පිටතට ගන්න."
+      ],
+      "answer": "(x - 2)(x - 6)"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 3: y² + 2y - 15",
+      "question": "y² + 2y - 15 සාධක කරන්න.",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය -15y² වේ.",
+        "2y = 5y - 3y ලෙස ලියන්න.",
+        "y(y + 5) - 3(y + 5).",
+        "පොදු සාධකය පිටතට ගන්න."
+      ],
+      "answer": "(y - 3)(y + 5)"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "උදාහරණය 4: a² - a - 20",
+      "question": "a² - a - 20 සාධක කරන්න.",
+      "steps": [
+        "පළමු හා අවසාන පදවල ගුණිතය -20a² වේ.",
+        "-a = -5a + 4a ලෙස ලියන්න.",
+        "a(a + 4) - 5(a + 4).",
+        "පොදු සාධකය පිටතට ගන්න."
+      ],
+      "answer": "(a + 4)(a - 5)"
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "practice",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "අභ්‍යාසය: වර්ගජ ත්‍රිපද",
+      "questions": [
+        "x² + 9x + 18",
+        "y² + 11y + 30",
+        "a² + 10a + 24",
+        "b² - 8b + 15",
+        "x² - 5x + 6",
+        "m² - 12m + 20",
+        "a² + a - 12",
+        "p² + 5p - 24",
+        "p² + 6p - 16",
+        "x² - x - 12",
+        "a² - 3a - 40",
+        "p² - 3p - 10",
+        "y² + 6y + 9",
+        "k² - 10k + 25",
+        "4 + 4x + x²",
+        "36 + 15x + x²",
+        "30 - 11a + a²",
+        "54 - 15y + y²"
+      ]
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "section",
+      "subtopicId": "difference-of-two-squares",
+      "title": "වර්ග දෙකක වෙනස",
+      "content": "(x - y)(x + y) = x² - y² වේ. එබැවින් x² - y² වර්ග දෙකක වෙනසක් වන අතර x - y සහ x + y එහි සාධක වේ."
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "concept",
+      "subtopicId": "difference-of-two-squares",
+      "title": "වර්ග දෙකක වෙනසෙහි සූත්‍රය",
+      "content": "a² - b² = (a - b)(a + b). අඩු කිරීමේ සංකේතයෙන් වර්ග දෙකක් අතර වෙනස නිරූපණය වන නිසා මෙය වර්ග දෙකක වෙනස ලෙස හැඳින්වේ."
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "concept",
+      "subtopicId": "difference-of-two-squares",
+      "title": "වර්ගඵලයෙන් තේරුම් ගැනීම",
+      "content": "a පැත්තක් ඇති වර්ගයකින් b පැත්තක් ඇති කුඩා වර්ගයක් කපා ඉවත් කළ විට ඉතිරි වර්ගඵලය a² - b² වේ. ඉතිරි කොටස නැවත සකස් කළ විට දිග a - b සහ පළල a + b වන සෘජුකෝණාස්‍රයක් ලැබේ. එබැවින් a² - b² = (a - b)(a + b)."
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 1: x² - 25",
+      "question": "x² - 25 සාධක කරන්න.",
+      "steps": [
+        "25 = 5² ලෙස හඳුනා ගන්න.",
+        "a² - b² = (a - b)(a + b) සූත්‍රය භාවිත කරන්න."
+      ],
+      "answer": "(x - 5)(x + 5)"
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 2: 9 - y²",
+      "question": "9 - y² සාධක කරන්න.",
+      "steps": [
+        "9 = 3² ලෙස හඳුනා ගන්න.",
+        "වර්ග දෙකක වෙනසෙහි සූත්‍රය භාවිත කරන්න."
+      ],
+      "answer": "(3 - y)(3 + y)"
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 3: 4a² - 49",
+      "question": "4a² - 49 සාධක කරන්න.",
+      "steps": [
+        "4a² = (2a)² සහ 49 = 7².",
+        "වර්ග දෙකක වෙනසෙහි සූත්‍රය යොදන්න."
+      ],
+      "answer": "(2a - 7)(2a + 7)"
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 4: 1 - 4b²",
+      "question": "1 - 4b² සාධක කරන්න.",
+      "steps": [
+        "1 = 1² සහ 4b² = (2b)².",
+        "වර්ග දෙකක වෙනසෙහි සූත්‍රය යොදන්න."
+      ],
+      "answer": "(1 - 2b)(1 + 2b)"
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 5: 2x² - 72",
+      "question": "2x² - 72 සාධක කරන්න.",
+      "steps": [
+        "පළමුව 2 පොදු සාධකය පිටතට ගන්න.",
+        "2x² - 72 = 2(x² - 36).",
+        "36 = 6².",
+        "වර්ග දෙකක වෙනසෙහි සූත්‍රය යොදන්න."
+      ],
+      "answer": "2(x - 6)(x + 6)"
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 6: වර්ග දෙකක සංඛ්‍යාත්මක වෙනස",
+      "question": "33² - 17² හි අගය සොයන්න.",
+      "steps": [
+        "a² - b² = (a - b)(a + b) සූත්‍රය භාවිත කරන්න.",
+        "33² - 17² = (33 - 17)(33 + 17).",
+        "සාධක දෙක ගණනය කරන්න."
+      ],
+      "answer": "800"
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 7: භාග සහිත වර්ග දෙකක වෙනස",
+      "question": "x²/4 - 1/9 සාධක කරන්න.",
+      "steps": [
+        "x²/4 = (x/2)².",
+        "1/9 = (1/3)².",
+        "වර්ග දෙකක වෙනසෙහි සූත්‍රය යොදන්න."
+      ],
+      "answer": "(x/2 - 1/3)(x/2 + 1/3)"
+    },
+    {
+      "slideNumber": 36,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "උදාහරණය 8: 1 - 9x²/16",
+      "question": "1 - 9x²/16 සාධක කරන්න.",
+      "steps": [
+        "1 = 1².",
+        "9x²/16 = (3x/4)².",
+        "වර්ග දෙකක වෙනසෙහි සූත්‍රය යොදන්න."
+      ],
+      "answer": "(1 - 3x/4)(1 + 3x/4)"
+    },
+    {
+      "slideNumber": 37,
+      "slideType": "practice",
+      "subtopicId": "difference-of-two-squares",
+      "title": "අභ්‍යාසය: වර්ග දෙකක වෙනස",
+      "questions": [
+        "x² - 100",
+        "m² - 36",
+        "p² - 81",
+        "4 - b²",
+        "16 - a²",
+        "64 - y²",
+        "x² - 4y²",
+        "9a² - 16b²",
+        "100x² - 1",
+        "25m² - n²",
+        "49 - 81p²",
+        "25a²b² - 9c²"
+      ]
+    },
+    {
+      "slideNumber": 38,
+      "slideType": "practice",
+      "subtopicId": "mixed-practice",
+      "title": "විවිධ අභ්‍යාස",
+      "questions": [
+        "Factorise ax + by - ay - bx by rearranging the terms as required.",
+        "Factorise 9p - 2q - 6q + 3p.",
+        "Factorise x - 12 + x².",
+        "Factorise 4 - k² - 3k.",
+        "Factorise 8x² - 50.",
+        "Factorise 3x² - 243.",
+        "Factorise a³b³ - ab.",
+        "Factorise 3 - 12q².",
+        "Find the value of 23² - 3².",
+        "Find the value of 45² - 5².",
+        "Find the value of 102² - 2²."
+      ]
+    },
+    {
+      "slideNumber": 39,
+      "slideType": "common_mistakes",
+      "title": "සාමාන්‍ය වැරදි",
+      "mistakes": [
+        "ප්‍රයෝජනවත් විශාලතම පොදු සාධකය වෙනුවට වෙනත් පොදු සාධකයක් ගැනීම.",
+        "ඍණ සාධකයක් පිටතට ගන්නා විට ලකුණු නිවැරදිව වෙනස් නොකිරීම.",
+        "පොදු ද්විපද සාධකයක් නොලැබෙන ආකාරයට පද හතර කාණ්ඩ කිරීම.",
+        "වර්ගජ ත්‍රිපදයක මධ්‍ය පද බෙදීමට වැරදි පද දෙකක් තෝරා ගැනීම.",
+        "වර්ග දෙකක එකතුවකට වර්ග දෙකක වෙනසෙහි සූත්‍රය භාවිත කිරීම.",
+        "පළමුව පොදු සාධකය ඉවත් නොකර වර්ග දෙකක වෙනසෙහි සූත්‍රය යෙදීම."
+      ]
+    },
+    {
+      "slideNumber": 40,
+      "slideType": "summary",
+      "title": "පාඩම් සාරාංශය",
+      "points": [
+        "සාධක කිරීම යනු වීජීය ප්‍රකාශනයක් සාධකවල ගුණිතයක් ලෙස ලිවීමයි.",
+        "පොදු සාධකයක් ගන්නා විට හැකි විශාලතම පොදු සාධකය භාවිත කරන්න.",
+        "පද හතරක් සහිත ප්‍රකාශන සමහර විට පද යුගල කාණ්ඩ කර සාධක කළ හැක.",
+        "x² + bx + c සඳහා මධ්‍ය පදය සුදුසු පද දෙකකට බෙදා කාණ්ඩ කිරීමෙන් සාධක කළ හැක.",
+        "වර්ග දෙකක වෙනස සඳහා a² - b² = (a - b)(a + b) යන සූත්‍රය භාවිත කරයි.",
+        "ලැබුණු සාධක ගුණ කර මුල් ප්‍රකාශනය ලැබේදැයි පරීක්ෂා කළ හැක."
+      ]
+    }
+  ]
+}

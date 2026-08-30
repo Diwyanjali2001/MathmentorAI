@@ -1,0 +1,51 @@
+{
+  "grade": 6,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessons": [
+    {
+      "lessonId": "alg-g6-lesson-01",
+      "lessonTitle": "Algebraic Symbols",
+      "order": 1,
+      "subtopics": [
+        {
+          "id": "mathematical-symbols",
+          "name": "Mathematical Symbols",
+          "order": 1
+        },
+        {
+          "id": "mathematical-expressions",
+          "name": "Mathematical Expressions",
+          "order": 2
+        },
+        {
+          "id": "problem-solving-with-symbols",
+          "name": "Using Symbols to Solve Problems",
+          "order": 3
+        },
+        {
+          "id": "known-terms",
+          "name": "Known Terms",
+          "order": 4
+        },
+        {
+          "id": "unknown-terms",
+          "name": "Unknown Terms",
+          "order": 5
+        },
+        {
+          "id": "algebraic-symbols",
+          "name": "Algebraic Symbols",
+          "order": 6
+        },
+        {
+          "id": "variables",
+          "name": "Variables",
+          "order": 7
+        }
+      ]
+    }
+  ]
+}

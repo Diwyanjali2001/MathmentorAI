@@ -1,0 +1,562 @@
+{
+  "lessonId": "alg-g9-lesson-03",
+  "grade": 9,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Algebraic Fractions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Algebraic Fractions",
+      "content": "Identifying algebraic fractions and adding and subtracting algebraic fractions."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Identify algebraic fractions.",
+        "Add and subtract algebraic fractions with integral denominators when the denominators are equal or unequal.",
+        "Add and subtract algebraic fractions with equal algebraic denominators."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "review",
+      "title": "Review: Simplifying Numerical Fractions",
+      "content": "Recall how numerical fractions are added, subtracted and simplified before working with algebraic fractions.",
+      "questions": [
+        "2/5 + 1/5",
+        "5/7 - 2/7",
+        "1/9 - 7/9 + 4/9",
+        "12/13 - 2/13 - 1/13"
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "review",
+      "title": "Review: Finding Common Denominators",
+      "content": "When denominators are unequal, convert the fractions to equivalent fractions with a common denominator before adding or subtracting.",
+      "examples": [
+        "1/2 - 1/4 = 2/4 - 1/4 = 1/4",
+        "3/4 - 2/3 = 9/12 - 8/12 = 1/12",
+        "4/5 - 3/10 - 1/3 can be written using the common denominator 30."
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "section",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Introduction to Algebraic Fractions",
+      "content": "If the numerator or denominator, or both the numerator and the denominator, of a fraction contain an algebraic term or expression, that fraction is known as an algebraic fraction."
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "example",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Example 1: Algebraic Term in the Numerator",
+      "question": "Write five algebraic fractions that have an algebraic term only in the numerator.",
+      "examples": [
+        "x/2",
+        "3x/5",
+        "7y/20",
+        "6mn/3",
+        "2t²/5"
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Example 2: Algebraic Expression in the Numerator",
+      "question": "Write five algebraic fractions that have an algebraic expression only in the numerator.",
+      "examples": [
+        "(x + 1)/5",
+        "(2x - 1)/3",
+        "(x + y)/2",
+        "(m - n)/7",
+        "(3m - 2n - 1)/10"
+      ]
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Example 3: Algebraic Term in the Denominator",
+      "question": "Write five algebraic fractions that have an algebraic term only in the denominator.",
+      "examples": [
+        "3/x",
+        "2/z",
+        "5/(2y)",
+        "4/(3xy)",
+        "3/(m²)"
+      ]
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Example 4: Algebraic Expression in the Denominator",
+      "question": "Write five algebraic fractions that have an algebraic expression only in the denominator.",
+      "examples": [
+        "3/(2x + 1)",
+        "2/(a + b)",
+        "5/(2m - n)",
+        "4/(3x - 2y)",
+        "1/(3x + cy + 2)"
+      ]
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Example 5: Algebraic Term in Both",
+      "question": "Write five algebraic fractions which have an algebraic term in both the numerator and denominator.",
+      "examples": [
+        "a/c",
+        "2a/d",
+        "2m/(3n)",
+        "4x/(5y)",
+        "2x³/(3p)"
+      ]
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Example 6: Expression in Numerator and Term in Denominator",
+      "question": "Write five algebraic fractions that have an algebraic expression in the numerator and an algebraic term in the denominator.",
+      "examples": [
+        "(x + 1)/(2x)",
+        "(2a + b)/c",
+        "(3a + d)/(4a)",
+        "(2x - 1)/c",
+        "(4x²y - a²)/b"
+      ]
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Example 7: Term in Numerator and Expression in Denominator",
+      "question": "Write five algebraic fractions that have an algebraic term in the numerator and an algebraic expression in the denominator.",
+      "examples": [
+        "x/(2x + 5)",
+        "4xy/(5b + d)",
+        "3c/(a + b)",
+        "4xy/(5x - 3)",
+        "a²/(a - b)"
+      ]
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Example 8: Expressions in Both",
+      "question": "Write five algebraic fractions that have algebraic expressions in both the numerator and denominator.",
+      "examples": [
+        "(x + 1)/(2x - 1)",
+        "(x + y)/(3x + 2y)",
+        "(3x - 4)/(x + 1)",
+        "(4m - 3n)/(5m + 2n)",
+        "(4x - y)/(2x + 3y - 4)"
+      ]
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "section",
+      "subtopicId": "adding-subtracting-integral-equal-denominators",
+      "title": "Adding and Subtracting Algebraic Fractions with Equal Integral Denominators",
+      "content": "Algebraic fractions with equal integral denominators can be added or subtracted in the same way as numerical fractions with equal denominators."
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-equal-denominators",
+      "title": "Example 1: Equal Denominators",
+      "question": "Express 5x/9 + 2x/9 as a single fraction.",
+      "steps": [
+        "The denominators are equal.",
+        "Add the numerators and keep the common denominator 9.",
+        "5x/9 + 2x/9 = 7x/9."
+      ],
+      "answer": "7x/9"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-equal-denominators",
+      "title": "Example 2: Subtraction",
+      "question": "Simplify 5y/7 - 3y/7.",
+      "steps": [
+        "The denominators are equal.",
+        "Subtract the numerators.",
+        "5y/7 - 3y/7 = 2y/7."
+      ],
+      "answer": "2y/7"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-equal-denominators",
+      "title": "Example 3: Simplifying the Result",
+      "question": "Simplify 4x/15 + 7x/15 - 2x/15.",
+      "steps": [
+        "Combine the numerators: 4x + 7x - 2x = 9x.",
+        "Write 9x/15.",
+        "Divide numerator and denominator by 3."
+      ],
+      "answer": "3x/5"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-equal-denominators",
+      "title": "Example 4: Algebraic Expressions in Numerators",
+      "question": "Simplify (x + 1)/5 + (x + 2)/5.",
+      "steps": [
+        "The denominators are equal.",
+        "Add the numerators.",
+        "x + 1 + x + 2 = 2x + 3."
+      ],
+      "answer": "(2x + 3)/5"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-equal-denominators",
+      "title": "Example 5: Subtracting an Expression",
+      "question": "Simplify (2b + 3)/7 - (b + 2)/7.",
+      "steps": [
+        "Write the numerator to be subtracted inside brackets.",
+        "Subtract: 2b + 3 - (b + 2).",
+        "Simplify the numerator."
+      ],
+      "answer": "(b + 1)/7"
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-equal-denominators",
+      "title": "Example 6: Three Fractions",
+      "question": "Simplify (3m + 2n)/5 - (2m - n)/10 - (3m - 2n)/15.",
+      "steps": [
+        "The L.C.M. of 5, 10 and 15 is 30.",
+        "Convert all fractions to denominator 30.",
+        "Combine the numerators carefully.",
+        "Simplify the result."
+      ],
+      "answer": "(6m + 19n)/30"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "practice",
+      "subtopicId": "adding-subtracting-integral-equal-denominators",
+      "title": "Practice: Equal Integral Denominators",
+      "questions": [
+        "Simplify 5x/9 + 2x/9.",
+        "Simplify 5y/7 - 3y/7.",
+        "Simplify 4x/15 + 7x/15 - 2x/15.",
+        "Simplify (x + 1)/5 + (x + 2)/5.",
+        "Simplify (2b + 3)/7 - (b + 2)/7.",
+        "Simplify (3m + 2n)/5 - (2m - n)/10 - (3m - 2n)/15."
+      ]
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "section",
+      "subtopicId": "adding-subtracting-integral-unequal-denominators",
+      "title": "Adding and Subtracting Algebraic Fractions with Unequal Integral Denominators",
+      "content": "When integral denominators are unequal, take the least common multiple of the denominators and convert the fractions into equivalent fractions with that common denominator."
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-unequal-denominators",
+      "title": "Example 1: 2y/5 + y/4",
+      "question": "Simplify 2y/5 + y/4.",
+      "steps": [
+        "The L.C.M. of 5 and 4 is 20.",
+        "Convert 2y/5 to 8y/20.",
+        "Convert y/4 to 5y/20.",
+        "Add the numerators."
+      ],
+      "answer": "13y/20"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-unequal-denominators",
+      "title": "Example 2: 2t/3 - t/2",
+      "question": "Simplify 2t/3 - t/2.",
+      "steps": [
+        "The L.C.M. of 3 and 2 is 6.",
+        "Convert the fractions to denominator 6.",
+        "4t/6 - 3t/6 = t/6."
+      ],
+      "answer": "t/6"
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-unequal-denominators",
+      "title": "Example 3: Three Unequal Denominators",
+      "question": "Simplify 3y/2 - 4y/5 + 3y/4.",
+      "steps": [
+        "The L.C.M. of 2, 4 and 5 is 20.",
+        "Convert each fraction to denominator 20.",
+        "Combine the numerators: 30y - 16y + 15y.",
+        "Write the answer in simplest form."
+      ],
+      "answer": "29y/20"
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-unequal-denominators",
+      "title": "Example 4: Expressions in the Numerator",
+      "question": "Simplify (x + 1)/2 + (2x + 1)/3.",
+      "steps": [
+        "The L.C.M. of 2 and 3 is 6.",
+        "Convert both fractions to denominator 6.",
+        "Add the expanded numerators.",
+        "Simplify."
+      ],
+      "answer": "(7x + 5)/6"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-unequal-denominators",
+      "title": "Example 5: Subtraction with Expressions",
+      "question": "Simplify (5y - 1)/6 - (3y - 2)/4.",
+      "steps": [
+        "The L.C.M. of 6 and 4 is 12.",
+        "Convert both fractions to denominator 12.",
+        "Expand by multiplying by 2 and by 3.",
+        "Subtract using brackets."
+      ],
+      "answer": "(y + 4)/12"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-integral-unequal-denominators",
+      "title": "Example 6: Three Fractions with Unequal Denominators",
+      "question": "Simplify (3m + 2n)/5 - (2m - n)/10 - (3m - 2n)/15.",
+      "steps": [
+        "The L.C.M. of 5, 10 and 15 is 30.",
+        "Convert all three fractions to denominator 30.",
+        "Expand and combine the numerators.",
+        "Simplify the result."
+      ],
+      "answer": "(6m + 19n)/30"
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "practice",
+      "subtopicId": "adding-subtracting-integral-unequal-denominators",
+      "title": "Exercise 26.2: Unequal Integral Denominators",
+      "questions": [
+        "Simplify and give the answer in the simplest form: a/3 + a/6.",
+        "Simplify and give the answer in the simplest form: b/4 + b/12.",
+        "Simplify and give the answer in the simplest form: 5x/3 - x/6.",
+        "Simplify and give the answer in the simplest form: 3y/4 - 5y/16.",
+        "Simplify and give the answer in the simplest form: a/2 + a/3.",
+        "Simplify and give the answer in the simplest form: c/3 - c/4.",
+        "Simplify 3n/7 + n/5.",
+        "Simplify 3d/10 + 2d/15.",
+        "Simplify 5m/6 - 3m/10.",
+        "Simplify a/2 + a/3 + a/4.",
+        "Simplify c/5 + 3c/10 + 2c/15.",
+        "Simplify 3x/5 + x/6 - 2x/15.",
+        "Simplify 3n/4 - 3n/8 - n/2.",
+        "Simplify expressions with algebraic numerators over unequal integral denominators."
+      ]
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "section",
+      "subtopicId": "adding-subtracting-equal-algebraic-denominators",
+      "title": "Adding and Subtracting Algebraic Fractions with Equal Algebraic Denominators",
+      "content": "When algebraic denominators are equal, add or subtract the numerators just as with numerical fractions."
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-equal-algebraic-denominators",
+      "title": "Example 1: Equal Algebraic Denominator",
+      "question": "Simplify 4/(7m) + 2/(7m).",
+      "steps": [
+        "The denominators are equal.",
+        "Add the numerators."
+      ],
+      "answer": "6/(7m)"
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-equal-algebraic-denominators",
+      "title": "Example 2: Simplifying a Common Factor",
+      "question": "Simplify 5/(6n) - 1/(6n).",
+      "steps": [
+        "Subtract the numerators: (5 - 1)/(6n).",
+        "Simplify 4/(6n) by dividing numerator and denominator by 2."
+      ],
+      "answer": "2/(3n)"
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-equal-algebraic-denominators",
+      "title": "Example 3: Algebraic Numerators",
+      "question": "Simplify 3a/(4b) + 1/(4b) - a/(4b).",
+      "steps": [
+        "The denominator is common.",
+        "Combine the numerators: 3a + 1 - a."
+      ],
+      "answer": "(2a + 1)/(4b)"
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-equal-algebraic-denominators",
+      "title": "Example 4: Equal Algebraic Expressions in Denominator",
+      "question": "Simplify 3/(x + 1) + 2/(x + 1).",
+      "steps": [
+        "The denominators are equal.",
+        "Add the numerators."
+      ],
+      "answer": "5/(x + 1)"
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-equal-algebraic-denominators",
+      "title": "Example 5: Subtraction",
+      "question": "Simplify 7/(x - 3) - 4/(x - 3).",
+      "steps": [
+        "The common denominator is x - 3.",
+        "Subtract 4 from 7."
+      ],
+      "answer": "3/(x - 3)"
+    },
+    {
+      "slideNumber": 36,
+      "slideType": "practice",
+      "subtopicId": "adding-subtracting-equal-algebraic-denominators",
+      "title": "Exercise 26.3: Equal Algebraic Denominators",
+      "questions": [
+        "Simplify 5/a + 2/a.",
+        "Simplify 8/x + 2/x.",
+        "Simplify 3/y - 1/y.",
+        "Simplify 4/(3y) - 2/(3y).",
+        "Simplify 3/5 + 2/5t.",
+        "Simplify h/(2k) + 5h/(2k).",
+        "Simplify 7/(2n) + 3/(2n) - 1/(2n).",
+        "Simplify 8/(3y) - 4/(3y) - 1/(3y).",
+        "Simplify 5/m + 2/m + 1/m.",
+        "Simplify 8/(7xy) - 8/(7xy) + 8/(7xy)."
+      ]
+    },
+    {
+      "slideNumber": 37,
+      "slideType": "section",
+      "subtopicId": "adding-subtracting-unequal-algebraic-denominators",
+      "title": "Adding and Subtracting Algebraic Fractions with Unequal Algebraic Denominators",
+      "content": "When algebraic denominators are unequal, convert the fractions to equivalent fractions with a common algebraic denominator before combining the numerators."
+    },
+    {
+      "slideNumber": 38,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-unequal-algebraic-denominators",
+      "title": "Example 1: Different Algebraic Denominators",
+      "question": "Simplify 5x/(2x + 1) + 3x/(2x + 1).",
+      "steps": [
+        "The denominators are equal, so combine the numerators.",
+        "5x + 3x = 8x."
+      ],
+      "answer": "8x/(2x + 1)"
+    },
+    {
+      "slideNumber": 39,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-unequal-algebraic-denominators",
+      "title": "Example 2: 7y/(3y - 1) - 2y/(3y - 1)",
+      "question": "Simplify 7y/(3y - 1) - 2y/(3y - 1).",
+      "steps": [
+        "The denominators are equal.",
+        "Subtract the numerators."
+      ],
+      "answer": "5y/(3y - 1)"
+    },
+    {
+      "slideNumber": 40,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-unequal-algebraic-denominators",
+      "title": "Example 3: Equal Algebraic Denominator with Expressions",
+      "question": "Simplify (2x - 1)/(5x + 1) + (3x + 2)/(5x + 1).",
+      "steps": [
+        "The common denominator is 5x + 1.",
+        "Add the numerators: 2x - 1 + 3x + 2.",
+        "Simplify the numerator."
+      ],
+      "answer": "1"
+    },
+    {
+      "slideNumber": 41,
+      "slideType": "example",
+      "subtopicId": "adding-subtracting-unequal-algebraic-denominators",
+      "title": "Example 4: Subtracting an Algebraic Expression",
+      "question": "Simplify (9m - 1)/(5m - 1) + 3m/(5m - 1) - (2m + 1)/(5m - 1).",
+      "steps": [
+        "Use the common denominator 5m - 1.",
+        "Put the algebraic expression being subtracted inside brackets.",
+        "Expand and simplify the numerator.",
+        "Separate the common factor in the numerator and simplify."
+      ],
+      "answer": "2"
+    },
+    {
+      "slideNumber": 42,
+      "slideType": "practice",
+      "subtopicId": "adding-subtracting-unequal-algebraic-denominators",
+      "title": "Exercise 26.4",
+      "questions": [
+        "Simplify k/(3k - 1) + 2/(3k - 1).",
+        "Simplify 2h/(5h - 2) - h/(5h - 2).",
+        "Simplify 3t/(3t - 1) - 1/(3t - 1).",
+        "Simplify (2k + 1)/(5k + 1) - (k - 2)/(5k + 1)."
+      ]
+    },
+    {
+      "slideNumber": 43,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Adding or subtracting denominators instead of only combining numerators when denominators are the same.",
+        "Using an incorrect common denominator when denominators are unequal.",
+        "Forgetting to multiply both numerator and denominator when making an equivalent fraction.",
+        "Dropping brackets when subtracting an algebraic expression in the numerator.",
+        "Failing to simplify the final fraction."
+      ]
+    },
+    {
+      "slideNumber": 44,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "A fraction with an algebraic term or expression in its numerator or denominator is an algebraic fraction.",
+        "Equal integral denominators can be combined by adding or subtracting the numerators.",
+        "Unequal integral denominators require a common denominator, usually the L.C.M.",
+        "Equal algebraic denominators are handled by combining the numerators.",
+        "When an algebraic expression is subtracted, keep it inside brackets while simplifying.",
+        "Always give the final answer in its simplest form."
+      ]
+    }
+  ]
+}

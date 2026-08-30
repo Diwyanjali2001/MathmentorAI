@@ -1,0 +1,109 @@
+{
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessons": [
+    {
+      "lessonId": "alg-g10-lesson-01",
+      "lessonTitle": "Binomial Expressions",
+      "order": 1,
+      "subtopics": [
+        {
+          "id": "product-of-two-binomial-expressions",
+          "name": "Product of Two Binomial Expressions",
+          "order": 1
+        },
+        {
+          "id": "square-of-binomial-expression",
+          "name": "Square of a Binomial Expression",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "lessonId": "alg-g10-lesson-02",
+      "lessonTitle": "Factors of Quadratic Expressions",
+      "order": 2,
+      "subtopics": [
+        {
+          "id": "factorising-quadratic-expressions",
+          "name": "Factorising Quadratic Expressions",
+          "order": 1
+        },
+        {
+          "id": "factorising-difference-of-two-squares",
+          "name": "Factorising the Difference of Two Squares",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "lessonId": "alg-g10-lesson-03",
+      "lessonTitle": "Least Common Multiple of Algebraic Expressions",
+      "order": 3,
+      "subtopics": [
+        {
+          "id": "lcm-of-numbers",
+          "name": "Finding the Least Common Multiple of Numbers",
+          "order": 1
+        },
+        {
+          "id": "lcm-of-algebraic-expressions",
+          "name": "Finding the Least Common Multiple of Algebraic Expressions",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "lessonId": "alg-g10-lesson-04",
+      "lessonTitle": "Algebraic Fractions",
+      "order": 4,
+      "subtopics": [
+        {
+          "id": "simplifying-algebraic-fractions",
+          "name": "Simplifying Algebraic Fractions",
+          "order": 1
+        },
+        {
+          "id": "unequal-algebraic-terms-in-denominators",
+          "name": "Simplifying Algebraic Fractions with Unequal Algebraic Terms in the Denominator",
+          "order": 2
+        },
+        {
+          "id": "unequal-binomial-expressions-in-denominators",
+          "name": "Simplifying Algebraic Fractions with Unequal Binomial Expressions in the Denominators",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "lessonId": "alg-g10-lesson-05",
+      "lessonTitle": "Equations",
+      "order": 5,
+      "subtopics": [
+        {
+          "id": "solving-simple-equations",
+          "name": "Solving Simple Equations",
+          "order": 1
+        },
+        {
+          "id": "equations-with-algebraic-fractions",
+          "name": "Simple Equations with Algebraic Fractions",
+          "order": 2
+        },
+        {
+          "id": "simultaneous-equations",
+          "name": "Simultaneous Equations",
+          "order": 3
+        },
+        {
+          "id": "quadratic-equations-using-factors",
+          "name": "Quadratic Equations Using Factors",
+          "order": 4
+        }
+      ]
+    }
+  ]
+}

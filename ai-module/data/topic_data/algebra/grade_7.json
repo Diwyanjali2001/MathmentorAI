@@ -1,0 +1,41 @@
+{
+  "grade": 7,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessons": [
+    {
+      "lessonId": "alg-g7-lesson-01",
+      "lessonTitle": "Algebraic Expressions",
+      "order": 1,
+      "subtopics": [
+        {
+          "id": "constructing-expressions",
+          "name": "Constructing Algebraic Expressions",
+          "order": 1
+        },
+        {
+          "id": "more-on-constructing-expressions",
+          "name": "More on Constructing Algebraic Expressions",
+          "order": 2
+        },
+        {
+          "id": "two-unknown-terms",
+          "name": "Algebraic Expressions Having Two Unknown Terms",
+          "order": 3
+        },
+        {
+          "id": "simplifying-expressions",
+          "name": "Simplifying Algebraic Expressions",
+          "order": 4
+        },
+        {
+          "id": "substitution",
+          "name": "Substituting Values for the Unknowns in an Algebraic Expression",
+          "order": 5
+        }
+      ]
+    }
+  ]
+}

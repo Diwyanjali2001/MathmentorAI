@@ -1,0 +1,65 @@
+{
+  "grade": 11,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessons": [
+    {
+      "lessonId": "alg-g11-lesson-01",
+      "lessonTitle": "Binomial Expressions",
+      "order": 1,
+      "subtopics": [
+        {
+          "id": "cube-of-a-binomial-expression",
+          "name": "Cube of a Binomial Expression",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "alg-g11-lesson-02",
+      "lessonTitle": "Algebraic Fractions",
+      "order": 2,
+      "subtopics": [
+        {
+          "id": "multiplying-algebraic-fractions",
+          "name": "Multiplying Algebraic Fractions",
+          "order": 1
+        },
+        {
+          "id": "dividing-algebraic-fractions",
+          "name": "Dividing Algebraic Fractions",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "lessonId": "alg-g11-lesson-03",
+      "lessonTitle": "Equations",
+      "order": 3,
+      "subtopics": [
+        {
+          "id": "simultaneous-equations-fractional-coefficients",
+          "name": "Simultaneous Equations with Fractional Coefficients",
+          "order": 1
+        },
+        {
+          "id": "quadratic-equations-by-factorisation",
+          "name": "Solving Quadratic Equations by Factorisation",
+          "order": 2
+        },
+        {
+          "id": "quadratic-equations-completing-square",
+          "name": "Solving Quadratic Equations by Completing the Square",
+          "order": 3
+        },
+        {
+          "id": "quadratic-formula",
+          "name": "Solving Quadratic Equations by Using the Quadratic Formula",
+          "order": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "6": {
+    "current_grade": 6,
+    "accessible_grades": [6]
+  },
+  "7": {
+    "current_grade": 7,
+    "accessible_grades": [6, 7]
+  },
+  "8": {
+    "current_grade": 8,
+    "accessible_grades": [6, 7, 8]
+  },
+  "9": {
+    "current_grade": 9,
+    "accessible_grades": [6, 7, 8, 9]
+  },
+  "10": {
+    "current_grade": 10,
+    "accessible_grades": [6, 7, 8, 9, 10]
+  },
+  "11": {
+    "current_grade": 11,
+    "accessible_grades": [6, 7, 8, 9, 10, 11]
+  }
+}
