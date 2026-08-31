@@ -1,4 +1,3 @@
-<img width="707" height="563" alt="Screenshot from 2026-08-28 21-38-31" src="https://github.com/user-attachments/assets/19573eaa-ba2d-4011-9488-bacee1de55c4" /># Math Mentor AI
 
 ## AI-Powered Adaptive Mathematics Learning System
 
@@ -17,6 +16,8 @@ Math Mentor AI addresses this problem by analysing student quiz performance and 
 The system follows a continuous learning process:
 
 **Lessons → Quizzes → Results → Performance Analysis → Weakness Detection → Recommendations → AI Tutor**
+<img width="707" height="563" alt="Screenshot from 2026-08-28 21-38-31" src="https://github.com/user-attachments/assets/19573eaa-ba2d-4011-9488-bacee1de55c4" />
+# Math Mentor AI
 
 Students can learn Mathematics through lessons, practise using quizzes, monitor their progress, and receive AI-powered explanations when they have difficulty understanding a problem.
 
