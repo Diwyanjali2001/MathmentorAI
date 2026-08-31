@@ -6,13 +6,20 @@ const quizStore = create((set) => ({
   selectedQuiz: null,
   questions: [],
   attempts: [],
+
   currentQuestion: 0,
   answers: {},
+
+  aiQuiz: null,
+
   loading: false,
   error: null,
 
   fetchQuizzes: async () => {
-    set({ loading: true, error: null });
+    set({
+      loading: true,
+      error: null,
+    });
 
     try {
       const quizzes = await quizService.getAll();
@@ -26,7 +33,9 @@ const quizStore = create((set) => ({
     } catch (error) {
       set({
         loading: false,
-        error: error.response?.data?.message || "Failed to load quizzes",
+        error:
+          error.response?.data?.message ||
+          "Failed to load quizzes",
       });
 
       throw error;
@@ -34,25 +43,95 @@ const quizStore = create((set) => ({
   },
 
   fetchQuiz: async (quizId) => {
-    const quiz = await quizService.getById(quizId);
-
     set({
-      selectedQuiz: quiz,
+      loading: true,
+      error: null,
     });
 
-    return quiz;
+    try {
+      const quiz = await quizService.getById(quizId);
+
+      set({
+        selectedQuiz: quiz,
+        loading: false,
+      });
+
+      return quiz;
+    } catch (error) {
+      set({
+        loading: false,
+        error:
+          error.response?.data?.message ||
+          "Failed to load quiz",
+      });
+
+      throw error;
+    }
   },
 
   fetchQuestions: async (quizId) => {
-    const questions = await quizService.getQuestions(quizId);
-
     set({
-      questions,
+      loading: true,
+      error: null,
+    });
+
+    try {
+      const questions =
+        await quizService.getQuestions(quizId);
+
+      set({
+        questions,
+        currentQuestion: 0,
+        answers: {},
+        loading: false,
+      });
+
+      return questions;
+    } catch (error) {
+      set({
+        loading: false,
+        error:
+          error.response?.data?.message ||
+          "Failed to load questions",
+      });
+
+      throw error;
+    }
+  },
+
+  generateAIQuiz: async (data) => {
+    set({
+      loading: true,
+      error: null,
+      aiQuiz: null,
+      questions: [],
       currentQuestion: 0,
       answers: {},
     });
 
-    return questions;
+    try {
+      const quiz =
+        await quizService.generateAIQuiz(data);
+
+      set({
+        aiQuiz: quiz,
+        questions: quiz.questions || [],
+        currentQuestion: 0,
+        answers: {},
+        loading: false,
+      });
+
+      return quiz;
+    } catch (error) {
+      set({
+        loading: false,
+        error:
+          error.response?.data?.message ||
+          "Failed to generate AI quiz",
+      });
+
+      throw error;
+    }
   },
 
   setAnswer: (questionId, answer) => {
@@ -68,7 +147,7 @@ const quizStore = create((set) => ({
     set((state) => ({
       currentQuestion: Math.min(
         state.currentQuestion + 1,
-        state.questions.length - 1
+        Math.max(state.questions.length - 1, 0)
       ),
     }));
   },
@@ -83,31 +162,82 @@ const quizStore = create((set) => ({
   },
 
   fetchMyAttempts: async () => {
-    const attempts = await quizService.getMyAttempts();
-
     set({
-      attempts,
+      loading: true,
+      error: null,
     });
 
-    return attempts;
+    try {
+      const attempts =
+        await quizService.getMyAttempts();
+
+      set({
+        attempts,
+        loading: false,
+      });
+
+      return attempts;
+    } catch (error) {
+      set({
+        loading: false,
+        error:
+          error.response?.data?.message ||
+          "Failed to load attempts",
+      });
+
+      throw error;
+    }
   },
 
   createAttempt: async (data) => {
-    const attempt = await quizService.createAttempt(data);
+    set({
+      loading: true,
+      error: null,
+    });
 
-    set((state) => ({
-      attempts: [...state.attempts, attempt],
-    }));
+    try {
+      const attempt =
+        await quizService.createAttempt(data);
 
-    return attempt;
+      set((state) => ({
+        attempts: [
+          ...state.attempts,
+          attempt,
+        ],
+        loading: false,
+      }));
+
+      return attempt;
+    } catch (error) {
+      set({
+        loading: false,
+        error:
+          error.response?.data?.message ||
+          "Failed to create quiz attempt",
+      });
+
+      throw error;
+    }
   },
 
   resetQuiz: () => {
     set({
       selectedQuiz: null,
+      aiQuiz: null,
       questions: [],
       currentQuestion: 0,
       answers: {},
+      error: null,
+    });
+  },
+
+  clearAIQuiz: () => {
+    set({
+      aiQuiz: null,
+      questions: [],
+      currentQuestion: 0,
+      answers: {},
+      error: null,
     });
   },
 }));

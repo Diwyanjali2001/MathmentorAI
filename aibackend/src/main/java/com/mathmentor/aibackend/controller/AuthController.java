@@ -29,23 +29,13 @@ import org.springframework.web.bind.annotation.*;
 @RequiredArgsConstructor
 public class AuthController {
 
-
     private final AuthService authService;
-
     private final OTPService otpService;
-
     private final PasswordResetService passwordResetService;
 
 
     // =========================================================
     // REGISTER
-    // =========================================================
-    //
-    // POST /api/auth/register
-    //
-    // After successful registration:
-    // User is created and registration OTP is sent.
-    //
     // =========================================================
 
     @PostMapping("/register")
@@ -67,12 +57,6 @@ public class AuthController {
     // =========================================================
     // LOGIN
     // =========================================================
-    //
-    // POST /api/auth/login
-    //
-    // Returns JWT token.
-    //
-    // =========================================================
 
     @PostMapping("/login")
     public ResponseEntity<LoginResponse> login(
@@ -82,18 +66,12 @@ public class AuthController {
         LoginResponse response =
                 authService.login(request);
 
-        return ResponseEntity.ok(
-                response
-        );
+        return ResponseEntity.ok(response);
     }
 
 
     // =========================================================
     // VERIFY REGISTRATION OTP
-    // =========================================================
-    //
-    // POST /api/auth/verify-otp
-    //
     // =========================================================
 
     @PostMapping("/verify-otp")
@@ -112,10 +90,6 @@ public class AuthController {
     // =========================================================
     // RESEND REGISTRATION OTP
     // =========================================================
-    //
-    // POST /api/auth/resend-otp
-    //
-    // =========================================================
 
     @PostMapping("/resend-otp")
     public ResponseEntity<String> resendOTP(
@@ -133,20 +107,13 @@ public class AuthController {
     // =========================================================
     // FORGOT PASSWORD
     // =========================================================
-    //
-    // POST /api/auth/forgot-password
-    //
-    // Sends password reset OTP.
-    //
-    // =========================================================
 
     @PostMapping("/forgot-password")
     public ResponseEntity<String> forgotPassword(
             @RequestBody ForgotPasswordRequest request
     ) {
 
-        passwordResetService
-                .forgotPassword(request);
+        passwordResetService.forgotPassword(request);
 
         return ResponseEntity.ok(
                 "Password reset OTP has been sent to your email."
@@ -157,18 +124,13 @@ public class AuthController {
     // =========================================================
     // VERIFY RESET OTP
     // =========================================================
-    //
-    // POST /api/auth/verify-reset-otp
-    //
-    // =========================================================
 
     @PostMapping("/verify-reset-otp")
     public ResponseEntity<String> verifyResetOTP(
             @RequestBody VerifyResetOTPRequest request
     ) {
 
-        passwordResetService
-                .verifyResetOTP(request);
+        passwordResetService.verifyResetOTP(request);
 
         return ResponseEntity.ok(
                 "Reset OTP verified successfully."
@@ -179,18 +141,13 @@ public class AuthController {
     // =========================================================
     // RESET PASSWORD
     // =========================================================
-    //
-    // POST /api/auth/reset-password
-    //
-    // =========================================================
 
     @PostMapping("/reset-password")
     public ResponseEntity<String> resetPassword(
             @RequestBody ResetPasswordRequest request
     ) {
 
-        passwordResetService
-                .resetPassword(request);
+        passwordResetService.resetPassword(request);
 
         return ResponseEntity.ok(
                 "Password reset successfully."
@@ -201,23 +158,13 @@ public class AuthController {
     // =========================================================
     // CHANGE PASSWORD
     // =========================================================
-    //
-    // POST /api/auth/change-password
-    //
-    // This endpoint requires JWT authentication.
-    //
-    // The user's email is obtained from the authenticated
-    // SecurityContext instead of accepting it from the client.
-    //
-    // =========================================================
 
     @PostMapping("/change-password")
     public ResponseEntity<String> changePassword(
             @RequestBody ChangePasswordRequest request
     ) {
 
-        String email =
-                getAuthenticatedUserEmail();
+        String email = getAuthenticatedUserEmail();
 
         passwordResetService.changePassword(
                 email,
@@ -232,13 +179,6 @@ public class AuthController {
 
     // =========================================================
     // LOGOUT
-    // =========================================================
-    //
-    // POST /api/auth/logout
-    //
-    // JWT is stateless, so actual token removal is handled
-    // by the frontend/client.
-    //
     // =========================================================
 
     @PostMapping("/logout")
@@ -264,7 +204,6 @@ public class AuthController {
                         .getContext()
                         .getAuthentication();
 
-
         if (authentication == null ||
                 !authentication.isAuthenticated() ||
                 authentication.getName() == null ||
@@ -274,7 +213,6 @@ public class AuthController {
                     "Authenticated user not found"
             );
         }
-
 
         return authentication
                 .getName()

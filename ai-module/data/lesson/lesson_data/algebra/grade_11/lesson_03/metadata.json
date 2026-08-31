@@ -1,0 +1,18 @@
+{
+  "lessonId": "alg-g11-lesson-03",
+  "grade": 11,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonNumber": 3,
+  "title": "Equations",
+  "languages": [
+    "en",
+    "si"
+  ],
+  "availableLanguages": {
+    "en": true,
+    "si": true
+  }
+}

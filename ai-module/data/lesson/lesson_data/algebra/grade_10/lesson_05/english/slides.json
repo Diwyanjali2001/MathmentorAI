@@ -1,0 +1,365 @@
+{
+  "lessonId": "alg-g10-lesson-05",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Equations",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Equations",
+      "content": "Constructing and solving simple equations with algebraic fractions, simultaneous equations, and quadratic equations."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Construct and solve simple equations with algebraic fractions.",
+        "Construct and solve simultaneous equations.",
+        "Solve quadratic equations using factors."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "section",
+      "subtopicId": "review-simple-equations",
+      "title": "Guiding Exercise: Simple Equations",
+      "content": "Revise solving equations before moving to equations involving algebraic fractions and two unknowns."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "practice",
+      "subtopicId": "review-simple-equations",
+      "title": "Review Exercise",
+      "instruction": "Solve the following equations.",
+      "questions": [
+        "2x + 3 = 11",
+        "3x - 5 = 16",
+        "4(x + 2) = 24",
+        "5x/2 = 20",
+        "x/3 + 2 = 7",
+        "2x - 3 = x + 5"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "section",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "15.1 Simple Equations with Algebraic Fractions",
+      "content": "Some word problems and equations contain fractions with unknown quantities. Such equations can be solved by using the same equation-solving principles, while paying attention to the denominators."
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "concept",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "Solving an Equation with a Fraction",
+      "content": "First identify the unknown. Then clear the denominators by multiplying both sides by a suitable common denominator. After that, solve the resulting simple equation."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "Example 1",
+      "question": "Solve x/4 + 1 = 4.",
+      "steps": [
+        "Subtract 1 from both sides: x/4 = 3.",
+        "Multiply both sides by 4.",
+        "x = 12."
+      ],
+      "answer": "x = 12"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "Example 2",
+      "question": "Solve 2x/3 - 5 = 7.",
+      "steps": [
+        "Add 5 to both sides: 2x/3 = 12.",
+        "Multiply both sides by 3: 2x = 36.",
+        "Divide by 2."
+      ],
+      "answer": "x = 18"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "Example 3",
+      "question": "Solve x/2 + x/3 = 10.",
+      "steps": [
+        "The LCM of 2 and 3 is 6.",
+        "Multiply the whole equation by 6.",
+        "3x + 2x = 60.",
+        "5x = 60."
+      ],
+      "answer": "x = 12"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "Example 4",
+      "question": "Solve (x + 1)/2 - (x - 1)/3 = 2.",
+      "steps": [
+        "The LCM of 2 and 3 is 6.",
+        "Multiply both sides by 6.",
+        "3(x + 1) - 2(x - 1) = 12.",
+        "3x + 3 - 2x + 2 = 12.",
+        "x + 5 = 12."
+      ],
+      "answer": "x = 7"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "concept",
+      "subtopicId": "word-problems-with-fractions",
+      "title": "Constructing an Equation from a Word Problem",
+      "content": "When solving a word problem, let the unknown quantity be x. Translate the information into an equation, then solve the equation and state the answer using the original context."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "word-problems-with-fractions",
+      "title": "Word Problem Example",
+      "question": "A quantity and half of the same quantity have a total of 36. Find the quantity.",
+      "steps": [
+        "Let the quantity be x.",
+        "Form the equation: x + x/2 = 36.",
+        "Multiply by 2: 2x + x = 72.",
+        "3x = 72."
+      ],
+      "answer": "x = 24"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "practice",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "Practice: Simple Equations with Fractions",
+      "questions": [
+        "x/5 + 2 = 8",
+        "3x/4 = 18",
+        "x/2 + x/5 = 14",
+        "(x + 2)/3 = 7",
+        "(2x - 1)/5 = 9",
+        "x/3 - x/6 = 5"
+      ]
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "section",
+      "subtopicId": "simultaneous-equations",
+      "title": "15.2 Simultaneous Equations",
+      "content": "When two unknowns occur in two different equations, the equations can be solved simultaneously to find the values of both unknowns."
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations",
+      "title": "What Makes Equations Simultaneous?",
+      "content": "The same two unknowns occur in both equations. The required solution must satisfy both equations at the same time."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations",
+      "title": "Example 1: Two Unknowns",
+      "question": "Solve 2x + 3y = 13 and x + 2y = 8.",
+      "steps": [
+        "From the second equation, x = 8 - 2y.",
+        "Substitute into the first equation.",
+        "2(8 - 2y) + 3y = 13.",
+        "16 - y = 13.",
+        "y = 3.",
+        "x = 8 - 2(3) = 2."
+      ],
+      "answer": "x = 2, y = 3"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations",
+      "title": "Example 2: Price Problem",
+      "question": "Two oranges and one bag cost Rs. 80. Two oranges cost the same as three bags. Find the price of one orange and one bag.",
+      "steps": [
+        "Let the price of one orange be x and one bag be y.",
+        "2x + y = 80.",
+        "2x = 3y.",
+        "From 2x = 3y, x = 3y/2.",
+        "Substitute into 2x + y = 80.",
+        "3y + y = 80, so y = 20.",
+        "Then x = 30."
+      ],
+      "answer": "One orange = Rs. 30; one bag = Rs. 20"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations",
+      "title": "Example 3: Elimination by Equal Coefficients",
+      "question": "Solve x + y = 7 and 2x - y = 8.",
+      "steps": [
+        "Add the two equations.",
+        "3x = 15.",
+        "x = 5.",
+        "Substitute x = 5 into x + y = 7."
+      ],
+      "answer": "x = 5, y = 2"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations",
+      "title": "Substitution Method",
+      "content": "Make one unknown the subject of one equation. Substitute that expression into the other equation. Solve for the remaining unknown, then substitute back to obtain the first unknown."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations",
+      "title": "Elimination Method",
+      "content": "Adjust the equations so that the coefficient of one unknown is equal or opposite. Add or subtract the equations to eliminate that unknown, then solve for the other."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations",
+      "title": "Example 4: Elimination",
+      "question": "Solve x + 3y = 9 and 2x + 3y = 12.",
+      "steps": [
+        "Subtract the first equation from the second.",
+        "x = 3.",
+        "Substitute x = 3 into x + 3y = 9.",
+        "3 + 3y = 9."
+      ],
+      "answer": "x = 3, y = 2"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "practice",
+      "subtopicId": "simultaneous-equations",
+      "title": "Exercise 15.2: Simultaneous Equations",
+      "questions": [
+        "Solve 2x + y = 11 and x - y = 1.",
+        "Solve x + 2y = 9 and 3x - y = 13.",
+        "Solve 2x + 3y = 17 and x + y = 7.",
+        "Solve 3x - 2y = 4 and x + y = 8.",
+        "Solve a pair of equations obtained from a price or age word problem."
+      ]
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "section",
+      "subtopicId": "quadratic-equations",
+      "title": "15.3 Quadratic Equations",
+      "content": "An equation of the form ax² + bx + c = 0 is called a quadratic equation, where a is not zero."
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "concept",
+      "subtopicId": "quadratic-equations",
+      "title": "Factor Form and Roots",
+      "content": "When a quadratic equation can be factorised into two linear factors, each factor can be set equal to zero to find the roots or solutions."
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations",
+      "title": "Example 1: x² - 5x + 6 = 0",
+      "steps": [
+        "Factorise: x² - 5x + 6 = (x - 2)(x - 3).",
+        "Set each factor equal to zero.",
+        "x - 2 = 0 or x - 3 = 0."
+      ],
+      "answer": "x = 2 or x = 3"
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations",
+      "title": "Example 2: x² - 3x - 4 = 0",
+      "steps": [
+        "Factorise: x² - 3x - 4 = (x - 4)(x + 1).",
+        "Set each factor equal to zero."
+      ],
+      "answer": "x = 4 or x = -1"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations",
+      "title": "Example 3: x² - x - 2 = 0",
+      "steps": [
+        "Factorise: x² - x - 2 = (x - 2)(x + 1).",
+        "Set each factor equal to zero."
+      ],
+      "answer": "x = 2 or x = -1"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations",
+      "title": "Example 4: Checking Roots",
+      "question": "Check x = 2 and x = 3 in x² - 5x + 6 = 0.",
+      "steps": [
+        "For x = 2: 4 - 10 + 6 = 0.",
+        "For x = 3: 9 - 15 + 6 = 0.",
+        "Both values satisfy the equation."
+      ],
+      "answer": "Both x = 2 and x = 3 are roots."
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "concept",
+      "subtopicId": "quadratic-equations",
+      "title": "Important Rule",
+      "content": "If a product of two factors is zero, at least one factor must be zero. This allows a factorised quadratic equation to be solved by setting each factor equal to zero."
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "practice",
+      "subtopicId": "quadratic-equations",
+      "title": "Exercise 15.3: Quadratic Equations",
+      "questions": [
+        "x² - 5x + 6 = 0",
+        "x² - 3x - 4 = 0",
+        "x² - x - 2 = 0",
+        "x² + 5x + 6 = 0",
+        "x² - 7x + 10 = 0",
+        "x² + x - 12 = 0",
+        "2x² - 5x - 3 = 0",
+        "3x² - 10x + 3 = 0"
+      ]
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Clearing fractions incorrectly when solving a simple equation.",
+        "Changing signs incorrectly when moving terms between sides.",
+        "Using one equation only when solving simultaneous equations.",
+        "Substituting a value into the wrong equation or forgetting to substitute it back.",
+        "For a quadratic equation, forgetting to set each factor equal to zero."
+      ]
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "Clear algebraic denominators before solving simple fractional equations.",
+        "Simultaneous equations use two equations to find two unknowns.",
+        "Substitution and elimination are useful methods for simultaneous equations.",
+        "A quadratic equation has the form ax² + bx + c = 0.",
+        "Factorised quadratic equations are solved by setting each factor equal to zero.",
+        "Always check the solution in the original equation."
+      ]
+    }
+  ]
+}

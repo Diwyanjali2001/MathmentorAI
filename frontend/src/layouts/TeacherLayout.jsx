@@ -1,6 +1,6 @@
 import { Outlet } from "react-router-dom";
 import Navbar from "../components/navbar/Navbar";
-import TeacherSidebar from "../components/sidebar/teacherSidebar";
+import TeacherSidebar from "../components/sidebar/TeacherSidebar";
 
 const TeacherLayout = () => {
   return (

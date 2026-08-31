@@ -6,17 +6,22 @@ const SlideEditor = ({
   slide = {},
   onSave,
   onDelete,
+  loading = false,
 }) => {
   const [title, setTitle] = useState(slide.title || "");
   const [content, setContent] = useState(slide.content || "");
   const [image, setImage] = useState(slide.image || "");
 
   const handleSave = () => {
+    if (!title.trim() || !content.trim()) {
+      return;
+    }
+
     onSave?.({
       ...slide,
-      title,
-      content,
-      image,
+      title: title.trim(),
+      content: content.trim(),
+      image: image.trim(),
     });
   };
 
@@ -24,11 +29,17 @@ const SlideEditor = ({
     <div className="rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm">
 
       <div className="mb-5 flex items-center justify-between">
-        <h2 className="text-lg font-bold">
-          Slide Editor
-        </h2>
+        <div>
+          <h2 className="text-lg font-bold">
+            Slide Editor
+          </h2>
 
-        {onDelete && (
+          <p className="text-sm text-base-content/60">
+            Add content and image for this lesson slide.
+          </p>
+        </div>
+
+        {onDelete && slide.id && (
           <button
             type="button"
             onClick={() => onDelete(slide.id)}
@@ -70,9 +81,14 @@ const SlideEditor = ({
           />
         </div>
 
-        <Button onClick={handleSave}>
-          Save Slide
-        </Button>
+        <div className="flex justify-end">
+          <Button
+            onClick={handleSave}
+            loading={loading}
+          >
+            {slide.id ? "Update Slide" : "Save Slide"}
+          </Button>
+        </div>
 
       </div>
     </div>

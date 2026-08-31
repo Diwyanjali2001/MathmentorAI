@@ -1,0 +1,567 @@
+{
+  "lessonId": "alg-g7-lesson-01",
+  "grade": 7,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Algebraic Expressions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Algebraic Expressions",
+      "content": "An introduction to constructing, simplifying and evaluating algebraic expressions."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Construct algebraic expressions.",
+        "Construct algebraic expressions with one unknown term.",
+        "Construct algebraic expressions with two unknown terms.",
+        "Simplify the terms of an algebraic expression.",
+        "Substitute values for unknowns in an algebraic expression."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "constructing-expressions",
+      "title": "Constructing Algebraic Expressions",
+      "content": "An algebraic expression can contain numbers, unknowns represented by letters, mathematical operations and terms."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "concept",
+      "subtopicId": "constructing-expressions",
+      "title": "Important Parts of an Algebraic Expression",
+      "content": "An algebraic expression can contain an unknown term, a coefficient, terms and mathematical operations such as addition, subtraction, multiplication and division."
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 1: Three Times a Number",
+      "question": "Construct an algebraic expression for three times a number represented by m.",
+      "steps": [
+        "The unknown number is represented by m.",
+        "Three times the number means 3 multiplied by m.",
+        "Write the expression as 3m."
+      ],
+      "answer": "3m"
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 2: Fifteen More Than Twice a Number",
+      "question": "Construct an algebraic expression for fifteen more than twice a number represented by m.",
+      "steps": [
+        "The number is represented by m.",
+        "Twice the number is 2m.",
+        "Fifteen more than 2m is 2m + 15."
+      ],
+      "answer": "2m + 15"
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 3: A Number Less Than Fifteen",
+      "question": "Construct an algebraic expression for a number represented by x which is less than fifteen.",
+      "steps": [
+        "Represent the unknown number by x.",
+        "A number less than fifteen is written by subtracting the number from 15.",
+        "The expression is 15 - x."
+      ],
+      "answer": "15 - x"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 4: A Number and Ten",
+      "question": "Construct an algebraic expression for a number represented by x together with ten.",
+      "steps": [
+        "Represent the unknown number by x.",
+        "The fixed quantity is 10.",
+        "Combine the two terms using addition."
+      ],
+      "answer": "x + 10"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "practice",
+      "subtopicId": "constructing-expressions",
+      "title": "Practice: Construct an Algebraic Expression",
+      "questions": [
+        "The number 5 less than x.",
+        "Three times a number y.",
+        "A number represented by p together with 8.",
+        "Twice a number represented by a plus 15."
+      ]
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 5: Price of Apples",
+      "question": "The price of one apple is a rupees. Construct an expression for the price of five apples.",
+      "steps": [
+        "The price of one apple is a.",
+        "There are five apples.",
+        "Multiply a by 5."
+      ],
+      "answer": "5a"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 6: Price of a Pineapple",
+      "question": "The price of five apples is 5a rupees. The price of a pineapple is 10 rupees more than this. Construct the price of the pineapple.",
+      "steps": [
+        "The price of five apples is 5a.",
+        "Add 10 rupees.",
+        "The expression is 5a + 10."
+      ],
+      "answer": "5a + 10"
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 7: Bread",
+      "question": "A shop owner buys 12 loaves of bread at b rupees per loaf. Construct the total amount paid.",
+      "steps": [
+        "The price of one loaf is b.",
+        "There are 12 loaves.",
+        "Multiply 12 by b."
+      ],
+      "answer": "12b"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 8: Bread Selling Price",
+      "question": "If each loaf gives a profit of 3 rupees and the cost price is b rupees, construct the selling price of one loaf.",
+      "steps": [
+        "The cost price is b.",
+        "The profit is 3.",
+        "Add the profit to the cost price."
+      ],
+      "answer": "b + 3"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "Example 9: Table Length",
+      "question": "A table is k centimetres more than 2 metres long. Express its length in centimetres in terms of k.",
+      "steps": [
+        "Convert 2 metres into centimetres: 2 m = 200 cm.",
+        "Add k centimetres.",
+        "The length is 200 + k centimetres."
+      ],
+      "answer": "k + 200 cm"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "practice",
+      "subtopicId": "constructing-expressions",
+      "title": "Practice: Constructing Expressions",
+      "questions": [
+        "Construct an expression for the price of five apples when one apple costs a rupees.",
+        "Construct an expression for the price of a pineapple that costs 10 rupees more than five apples.",
+        "A shop buys 12 loaves at b rupees each. Find the total cost.",
+        "A table is k centimetres more than 2 metres. Express its length in centimetres."
+      ]
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "section",
+      "subtopicId": "more-on-constructing-expressions",
+      "title": "More on Constructing Algebraic Expressions",
+      "content": "Algebraic expressions can contain a single unknown term together with constants and mathematical operations."
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "concept",
+      "subtopicId": "more-on-constructing-expressions",
+      "title": "Expression Structure",
+      "content": "In an algebraic expression, we can identify the unknown, its coefficient, the terms and the mathematical operations used in the expression."
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "more-on-constructing-expressions",
+      "title": "Example 1: 4x",
+      "question": "Identify the unknown and coefficient in 4x.",
+      "steps": [
+        "The unknown is x.",
+        "The coefficient is 4.",
+        "There is one term in the expression."
+      ],
+      "answer": "Unknown = x, coefficient = 4"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "more-on-constructing-expressions",
+      "title": "Example 2: y + 4",
+      "question": "Identify the unknown, terms and operation in y + 4.",
+      "steps": [
+        "The unknown is y.",
+        "The terms are y and 4.",
+        "The mathematical operation is addition."
+      ],
+      "answer": "Unknown = y, terms = y and 4, operation = addition"
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "more-on-constructing-expressions",
+      "title": "Example 3: p - 10",
+      "question": "Identify the unknown, terms and operation in p - 10.",
+      "steps": [
+        "The unknown is p.",
+        "The terms are p and 10.",
+        "The mathematical operation is subtraction."
+      ],
+      "answer": "Unknown = p, terms = p and 10, operation = subtraction"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "more-on-constructing-expressions",
+      "title": "Example 4: 20 + 3m",
+      "question": "Identify the unknown, coefficient, terms and operation in 20 + 3m.",
+      "steps": [
+        "The unknown is m.",
+        "The coefficient of m is 3.",
+        "The terms are 20 and 3m.",
+        "The operation is addition."
+      ],
+      "answer": "Unknown = m, coefficient = 3, terms = 20 and 3m"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "concept",
+      "subtopicId": "more-on-constructing-expressions",
+      "title": "Fractional Coefficients",
+      "content": "An algebraic expression can also contain a fractional coefficient, such as x/3 or l/2."
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "practice",
+      "subtopicId": "more-on-constructing-expressions",
+      "title": "Practice: Identify the Parts",
+      "questions": [
+        "Identify the unknown and coefficient in 5a.",
+        "Identify the terms in 4x + 3.",
+        "Identify the operation in p - 10.",
+        "Identify the coefficient of m in 20 + 3m."
+      ]
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "section",
+      "subtopicId": "two-unknown-terms",
+      "title": "Algebraic Expressions Having Two Unknown Terms",
+      "content": "An algebraic expression can contain two or more different unknown terms."
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "concept",
+      "subtopicId": "two-unknown-terms",
+      "title": "Expressions with Two Unknowns",
+      "content": "Different unknown quantities can be represented using different letters. For example, a + b represents the sum of two unknown quantities."
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "two-unknown-terms",
+      "title": "Example 1: Boys and Girls",
+      "question": "There are a boys and b girls in a class. Construct an algebraic expression for the total number of students.",
+      "steps": [
+        "The number of boys is represented by a.",
+        "The number of girls is represented by b.",
+        "Add the two quantities."
+      ],
+      "answer": "a + b"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "two-unknown-terms",
+      "title": "Example 2: Pencils and Erasers",
+      "question": "If the number of pencils is represented by a and the number of erasers by b, construct the expression for the total number.",
+      "steps": [
+        "Represent pencils by a.",
+        "Represent erasers by b.",
+        "Add the two quantities."
+      ],
+      "answer": "a + b"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "example",
+      "subtopicId": "two-unknown-terms",
+      "title": "Example 3: Sugar, Flour and Matches",
+      "question": "Construct an algebraic expression for three quantities represented by x, y and z.",
+      "steps": [
+        "Represent the first quantity by x.",
+        "Represent the second quantity by y.",
+        "Represent the third quantity by z.",
+        "Add the quantities."
+      ],
+      "answer": "x + y + z"
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "example",
+      "subtopicId": "two-unknown-terms",
+      "title": "Example 4: Profit",
+      "question": "If the purchase price of one item is 25a and the selling price is 25b, construct an expression for the profit.",
+      "steps": [
+        "Profit is selling price minus purchase price.",
+        "Substitute the two algebraic expressions.",
+        "Subtract 25a from 25b."
+      ],
+      "answer": "25b - 25a"
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "practice",
+      "subtopicId": "two-unknown-terms",
+      "title": "Practice: Two Unknown Terms",
+      "questions": [
+        "The number of boys is a and the number of girls is b. Find the total.",
+        "The number of pencils is p and the number of erasers is e. Find the total.",
+        "Construct an expression using three quantities represented by x, y and z.",
+        "The selling price is 25b and the purchase price is 25a. Find the profit."
+      ]
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "section",
+      "subtopicId": "simplifying-expressions",
+      "title": "Simplifying the Terms of an Algebraic Expression",
+      "content": "Algebraic expressions can be simplified by combining like terms."
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "concept",
+      "subtopicId": "simplifying-expressions",
+      "title": "Like Terms",
+      "content": "Terms that contain the same unknown are called like terms. Like terms can be added or subtracted to simplify an expression."
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "concept",
+      "subtopicId": "simplifying-expressions",
+      "title": "Unlike Terms",
+      "content": "Terms that do not contain the same unknown are called unlike terms. An expression containing unlike terms may not be simplified by combining those different terms."
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 1: 5a + 8a",
+      "question": "Simplify 5a + 8a.",
+      "steps": [
+        "Identify the like terms: 5a and 8a.",
+        "Add their coefficients: 5 + 8 = 13.",
+        "Keep the unknown a."
+      ],
+      "answer": "13a"
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 2: 4x + 3y + x + 2y",
+      "question": "Simplify 4x + 3y + x + 2y.",
+      "steps": [
+        "Collect the x terms: 4x + x = 5x.",
+        "Collect the y terms: 3y + 2y = 5y.",
+        "Combine the simplified terms."
+      ],
+      "answer": "5x + 5y"
+    },
+    {
+      "slideNumber": 36,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 3: 10p + 4k + p - k",
+      "question": "Simplify 10p + 4k + p - k.",
+      "steps": [
+        "Collect the p terms: 10p + p = 11p.",
+        "Collect the k terms: 4k - k = 3k.",
+        "Combine the results."
+      ],
+      "answer": "11p + 3k"
+    },
+    {
+      "slideNumber": 37,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 4: 3x + 6k + 5x + 3k + 7",
+      "question": "Simplify 3x + 6k + 5x + 3k + 7.",
+      "steps": [
+        "Collect the x terms: 3x + 5x = 8x.",
+        "Collect the k terms: 6k + 3k = 9k.",
+        "Keep the constant 7.",
+        "Write the simplified expression."
+      ],
+      "answer": "8x + 9k + 7"
+    },
+    {
+      "slideNumber": 38,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 5: 5a + b + 8 + 3a - b - 5",
+      "question": "Simplify 5a + b + 8 + 3a - b - 5.",
+      "steps": [
+        "Collect the a terms: 5a + 3a = 8a.",
+        "Collect the b terms: b - b = 0.",
+        "Combine the constants: 8 - 5 = 3."
+      ],
+      "answer": "8a + 3"
+    },
+    {
+      "slideNumber": 39,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "Example 6: Cost of Pencils and Erasers",
+      "question": "There are 25 boys and 15 girls in one class, and 28 boys and 11 girls in another. If the price of a pen is p rupees and the price of an eraser is q rupees, find the total amount needed.",
+      "steps": [
+        "For the first class, the amount is 25p + 15q.",
+        "For the second class, the amount is 11p + 28q.",
+        "Add the two expressions.",
+        "Collect like terms."
+      ],
+      "answer": "36p + 43q"
+    },
+    {
+      "slideNumber": 40,
+      "slideType": "practice",
+      "subtopicId": "simplifying-expressions",
+      "title": "Practice: Simplify the Following",
+      "questions": [
+        "4x + 5y + 3x + 7",
+        "3a + 4 + 6b + 3",
+        "5p + 4q + 2p + q",
+        "10m - 7n + 10n - 4m",
+        "3k + 5l + 10 + k + 4l - 5",
+        "8x - 4y - 11 + x + 7y + 13"
+      ]
+    },
+    {
+      "slideNumber": 41,
+      "slideType": "section",
+      "subtopicId": "substitution",
+      "title": "Substituting Values for the Unknowns in an Algebraic Expression",
+      "content": "Giving a numerical value to an unknown term in an algebraic expression and finding its value is called substitution."
+    },
+    {
+      "slideNumber": 42,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 1: x + 3",
+      "question": "Find the value of x + 3 when x = 2.",
+      "steps": [
+        "Substitute 2 for x.",
+        "x + 3 = 2 + 3.",
+        "Calculate the result."
+      ],
+      "answer": "5"
+    },
+    {
+      "slideNumber": 43,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 2: 3x - 5",
+      "question": "Find the value of 3x - 5 when x = 4.",
+      "steps": [
+        "Substitute 4 for x.",
+        "3x - 5 = 3 × 4 - 5.",
+        "12 - 5 = 7."
+      ],
+      "answer": "7"
+    },
+    {
+      "slideNumber": 44,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 3: 4a - 3",
+      "question": "Find the value of 4a - 3 when a = 2.",
+      "steps": [
+        "Substitute 2 for a.",
+        "4a - 3 = 4 × 2 - 3.",
+        "8 - 3 = 5."
+      ],
+      "answer": "5"
+    },
+    {
+      "slideNumber": 45,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 4: 3x + 4y",
+      "question": "Find the value of 3x + 4y when x = 4 and y = 5.",
+      "steps": [
+        "Substitute x = 4 and y = 5.",
+        "3x + 4y = 3 × 4 + 4 × 5.",
+        "12 + 20 = 32."
+      ],
+      "answer": "32"
+    },
+    {
+      "slideNumber": 46,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "Example 5: x - y and 3x - y - 5",
+      "question": "Find the values of x - y and 3x - y - 5 when x = 4 and y = 2.",
+      "steps": [
+        "For x - y, substitute x = 4 and y = 2.",
+        "4 - 2 = 2.",
+        "For 3x - y - 5, substitute x = 4 and y = 2.",
+        "3 × 4 - 2 - 5 = 5."
+      ],
+      "answer": "x - y = 2; 3x - y - 5 = 5"
+    },
+    {
+      "slideNumber": 47,
+      "slideType": "practice",
+      "subtopicId": "substitution",
+      "title": "Practice: Substitution",
+      "questions": [
+        "Find the value of 3a - 5 when a = 4.",
+        "Find the value of 5(a - 3) when a = 4.",
+        "Find the value of 15 - 2a when a = 4.",
+        "Find the value of 7a - 5 when a = 4.",
+        "For x = 1, x = 2, x = 5 and x = 12, find the value of 6x + 4.",
+        "Find the value of 4x - 13y + 5 when x = 4 and y = 1.",
+        "Find the value of 7a - 3b - 8 when a = 3 and b = 1.",
+        "Find the value of 2p + k - 5 when p = 6 and k = 2."
+      ]
+    },
+    {
+      "slideNumber": 48,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "An algebraic expression can contain numbers, unknowns, coefficients, terms and operations.",
+        "Algebraic expressions can be constructed from words and situations.",
+        "Two or more unknown quantities can be represented using different letters.",
+        "Like terms can be combined to simplify an expression.",
+        "Unlike terms cannot be combined as like terms.",
+        "Substitution means giving values to unknowns and finding the value of the expression."
+      ]
+    }
+  ]
+}

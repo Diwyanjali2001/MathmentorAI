@@ -1,0 +1,444 @@
+{
+  "lessonId": "alg-g8-lesson-01",
+  "grade": 8,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "වීජීය ප්‍රකාශන",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "වීජීය ප්‍රකාශන",
+      "content": "වීජීය ප්‍රකාශන ගොඩනැගීම, සරල කිරීම සහ අගය සෙවීම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණු",
+      "learningObjectives": [
+        "නොදන්නා අගයන් තුනක් දක්වා භාවිත කර වීජීය ප්‍රකාශන ගොඩනැගීම.",
+        "ගණිත ක්‍රියා කිහිපයක් භාවිත කර වීජීය ප්‍රකාශන ගොඩනැගීම.",
+        "වරහන් සහිත වීජීය ප්‍රකාශන ගොඩනැගීම.",
+        "සංඛ්‍යාවකින් වරහන් රහිත වීජීය ප්‍රකාශනයක් ගුණ කිරීම.",
+        "වීජීය පදයකින් ද්විපද වීජීය ප්‍රකාශනයක් ගුණ කිරීම.",
+        "එකතු කිරීම, අඩු කිරීම සහ වරහන් භාවිතයෙන් වීජීය ප්‍රකාශන සරල කිරීම.",
+        "නොදන්නා පදවලට නිඛිල අගයන් ආදේශ කර ප්‍රකාශනයේ අගය සෙවීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "constructing-expressions",
+      "title": "වීජීය ප්‍රකාශන ගොඩනැගීම",
+      "content": "වීජීය ප්‍රකාශනයක නොදන්නා පද, ස්ථාවර අගයන්, සංගුණක, ගණිත ක්‍රියා සහ පද අඩංගු විය හැක."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "concept",
+      "subtopicId": "constructing-expressions",
+      "title": "නොදන්නා අගයන් කිහිපයක්",
+      "content": "වෙනස් නොදන්නා ප්‍රමාණ වෙනස් අකුරු මගින් නිරූපණය කළ හැක. ප්‍රකාශනයක නොදන්නා අගයන් දෙකක් හෝ තුනක් තිබිය හැක."
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "උදාහරණය 2: Three Quantities",
+      "question": "x, y සහ z මගින් නිරූපණය කරන ප්‍රමාණ තුනක එකතුව සඳහා ප්‍රකාශනයක් ගොඩනගන්න.",
+      "steps": [
+        "Represent the three quantities by x, y and z.",
+        "The total means add the quantities.",
+        "Write the expression."
+      ],
+      "answer": "x + y + z"
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "උදාහරණය 3: Total Cost",
+      "question": "එක් භාණ්ඩයක මිල a රුපියල් සහ තවත් භාණ්ඩයක මිල b රුපියල් නම් මුළු මිල සඳහා ප්‍රකාශනයක් ගොඩනගන්න.",
+      "steps": [
+        "Represent the first cost by a.",
+        "Represent the second cost by b.",
+        "Add the two costs."
+      ],
+      "answer": "a + b"
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "උදාහරණය 4: Difference",
+      "question": "ප්‍රමාණ දෙක x සහ y නම් ඒවායේ වෙනස සඳහා ප්‍රකාශනයක් ගොඩනගන්න.",
+      "steps": [
+        "Identify the two quantities.",
+        "Difference means subtract one from the other.",
+        "Write the expression."
+      ],
+      "answer": "x - y"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "constructing-expressions",
+      "title": "උදාහරණය 5: Several Operations",
+      "question": "x හි තුන් ගුණය, y හි දෙගුණය සහ z අඩු කිරීම සඳහා ප්‍රකාශනයක් ගොඩනගන්න.",
+      "steps": [
+        "Three times x is 3x.",
+        "Twice y is 2y.",
+        "Combine the operations in order."
+      ],
+      "answer": "3x + 2y - z"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "concept",
+      "subtopicId": "parentheses",
+      "title": "වීජීය ප්‍රකාශනවල වරහන්",
+      "content": "වරහන් මගින් පද කණ්ඩායමක් එකට ගෙන පෙන්වයි. වරහන් පිටත ඇති සංඛ්‍යාව හෝ පදය තුළ ඇති සියලු පදවලට ගුණ කළ යුතුය."
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "parentheses",
+      "title": "උදාහරණය 7: Grouped Expression",
+      "question": "x සහ 5 එකතුවේ තුන් ගුණය සඳහා ප්‍රකාශනයක් ලියන්න.",
+      "steps": [
+        "The sum of x and 5 is (x + 5).",
+        "Multiply the whole group by 3."
+      ],
+      "answer": "3(x + 5)"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "parentheses",
+      "title": "උදාහරණය 8: Difference in a Group",
+      "question": "a සහ b අතර වෙනසේ දෙගුණය සඳහා ප්‍රකාශනයක් ලියන්න.",
+      "steps": [
+        "The difference is (a - b).",
+        "Multiply the grouped expression by 2."
+      ],
+      "answer": "2(a - b)"
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "parentheses",
+      "title": "උදාහරණය 9: Three Unknowns with Parentheses",
+      "question": "y සහ z එකතුවේ දෙගුණයට x එකතු කළ විට ලැබෙන ප්‍රකාශනය ගොඩනගන්න.",
+      "steps": [
+        "The sum of y and z is (y + z).",
+        "Twice the sum is 2(y + z).",
+        "Add x."
+      ],
+      "answer": "x + 2(y + z)"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "parentheses",
+      "title": "උදාහරණය 10: A Word Problem",
+      "question": "දිග (x + 3) cm සහ පළල y cm වන සෘජුකෝණාස්‍රයක පරිමිතිය සඳහා ප්‍රකාශනයක් ලියන්න.",
+      "steps": [
+        "Perimeter = 2(length + width).",
+        "Substitute the expressions for length and width.",
+        "Keep the grouped expression inside the parentheses."
+      ],
+      "answer": "2((x + 3) + y)"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "practice",
+      "subtopicId": "parentheses",
+      "title": "අභ්‍යාසය: වීජීය ප්‍රකාශන ගොඩනගන්න",
+      "questions": [
+        "x සහ 2 එකතුවේ හතර ගුණය.",
+        "a සහ b අතර වෙනසේ තුන් ගුණය.",
+        "x, y සහ z දෙගුණය එකතු කළ ප්‍රමාණය.",
+        "p සහ q එකතුවේ දෙගුණයට 5ක් එකතු කිරීම."
+      ]
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "multiplication-by-number",
+      "title": "සංඛ්‍යාවකින් ප්‍රකාශනයක් ගුණ කිරීම",
+      "content": "වරහනක් පිටත සංඛ්‍යාවක් ඇති විට වරහන ඇතුළත සෑම පදයකින්ම එම සංඛ්‍යාව ගුණ කරයි."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "multiplication-by-number",
+      "title": "උදාහරණය 13: 3(x + 4)",
+      "question": "3(x + 4) විහිදුවන්න.",
+      "steps": [
+        "Multiply 3 by x.",
+        "Multiply 3 by 4.",
+        "Add the results."
+      ],
+      "answer": "3x + 12"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "multiplication-by-number",
+      "title": "උදාහරණය 14: 5(2x - 3)",
+      "question": "5(2x - 3) විහිදුවන්න.",
+      "steps": [
+        "Multiply 5 by 2x.",
+        "Multiply 5 by -3.",
+        "Combine the results."
+      ],
+      "answer": "10x - 15"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "multiplication-by-number",
+      "title": "උදාහරණය 15: -2(x + 5)",
+      "question": "-2(x + 5) විහිදුවන්න.",
+      "steps": [
+        "Multiply -2 by x.",
+        "Multiply -2 by 5.",
+        "Write the simplified expression."
+      ],
+      "answer": "-2x - 10"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "multiplication-by-number",
+      "title": "උදාහරණය 16: Fractional Number",
+      "question": "(1/2)(4x + 6) විහිදුවන්න.",
+      "steps": [
+        "Multiply 1/2 by 4x.",
+        "Multiply 1/2 by 6."
+      ],
+      "answer": "2x + 3"
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "concept",
+      "subtopicId": "multiplying-by-term",
+      "title": "වීජීය පදයකින් ද්විපදයක් ගුණ කිරීම",
+      "content": "වරහන් පිටත ඇති වීජීය පදය වරහන් ඇතුළත සෑම පදයකින්ම ගුණ කරයි."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "multiplying-by-term",
+      "title": "උදාහරණය 18: 2x(x + 3)",
+      "question": "2x(x + 3) විහිදුවන්න.",
+      "steps": [
+        "Multiply 2x by x.",
+        "Multiply 2x by 3.",
+        "Combine the products."
+      ],
+      "answer": "2x² + 6x"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "multiplying-by-term",
+      "title": "උදාහරණය 19: y(3x + 5)",
+      "question": "y(3x + 5) විහිදුවන්න.",
+      "steps": [
+        "Multiply y by 3x.",
+        "Multiply y by 5."
+      ],
+      "answer": "3xy + 5y"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "multiplying-by-term",
+      "title": "උදාහරණය 20: -3a(2b - 4)",
+      "question": "-3a(2b - 4) විහිදුවන්න.",
+      "steps": [
+        "Multiply -3a by 2b.",
+        "Multiply -3a by -4.",
+        "Combine the terms."
+      ],
+      "answer": "-6ab + 12a"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "practice",
+      "subtopicId": "multiplying-by-term",
+      "title": "අභ්‍යාසය: වරහන් ඉවත් කරන්න",
+      "questions": [
+        "4(x + 3) විහිදුවන්න.",
+        "2(3x - 5) විහිදුවන්න.",
+        "-3(a + 2) විහිදුවන්න.",
+        "x(2y + 4) විහිදුවන්න."
+      ]
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "concept",
+      "subtopicId": "simplifying-expressions",
+      "title": "වරහන් සහිත වීජීය ප්‍රකාශන සරල කිරීම",
+      "content": "පළමුව වරහන් ඉවත් කිරීමට බෙදා හැරීමේ ක්‍රමය භාවිත කර, පසුව සමාන පද එකතු කර හෝ අඩු කර ප්‍රකාශනය සරල කරයි."
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "උදාහරණය 23: Simplify 3(x + 2) + 4x",
+      "question": "3(x + 2) + 4x සරල කරන්න.",
+      "steps": [
+        "Expand 3(x + 2) to get 3x + 6.",
+        "Combine 3x and 4x.",
+        "Keep the constant term."
+      ],
+      "answer": "7x + 6"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "උදාහරණය 24: Simplify 5(a - 2) + 3a",
+      "question": "5(a - 2) + 3a සරල කරන්න.",
+      "steps": [
+        "Expand 5(a - 2).",
+        "Combine the a terms.",
+        "Keep the constant."
+      ],
+      "answer": "8a - 10"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "උදාහරණය 25: Simplify 2(x + y) + 3x - y",
+      "question": "2(x + y) + 3x - y සරල කරන්න.",
+      "steps": [
+        "Expand 2(x + y).",
+        "Collect x terms.",
+        "Collect y terms."
+      ],
+      "answer": "5x + y"
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "example",
+      "subtopicId": "simplifying-expressions",
+      "title": "උදාහරණය 26: Simplify 3(a + b) - 2(a - b)",
+      "question": "3(a + b) - 2(a - b) සරල කරන්න.",
+      "steps": [
+        "Expand both brackets carefully.",
+        "Collect a terms.",
+        "Collect b terms."
+      ],
+      "answer": "a + 5b"
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "practice",
+      "subtopicId": "simplifying-expressions",
+      "title": "අභ්‍යාසය: සරල කරන්න",
+      "questions": [
+        "3(x + 4) + 2x.",
+        "4(a - 3) + a.",
+        "2(x + y) + x - y.",
+        "5(p - q) - 2(p + q)."
+      ]
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "concept",
+      "subtopicId": "substitution",
+      "title": "නිඛිල අගයන් ආදේශ කිරීම",
+      "content": "වීජීය ප්‍රකාශනයක අගය සෙවීමට දී ඇති නිඛිල අගයන් නොදන්නා පද වෙනුවට ආදේශ කර පසුව ගණනය කරයි."
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "උදාහරණය 29: One Unknown",
+      "question": "x = 2 විට 3x + 5 හි අගය සොයන්න.",
+      "steps": [
+        "Replace x by 2.",
+        "Calculate 3(2) + 5."
+      ],
+      "answer": "11"
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "උදාහරණය 30: Two Unknowns",
+      "question": "x = 2 සහ y = -1 විට 2x + 3y හි අගය සොයන්න.",
+      "steps": [
+        "Replace x by 2 and y by -1.",
+        "Calculate 2(2) + 3(-1)."
+      ],
+      "answer": "1"
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "උදාහරණය 31: Three Unknowns",
+      "question": "x = 4, y = 1 සහ z = 2 විට x + 2y - 3z හි අගය සොයන්න.",
+      "steps": [
+        "Substitute x = 4, y = 1 and z = 2.",
+        "Calculate 4 + 2(1) - 3(2)."
+      ],
+      "answer": "0"
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "example",
+      "subtopicId": "substitution",
+      "title": "උදාහරණය 32: Parentheses",
+      "question": "x = 3 සහ y = 4 විට 2(x + y) හි අගය සොයන්න.",
+      "steps": [
+        "Substitute x = 3 and y = 4.",
+        "Calculate 2(3 + 4)."
+      ],
+      "answer": "14"
+    },
+    {
+      "slideNumber": 36,
+      "slideType": "practice",
+      "subtopicId": "substitution",
+      "title": "අභ්‍යාසය: අගය සොයන්න",
+      "questions": [
+        "x = 5 විට 4x - 3.",
+        "a = 2 සහ b = 4 විට 2a + 3b.",
+        "x = 5, y = 2 සහ z = -1 විට x - y + z.",
+        "p = 6 සහ q = 2 විට 3(p - q)."
+      ]
+    },
+    {
+      "slideNumber": 37,
+      "slideType": "common_mistakes",
+      "title": "සාමාන්‍ය වැරදි",
+      "mistakes": [
+        "වරහන ඇතුළත පළමු පදයට පමණක් පිටත සංඛ්‍යාව ගුණ කිරීම.",
+        "වරහන් ඉවත් කරන විට ඍණ ලකුණු වැරදි ලෙස වෙනස් කිරීම.",
+        "අසමාන පද එකතු කිරීම.",
+        "සෑම නොදන්නා අගයක්ම ආදේශ කිරීමට අමතක කිරීම.",
+        "ආදේශ කිරීමෙන් පසු ගණිත ගණනයේ වැරදි කිරීම."
+      ]
+    },
+    {
+      "slideNumber": 38,
+      "slideType": "summary",
+      "title": "පාඩම් සාරාංශය",
+      "points": [
+        "වීජීය ප්‍රකාශනවල නොදන්නා අගයන් තුනක් දක්වා සහ ගණිත ක්‍රියා කිහිපයක් තිබිය හැක.",
+        "වරහන් මගින් පද කණ්ඩායම් කරයි.",
+        "වරහන් ඉවත් කරන විට පිටත සංඛ්‍යාව හෝ පදය ඇතුළත සෑම පදයකටම ගුණ කළ යුතුය.",
+        "සමාන පද එකතු කර හෝ අඩු කර ප්‍රකාශන සරල කරයි.",
+        "නොදන්නා අගයන් සඳහා නිඛිල අගයන් ආදේශ කර ප්‍රකාශනයේ අගය සෙවිය හැක."
+      ]
+    }
+  ]
+}

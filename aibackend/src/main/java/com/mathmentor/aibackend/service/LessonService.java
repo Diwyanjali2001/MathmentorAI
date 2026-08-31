@@ -1,26 +1,54 @@
 package com.mathmentor.aibackend.service;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import com.mathmentor.aibackend.dto.lesson.LessonRequest;
 import com.mathmentor.aibackend.dto.lesson.LessonResponse;
 import com.mathmentor.aibackend.dto.lesson.LessonSearchRequest;
 import com.mathmentor.aibackend.entity.Lesson;
+import com.mathmentor.aibackend.entity.LessonContent;
 import com.mathmentor.aibackend.entity.Subtopic;
+import com.mathmentor.aibackend.enums.ContentType;
+import com.mathmentor.aibackend.repository.LessonContentRepository;
 import com.mathmentor.aibackend.repository.LessonRepository;
 import com.mathmentor.aibackend.repository.SubTopicRepository;
 
 import lombok.RequiredArgsConstructor;
 
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.client.RestTemplate;
 
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.stream.Collectors;
 
 @Service
 @RequiredArgsConstructor
 public class LessonService {
 
+    // =========================================================
+    // REPOSITORIES
+    // =========================================================
+
     private final LessonRepository lessonRepository;
+
     private final SubTopicRepository subTopicRepository;
+
+    private final LessonContentRepository lessonContentRepository;
+
+    // =========================================================
+    // REST TEMPLATE
+    // =========================================================
+
+    private final RestTemplate restTemplate;
+
+    // =========================================================
+    // OBJECT MAPPER
+    // =========================================================
+
+    private final ObjectMapper objectMapper;
 
 
     // =========================================================
@@ -131,11 +159,6 @@ public class LessonService {
             );
         }
 
-        /*
-         * Better to query lessons directly from
-         * LessonRepository instead of relying on
-         * subtopic.getLessons().
-         */
         return lessonRepository
                 .findBySubtopicId(subtopicId)
                 .stream()
@@ -156,6 +179,7 @@ public class LessonService {
                 lessonRepository.findAll();
 
         if (request == null) {
+
             return lessons
                     .stream()
                     .map(this::mapToResponse)
@@ -166,8 +190,9 @@ public class LessonService {
                 .stream()
 
                 // -------------------------------------------------
-                // Keyword filter
+                // KEYWORD
                 // -------------------------------------------------
+
                 .filter(lesson -> {
 
                     if (request.getKeyword() == null ||
@@ -197,8 +222,9 @@ public class LessonService {
                 })
 
                 // -------------------------------------------------
-                // Grade filter
+                // GRADE
                 // -------------------------------------------------
+
                 .filter(lesson -> {
 
                     if (request.getGradeId() == null) {
@@ -225,8 +251,9 @@ public class LessonService {
                 })
 
                 // -------------------------------------------------
-                // Subject filter
+                // SUBJECT
                 // -------------------------------------------------
+
                 .filter(lesson -> {
 
                     if (request.getSubjectId() == null) {
@@ -248,8 +275,9 @@ public class LessonService {
                 })
 
                 // -------------------------------------------------
-                // Topic filter
+                // TOPIC
                 // -------------------------------------------------
+
                 .filter(lesson -> {
 
                     if (request.getTopicId() == null) {
@@ -267,8 +295,9 @@ public class LessonService {
                 })
 
                 // -------------------------------------------------
-                // Subtopic filter
+                // SUBTOPIC
                 // -------------------------------------------------
+
                 .filter(lesson -> {
 
                     if (request.getSubtopicId() == null) {
@@ -298,6 +327,7 @@ public class LessonService {
     ) {
 
         if (request == null) {
+
             throw new RuntimeException(
                     "Lesson request is required"
             );
@@ -317,6 +347,13 @@ public class LessonService {
 
             throw new RuntimeException(
                     "Lesson title is required"
+            );
+        }
+
+        if (request.getSubtopicId() == null) {
+
+            throw new RuntimeException(
+                    "Subtopic is required"
             );
         }
 
@@ -381,6 +418,636 @@ public class LessonService {
 
 
     // =========================================================
+    // AI LESSONS - GET FROM PYTHON
+    // =========================================================
+
+    public Object getAILessons(
+            Integer grade,
+            String subject,
+            String language
+    ) {
+
+        String url =
+                "http://localhost:5000/api/ai/lessons"
+                + "?grade=" + grade
+                + "&subject=" + subject
+                + "&language=" + language;
+
+        return restTemplate.getForObject(
+                url,
+                Object.class
+        );
+    }
+
+
+    // =========================================================
+    // AI SINGLE LESSON - GET FROM PYTHON
+    // =========================================================
+
+    public Object getAILessonById(
+            String lessonId,
+            Integer grade,
+            String subject,
+            String language
+    ) {
+
+        String url =
+                "http://localhost:5000/api/ai/lessons/"
+                + lessonId
+                + "?grade=" + grade
+                + "&subject=" + subject
+                + "&language=" + language;
+
+        return restTemplate.getForObject(
+                url,
+                Object.class
+        );
+    }
+
+
+    // =========================================================
+    // IMPORT AI LESSON INTO DATABASE
+    // =========================================================
+    //
+    // Python AI
+    //      ↓
+    // get lesson JSON
+    //      ↓
+    // Create Lesson
+    //      ↓
+    // Create LessonContent records
+    //
+    // =========================================================
+
+    @Transactional
+    public LessonResponse importAILessonToDatabase(
+            String lessonId,
+            Integer grade,
+            String subject,
+            String language,
+            Long subtopicId
+    ) {
+
+        // -----------------------------------------------------
+        // 1. Validate subtopic
+        // -----------------------------------------------------
+
+        if (subtopicId == null) {
+
+            throw new RuntimeException(
+                    "Subtopic ID is required to save AI lesson."
+            );
+        }
+
+        Subtopic subtopic =
+                subTopicRepository
+                        .findById(subtopicId)
+                        .orElseThrow(() ->
+                                new RuntimeException(
+                                        "Subtopic not found with id: "
+                                                + subtopicId
+                                )
+                        );
+
+
+        // -----------------------------------------------------
+        // 2. Get lesson from Python AI module
+        // -----------------------------------------------------
+
+        String url =
+                "http://localhost:5000/api/ai/lessons/"
+                        + lessonId
+                        + "?grade=" + grade
+                        + "&subject=" + subject
+                        + "&language=" + language;
+
+        Object aiResponse =
+                restTemplate.getForObject(
+                        url,
+                        Object.class
+                );
+
+        if (aiResponse == null) {
+
+            throw new RuntimeException(
+                    "No response received from AI module."
+            );
+        }
+
+
+        // -----------------------------------------------------
+        // 3. Convert response to Map
+        // -----------------------------------------------------
+
+        Map<?, ?> responseMap =
+                objectMapper.convertValue(
+                        aiResponse,
+                        Map.class
+                );
+
+        Object lessonObject =
+                responseMap.get("lesson");
+
+        if (lessonObject == null) {
+
+            throw new RuntimeException(
+                    "AI response does not contain lesson data."
+            );
+        }
+
+        Map<?, ?> lessonMap =
+                objectMapper.convertValue(
+                        lessonObject,
+                        Map.class
+                );
+
+
+        // -----------------------------------------------------
+        // 4. Read lesson information
+        // -----------------------------------------------------
+
+        String lessonTitle =
+                String.valueOf(
+                        lessonMap.get("lessonTitle")
+                );
+
+        if (lessonTitle == null ||
+                lessonTitle.isBlank() ||
+                lessonTitle.equals("null")) {
+
+            throw new RuntimeException(
+                    "AI lesson title is missing."
+            );
+        }
+
+
+        // -----------------------------------------------------
+        // 5. Check duplicate
+        // -----------------------------------------------------
+        //
+        // Because Lesson entity does NOT currently have
+        // AI lessonId field, we use title + subtopic.
+        //
+        // -----------------------------------------------------
+
+        List<Lesson> existingLessons =
+                lessonRepository
+                        .findBySubtopicId(subtopicId);
+
+        Lesson lesson = existingLessons
+                .stream()
+                .filter(existing ->
+                        existing.getTitle() != null
+                        && existing.getTitle()
+                                .equalsIgnoreCase(
+                                        lessonTitle.trim()
+                                )
+                )
+                .findFirst()
+                .orElse(null);
+
+
+        // -----------------------------------------------------
+        // 6. Create new lesson if not exists
+        // -----------------------------------------------------
+
+        if (lesson == null) {
+
+            lesson = new Lesson();
+
+            lesson.setTitle(
+                    lessonTitle.trim()
+            );
+
+            lesson.setDescription(
+                    "AI-generated lesson for Grade "
+                            + grade
+                            + " - "
+                            + subject
+            );
+
+            lesson.setSubtopic(subtopic);
+
+            lesson.setContents(
+                    new ArrayList<>()
+            );
+
+            lesson =
+                    lessonRepository.save(lesson);
+
+        } else {
+
+            // Existing lesson found.
+            // Remove old AI contents before re-importing.
+
+            lessonContentRepository
+                    .deleteAll(
+                            lessonContentRepository
+                                    .findByLessonIdOrderByContentOrderAsc(
+                                            lesson.getId()
+                                    )
+                    );
+        }
+
+
+        // -----------------------------------------------------
+        // 7. Get slides
+        // -----------------------------------------------------
+
+        Object slidesObject =
+                lessonMap.get("slides");
+
+        if (slidesObject instanceof List<?>) {
+
+            List<?> slides =
+                    (List<?>) slidesObject;
+
+            int contentOrder = 1;
+
+            for (Object slideObject : slides) {
+
+                Map<?, ?> slide =
+                        objectMapper.convertValue(
+                                slideObject,
+                                Map.class
+                        );
+
+                String content =
+                        buildSlideContent(slide);
+
+                if (content == null ||
+                        content.isBlank()) {
+
+                    continue;
+                }
+
+                String slideType =
+                        String.valueOf(
+                                slide.get("slideType")
+                        );
+
+                ContentType contentType =
+                        mapContentType(
+                                slideType
+                        );
+
+                LessonContent lessonContent =
+                        LessonContent.builder()
+                                .content(content)
+                                .contentType(contentType)
+                                .contentOrder(contentOrder++)
+                                .lesson(lesson)
+                                .build();
+
+                lessonContentRepository.save(
+                        lessonContent
+                );
+            }
+        }
+
+
+        // -----------------------------------------------------
+        // 8. Return saved lesson
+        // -----------------------------------------------------
+
+        return mapToResponse(lesson);
+    }
+
+
+    // =========================================================
+    // BUILD SLIDE CONTENT
+    // =========================================================
+
+    private String buildSlideContent(
+            Map<?, ?> slide
+    ) {
+
+        StringBuilder content =
+                new StringBuilder();
+
+
+        // -----------------------------------------------------
+        // TITLE
+        // -----------------------------------------------------
+
+        Object title =
+                slide.get("title");
+
+        if (title != null) {
+
+            content.append(
+                    "Title: "
+            );
+
+            content.append(title);
+
+            content.append("\n\n");
+        }
+
+
+        // -----------------------------------------------------
+        // CONTENT
+        // -----------------------------------------------------
+
+        Object slideContent =
+                slide.get("content");
+
+        if (slideContent != null) {
+
+            content.append(
+                    slideContent
+            );
+
+            content.append("\n\n");
+        }
+
+
+        // -----------------------------------------------------
+        // LEARNING OBJECTIVES
+        // -----------------------------------------------------
+
+        Object objectives =
+                slide.get("learningObjectives");
+
+        if (objectives instanceof List<?>) {
+
+            content.append(
+                    "Learning Objectives:\n"
+            );
+
+            for (Object objective :
+                    (List<?>) objectives) {
+
+                content.append(
+                        "- "
+                );
+
+                content.append(
+                        objective
+                );
+
+                content.append("\n");
+            }
+
+            content.append("\n");
+        }
+
+
+        // -----------------------------------------------------
+        // QUESTIONS
+        // -----------------------------------------------------
+
+        Object questions =
+                slide.get("questions");
+
+        if (questions instanceof List<?>) {
+
+            content.append(
+                    "Questions:\n"
+            );
+
+            for (Object question :
+                    (List<?>) questions) {
+
+                content.append(
+                        "- "
+                );
+
+                content.append(
+                        question
+                );
+
+                content.append("\n");
+            }
+
+            content.append("\n");
+        }
+
+
+        // -----------------------------------------------------
+        // STEPS
+        // -----------------------------------------------------
+
+        Object steps =
+                slide.get("steps");
+
+        if (steps instanceof List<?>) {
+
+            content.append(
+                    "Steps:\n"
+            );
+
+            int stepNumber = 1;
+
+            for (Object step :
+                    (List<?>) steps) {
+
+                content.append(
+                        stepNumber++
+                );
+
+                content.append(
+                        ". "
+                );
+
+                content.append(
+                        step
+                );
+
+                content.append("\n");
+            }
+
+            content.append("\n");
+        }
+
+
+        // -----------------------------------------------------
+        // ANSWER
+        // -----------------------------------------------------
+
+        Object answer =
+                slide.get("answer");
+
+        if (answer != null) {
+
+            content.append(
+                    "Answer: "
+            );
+
+            content.append(
+                    answer
+            );
+
+            content.append("\n\n");
+        }
+
+
+        // -----------------------------------------------------
+        // FORMULAS
+        // -----------------------------------------------------
+
+        Object formulas =
+                slide.get("formulas");
+
+        if (formulas instanceof List<?>) {
+
+            content.append(
+                    "Formulae:\n"
+            );
+
+            for (Object formula :
+                    (List<?>) formulas) {
+
+                content.append(
+                        "- "
+                );
+
+                content.append(
+                        formula
+                );
+
+                content.append("\n");
+            }
+
+            content.append("\n");
+        }
+
+
+        // -----------------------------------------------------
+        // INSTRUCTION
+        // -----------------------------------------------------
+
+        Object instruction =
+                slide.get("instruction");
+
+        if (instruction != null) {
+
+            content.append(
+                    "Instruction: "
+            );
+
+            content.append(
+                    instruction
+            );
+
+            content.append("\n\n");
+        }
+
+
+        // -----------------------------------------------------
+        // MISTAKES
+        // -----------------------------------------------------
+
+        Object mistakes =
+                slide.get("mistakes");
+
+        if (mistakes instanceof List<?>) {
+
+            content.append(
+                    "Common Mistakes:\n"
+            );
+
+            for (Object mistake :
+                    (List<?>) mistakes) {
+
+                content.append(
+                        "- "
+                );
+
+                content.append(
+                        mistake
+                );
+
+                content.append("\n");
+            }
+
+            content.append("\n");
+        }
+
+
+        // -----------------------------------------------------
+        // SUMMARY POINTS
+        // -----------------------------------------------------
+
+        Object points =
+                slide.get("points");
+
+        if (points instanceof List<?>) {
+
+            content.append(
+                    "Summary:\n"
+            );
+
+            for (Object point :
+                    (List<?>) points) {
+
+                content.append(
+                        "- "
+                );
+
+                content.append(
+                        point
+                );
+
+                content.append("\n");
+            }
+        }
+
+
+        return content
+                .toString()
+                .trim();
+    }
+
+
+    // =========================================================
+    // MAP AI SLIDE TYPE -> ContentType
+    // =========================================================
+
+    private ContentType mapContentType(
+            String slideType
+    ) {
+
+        if (slideType == null) {
+            return ContentType.TEXT;
+        }
+
+        switch (
+                slideType
+                        .trim()
+                        .toLowerCase()
+        ) {
+
+            case "example":
+                return ContentType.EXAMPLE;
+
+            case "practice":
+            case "review":
+            case "question":
+                return ContentType.QUESTION;
+
+            case "formula":
+                return ContentType.FORMULA;
+
+            case "image":
+                return ContentType.IMAGE;
+
+            case "video":
+                return ContentType.VIDEO;
+
+            case "title":
+            case "objectives":
+            case "concept":
+            case "section":
+            case "common_mistakes":
+            case "summary":
+            default:
+                return ContentType.TEXT;
+        }
+    }
+
+
+    // =========================================================
     // ENTITY -> RESPONSE DTO
     // =========================================================
 
@@ -389,6 +1056,7 @@ public class LessonService {
     ) {
 
         Long subtopicId = null;
+
         String subtopicName = null;
 
         if (lesson.getSubtopic() != null) {

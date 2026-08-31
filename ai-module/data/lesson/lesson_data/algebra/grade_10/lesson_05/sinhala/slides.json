@@ -1,0 +1,367 @@
+{
+  "lessonId": "alg-g10-lesson-05",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "සමීකරණ",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "සමීකරණ",
+      "content": "වීජීය භාග සහිත සරල සමීකරණ, සමගාමී සමීකරණ සහ සාධක භාවිතයෙන් වර්ගජ සමීකරණ ගොඩනැගීම සහ විසඳීම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණු",
+      "learningObjectives": [
+        "වීජීය භාග සහිත සරල සමීකරණ ගොඩනැගීම සහ විසඳීම.",
+        "සමගාමී සමීකරණ ගොඩනැගීම සහ විසඳීම.",
+        "සාධක භාවිතයෙන් වර්ගජ සමීකරණ විසඳීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "section",
+      "subtopicId": "review-simple-equations",
+      "title": "මඟ පෙන්වන අභ්‍යාසය: සරල සමීකරණ",
+      "content": "Revise solving equations before moving to equations involving algebraic fractions and two unknowns."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "practice",
+      "subtopicId": "review-simple-equations",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය",
+      "instruction": "Solve the following equations.",
+      "questions": [
+        "2x + 3 = 11",
+        "3x - 5 = 16",
+        "4(x + 2) = 24",
+        "5x/2 = 20",
+        "x/3 + 2 = 7",
+        "2x - 3 = x + 5"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "section",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "15.1 වීජීය භාග සහිත සරල සමීකරණ",
+      "content": "භාග ආකාරයේ නොදන්නා ප්‍රමාණ අඩංගු සමීකරණ විසඳීමට පෙර හර ඉවත් කර සරල සමීකරණයක් බවට පත් කළ හැක."
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "concept",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "භාගයක් සහිත සමීකරණයක් විසඳීම",
+      "content": "පළමුව නොදන්නා අගය හඳුනා ගන්න. පසුව පොදු හරයකින් දෙපස ගුණ කර හර ඉවත් කර, ඉතිරි සමීකරණය විසඳන්න."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "උදාහරණය 1",
+      "question": "x/4 + 1 = 4 විසඳන්න.",
+      "steps": [
+        "Subtract 1 from both sides: x/4 = 3.",
+        "Multiply both sides by 4.",
+        "x = 12."
+      ],
+      "answer": "x = 12"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "උදාහරණය 2",
+      "question": "2x/3 - 5 = 7 විසඳන්න.",
+      "steps": [
+        "Add 5 to both sides: 2x/3 = 12.",
+        "Multiply both sides by 3: 2x = 36.",
+        "Divide by 2."
+      ],
+      "answer": "x = 18"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "උදාහරණය 3",
+      "question": "x/2 + x/3 = 10 විසඳන්න.",
+      "steps": [
+        "The LCM of 2 and 3 is 6.",
+        "Multiply the whole equation by 6.",
+        "3x + 2x = 60.",
+        "5x = 60."
+      ],
+      "answer": "x = 12"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "උදාහරණය 4",
+      "question": "(x + 1)/2 - (x - 1)/3 = 2 විසඳන්න.",
+      "steps": [
+        "The LCM of 2 and 3 is 6.",
+        "Multiply both sides by 6.",
+        "3(x + 1) - 2(x - 1) = 12.",
+        "3x + 3 - 2x + 2 = 12.",
+        "x + 5 = 12."
+      ],
+      "answer": "x = 7"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "concept",
+      "subtopicId": "word-problems-with-fractions",
+      "title": "වචන ගැටලුවකින් සමීකරණයක් ගොඩනැගීම",
+      "content": "වචන ගැටලුවකදී නොදන්නා ප්‍රමාණය x ලෙස ගෙන තොරතුරු සමීකරණයක් බවට පරිවර්තනය කර විසඳුම මුල් ගැටලුවේ අර්ථයට අනුව ලියන්න."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "word-problems-with-fractions",
+      "title": "වචන ගැටලු උදාහරණය",
+      "question": "යම් ප්‍රමාණයකට එම ප්‍රමාණයේ අර්ධය එකතු කළ විට 36 ලැබේ. එම ප්‍රමාණය සොයන්න.",
+      "steps": [
+        "Let the quantity be x.",
+        "Form the equation: x + x/2 = 36.",
+        "Multiply by 2: 2x + x = 72.",
+        "3x = 72."
+      ],
+      "answer": "x = 24"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "practice",
+      "subtopicId": "simple-equations-with-algebraic-fractions",
+      "title": "අභ්‍යාසය: භාග සහිත සරල සමීකරණ",
+      "questions": [
+        "x/5 + 2 = 8",
+        "3x/4 = 18",
+        "x/2 + x/5 = 14",
+        "(x + 2)/3 = 7",
+        "(2x - 1)/5 = 9",
+        "x/3 - x/6 = 5"
+      ]
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "section",
+      "subtopicId": "simultaneous-equations",
+      "title": "15.2 සමගාමී සමීකරණ",
+      "content": "සමීකරණ දෙකක එකම නොදන්නා දෙක ඇති විට ඒවා එකවර විසඳා නොදන්නා දෙකේම අගයන් සොයා ගනී."
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations",
+      "title": "සමගාමී සමීකරණ යනු කුමක්ද?",
+      "content": "එකම නොදන්නා දෙක සමීකරණ දෙකේම ඇති අතර විසඳුම සමීකරණ දෙකටම එකවර සත්‍ය විය යුතුය."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations",
+      "title": "උදාහරණය 1: නොදන්නා දෙකක්",
+      "question": "2x + 3y = 13 සහ x + 2y = 8 විසඳන්න.",
+      "steps": [
+        "From the second equation, x = 8 - 2y.",
+        "Substitute into the first equation.",
+        "2(8 - 2y) + 3y = 13.",
+        "16 - y = 13.",
+        "y = 3.",
+        "x = 8 - 2(3) = 2."
+      ],
+      "answer": "x = 2, y = 3"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations",
+      "title": "උදාහරණය 2: මිල ගණන් ගැටලුව",
+      "question": "දොඩම් දෙකක් සහ බෑගයක් රු. 80කි. දොඩම් දෙකක මිල බෑග් තුනක මිලට සමාන නම් එක් දොඩමක සහ එක් බෑගයක මිල සොයන්න.",
+      "steps": [
+        "Let the price of one orange be x and one bag be y.",
+        "2x + y = 80.",
+        "2x = 3y.",
+        "From 2x = 3y, x = 3y/2.",
+        "Substitute into 2x + y = 80.",
+        "3y + y = 80, so y = 20.",
+        "Then x = 30."
+      ],
+      "answer": "One orange = Rs. 30; one bag = Rs. 20"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations",
+      "title": "උදාහරණය 3: සංගුණක සමාන කිරීමෙන්",
+      "question": "Solve x + y = 7 and 2x - y = 8.",
+      "steps": [
+        "Add the two equations.",
+        "3x = 15.",
+        "x = 5.",
+        "Substitute x = 5 into x + y = 7."
+      ],
+      "answer": "x = 5, y = 2"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations",
+      "title": "ආදේශ කිරීමේ ක්‍රමය",
+      "content": "එක් සමීකරණයකින් එක් නොදන්නා පදය වෙන් කර එය අනෙක් සමීකරණයට ආදේශ කරන්න. ඉතිරි නොදන්නා අගය සොයා පසුව පළමු නොදන්නා අගය සොයන්න."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations",
+      "title": "ඉවත් කිරීමේ ක්‍රමය",
+      "content": "එක් නොදන්නා අගයක සංගුණක සමාන හෝ විරුද්ධ වන ලෙස සමීකරණ සකස් කර එකතු හෝ අඩු කිරීමෙන් එම නොදන්නා අගය ඉවත් කරන්න."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations",
+      "title": "උදාහරණය 4: ඉවත් කිරීම",
+      "question": "x + 3y = 9 සහ 2x + 3y = 12 විසඳන්න.",
+      "steps": [
+        "Subtract the first equation from the second.",
+        "x = 3.",
+        "Substitute x = 3 into x + 3y = 9.",
+        "3 + 3y = 9."
+      ],
+      "answer": "x = 3, y = 2"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "practice",
+      "subtopicId": "simultaneous-equations",
+      "title": "අභ්‍යාසය 15.2: සමගාමී සමීකරණ",
+      "questions": [
+        "Solve 2x + y = 11 and x - y = 1.",
+        "Solve x + 2y = 9 and 3x - y = 13.",
+        "Solve 2x + 3y = 17 and x + y = 7.",
+        "Solve 3x - 2y = 4 and x + y = 8.",
+        "Solve a pair of equations obtained from a price or age word problem."
+      ],
+      "instruction": "පහත සමගාමී සමීකරණ විසඳන්න."
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "section",
+      "subtopicId": "quadratic-equations",
+      "title": "15.3 වර්ගජ සමීකරණ",
+      "content": "ax² + bx + c = 0 ආකාරයේ, a ශුන්‍ය නොවන සමීකරණයක් වර්ගජ සමීකරණයක් ලෙස හැඳින්වේ."
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "concept",
+      "subtopicId": "quadratic-equations",
+      "title": "සාධක ආකාරය සහ මූල",
+      "content": "වර්ගජ සමීකරණයක් රේඛීය සාධක දෙකක ගුණිතයක් ලෙස සාධක කළ හැකි විට එක් එක් සාධකය ශුන්‍යයට සමාන කර මූල සොයා ගනී."
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations",
+      "title": "උදාහරණය 1: x² - 5x + 6 = 0",
+      "steps": [
+        "Factorise: x² - 5x + 6 = (x - 2)(x - 3).",
+        "Set each factor equal to zero.",
+        "x - 2 = 0 or x - 3 = 0."
+      ],
+      "answer": "x = 2 or x = 3"
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations",
+      "title": "උදාහරණය 2: x² - 3x - 4 = 0",
+      "steps": [
+        "Factorise: x² - 3x - 4 = (x - 4)(x + 1).",
+        "Set each factor equal to zero."
+      ],
+      "answer": "x = 4 or x = -1"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations",
+      "title": "උදාහරණය 3: x² - x - 2 = 0",
+      "steps": [
+        "Factorise: x² - x - 2 = (x - 2)(x + 1).",
+        "Set each factor equal to zero."
+      ],
+      "answer": "x = 2 or x = -1"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations",
+      "title": "උදාහරණය 4: මූල පරීක්ෂා කිරීම",
+      "question": "x² - 5x + 6 = 0 හි x = 2 සහ x = 3 මූල පරීක්ෂා කරන්න.",
+      "steps": [
+        "For x = 2: 4 - 10 + 6 = 0.",
+        "For x = 3: 9 - 15 + 6 = 0.",
+        "Both values satisfy the equation."
+      ],
+      "answer": "Both x = 2 and x = 3 are roots."
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "concept",
+      "subtopicId": "quadratic-equations",
+      "title": "වැදගත් නියමය",
+      "content": "සාධක දෙකක ගුණිතය ශුන්‍ය නම් අවම වශයෙන් එක් සාධකයක් ශුන්‍ය විය යුතුය. එම නියමය භාවිතයෙන් සාධක කළ වර්ගජ සමීකරණ විසඳයි."
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "practice",
+      "subtopicId": "quadratic-equations",
+      "title": "අභ්‍යාසය 15.3: වර්ගජ සමීකරණ",
+      "questions": [
+        "x² - 5x + 6 = 0",
+        "x² - 3x - 4 = 0",
+        "x² - x - 2 = 0",
+        "x² + 5x + 6 = 0",
+        "x² - 7x + 10 = 0",
+        "x² + x - 12 = 0",
+        "2x² - 5x - 3 = 0",
+        "3x² - 10x + 3 = 0"
+      ],
+      "instruction": "පහත වර්ගජ සමීකරණ විසඳන්න."
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "common_mistakes",
+      "title": "සාමාන්‍ය වැරදි",
+      "mistakes": [
+        "සරල භාග සමීකරණයක හර වැරදි ලෙස ඉවත් කිරීම.",
+        "පද දෙපසට මාරු කිරීමේදී ලකුණු වැරදි ලෙස වෙනස් කිරීම.",
+        "සමගාමී සමීකරණ විසඳීමේදී එක් සමීකරණයක් පමණක් භාවිත කිරීම.",
+        "එක් අගයක් සොයා පළමු සමීකරණයට නැවත ආදේශ කිරීමට අමතක කිරීම.",
+        "වර්ගජ සමීකරණයේදී එක් එක් සාධකය ශුන්‍යයට සමාන කිරීමට අමතක කිරීම."
+      ]
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "summary",
+      "title": "පාඩම් සාරාංශය",
+      "points": [
+        "වීජීය හර සහිත සරල සමීකරණ විසඳීමට පෙර හර ඉවත් කරන්න.",
+        "සමගාමී සමීකරණවලින් නොදන්නා දෙකක් එකවර සොයා ගත හැක.",
+        "ආදේශ කිරීම සහ ඉවත් කිරීම යන ක්‍රම දෙකම භාවිත කළ හැක.",
+        "වර්ගජ සමීකරණයක ආකාරය ax² + bx + c = 0 වේ.",
+        "සාධක කළ වර්ගජ සමීකරණයක් එක් එක් සාධකය ශුන්‍යයට සමාන කර විසඳයි.",
+        "ලැබුණු විසඳුම් මුල් සමීකරණයට ආදේශ කර පරීක්ෂා කරන්න."
+      ]
+    }
+  ]
+}

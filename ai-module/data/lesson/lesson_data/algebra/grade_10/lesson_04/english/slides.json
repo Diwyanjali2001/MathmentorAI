@@ -1,0 +1,282 @@
+{
+  "lessonId": "alg-g10-lesson-04",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Algebraic Fractions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Algebraic Fractions",
+      "content": "Simplifying algebraic fractions with unequal denominators."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objective",
+      "learningObjectives": [
+        "Simplify algebraic fractions with unequal denominators."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "identifying-algebraic-fractions",
+      "title": "Algebraic Fractions",
+      "content": "An algebraic fraction may have an algebraic expression in the numerator, in the denominator, or in both the numerator and denominator.",
+      "examples": [
+        "x/4",
+        "(2x + 1)/(x + 3)",
+        "x²/(1 + 6y)",
+        "(x² + x + 1)/(x³ - 3x)"
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "review",
+      "subtopicId": "review",
+      "title": "Review Exercise",
+      "instruction": "Simplify the following algebraic fractions using what was learnt earlier about adding and subtracting algebraic fractions.",
+      "questions": [
+        "(i) x/3 + x/3",
+        "(ii) (x + 1)/5 + (2x + 3)/3",
+        "(iii) x/3 + x/2 + x/4",
+        "(iv) (x + 3)/3 + (x + 3)/6",
+        "(v) 2/a + 3/a - 1/a",
+        "(vi) 5/(x + 2) - (3x + 1)/(x + 2)"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "section",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "Simplifying Fractions with Unequal Algebraic Terms in the Denominator",
+      "content": "When the algebraic terms in the denominators are unequal, first find a common denominator and then simplify the equivalent fractions."
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "concept",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "Why a Common Denominator is Needed",
+      "content": "For 2/x + 3/(2x), the denominators x and 2x are unequal. Therefore the fractions cannot be added directly. The common denominator is 2x, which is also the least common multiple of x and 2x."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "worked_example",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "Worked Example: 2/x + 3/(2x)",
+      "question": "Simplify 2/x + 3/(2x).",
+      "steps": [
+        "The denominators are x and 2x.",
+        "The common denominator is 2x.",
+        "2/x = (2 × 2)/(x × 2) = 4/(2x).",
+        "Therefore 2/x + 3/(2x) = 4/(2x) + 3/(2x).",
+        "Add the numerators: 4 + 3 = 7."
+      ],
+      "answer": "7/(2x)"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "Example 1",
+      "question": "Simplify 5/(3a) - 3/(4a).",
+      "steps": [
+        "The common denominator is 12a.",
+        "5/(3a) = 20/(12a).",
+        "3/(4a) = 9/(12a).",
+        "Subtract the numerators."
+      ],
+      "answer": "11/(12a)"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "Example 2",
+      "question": "Simplify 2/(3x) + 5/(4y²).",
+      "steps": [
+        "Use the common denominator 12xy².",
+        "2/(3x) = 8y²/(12xy²).",
+        "5/(4y²) = 15x/(12xy²).",
+        "Add the numerators."
+      ],
+      "answer": "(8y² + 15x)/(12xy²)"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "Example 3",
+      "question": "Simplify 3b/(4a) + 2a/(3b) + a/(2b).",
+      "steps": [
+        "Use a common denominator 12ab².",
+        "Convert each fraction to the common denominator.",
+        "The equivalent numerators are 9b³, 8a²b and 6a²b.",
+        "Add the numerators."
+      ],
+      "answer": "(9b³ + 14a²b)/(12ab²)"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "practice",
+      "subtopicId": "unequal-algebraic-terms-in-denominators",
+      "title": "Exercise 13.1",
+      "instruction": "Simplify the following algebraic fractions.",
+      "questions": [
+        "a. 3/x + 1/(3x)",
+        "b. 7/(4a) - 1/(2a)",
+        "c. 3/(5m) + 5/(4m²)",
+        "d. 1/p + 1/q",
+        "e. 7/(3x) - 5/(4x)",
+        "f. 3/(2a) + 2/a - 1/(3a)",
+        "g. 4/(3x) - 3/(4x) + 4/(2x)",
+        "h. 5/m + n/(3m)",
+        "i. a/b - b/a",
+        "j. 1/(4a²) + 3/(5a)",
+        "k. 3m/(2n) - 4/(5m)",
+        "l. 3/(2a²) - 5/(4b) + 4b/3"
+      ]
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "section",
+      "subtopicId": "unequal-binomial-expressions-in-denominators",
+      "title": "Simplifying Algebraic Fractions with Unequal Binomial Expressions in the Denominators",
+      "content": "As before, first find the LCM of the algebraic expressions in the denominators. Then convert the fractions to a common denominator and simplify."
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "concept",
+      "subtopicId": "unequal-binomial-expressions-in-denominators",
+      "title": "Example 1: 1/(p + 1) + 1/(p + 5)",
+      "steps": [
+        "The LCM of (p + 1) and (p + 5) is (p + 1)(p + 5).",
+        "Convert each fraction to the common denominator.",
+        "Add the numerators: (p + 5) + (p + 1).",
+        "Simplify to 2p + 6.",
+        "Factor the numerator."
+      ],
+      "answer": "2(p + 3)/[(p + 1)(p + 5)]"
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "unequal-binomial-expressions-in-denominators",
+      "title": "Example 2: 4/(x + 3) - 3/(x + 4)",
+      "steps": [
+        "The LCM of (x + 3) and (x + 4) is (x + 3)(x + 4).",
+        "Write equivalent fractions with the common denominator.",
+        "4(x + 4) - 3(x + 3) = 4x + 16 - 3x - 9.",
+        "Simplify the numerator."
+      ],
+      "answer": "(x + 7)/[(x + 3)(x + 4)]"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "factorising-quadratic-denominators",
+      "title": "When Quadratic Expressions Occur in the Denominator",
+      "content": "Quadratic expressions in the denominators must first be written in factorised form. Then the LCM of the denominators can be found."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "factorising-quadratic-denominators",
+      "title": "Example 3",
+      "question": "Simplify 1/(x + 2) + 1/(x² - 3x - 10).",
+      "steps": [
+        "Factorise the quadratic denominator: x² - 3x - 10 = (x - 5)(x + 2).",
+        "The LCM is (x + 2)(x - 5).",
+        "Convert 1/(x + 2) to (x - 5)/[(x + 2)(x - 5)].",
+        "Add the second fraction.",
+        "x - 5 + 1 = x - 4."
+      ],
+      "answer": "(x - 4)/[(x + 2)(x - 5)]"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "factorising-quadratic-denominators",
+      "title": "Example 4",
+      "question": "Simplify 1/(x - 1) + 3/(x + 1) - 2/(x² - 1).",
+      "steps": [
+        "Factorise x² - 1 = (x - 1)(x + 1).",
+        "Use the common denominator (x - 1)(x + 1).",
+        "Add the numerators: (x + 1) + 3(x - 1) - 2.",
+        "Simplify the numerator to 4x - 4.",
+        "Factorise 4(x - 1) and cancel the common factor."
+      ],
+      "answer": "4/(x + 1)"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "practice",
+      "subtopicId": "unequal-binomial-expressions-in-denominators",
+      "title": "Exercise 13.2 (A)",
+      "instruction": "Simplify the following algebraic fractions.",
+      "questions": [
+        "a. 1/a + 2/(a + 2)",
+        "b. 5/x + 3/(x + 1)",
+        "c. 1/(x + 1) + 2/(x + 3)",
+        "d. 5 + 2/(x + 3)",
+        "e. 5/(4x + 1) - 1/[3(2x + 1)]",
+        "f. 8/(x + 5) - 3/(5 - x)",
+        "g. 2/(x + 5) + 3/(x - 2) + 1/x",
+        "h. 2/(1 - x) - 3/(5 - x)",
+        "i. 3/[2(y - 2)] + 2/[3(y - 2)]",
+        "j. 1/(m - 3) - 2/(2m - 1)",
+        "k. 3/(x - 6) - 2/(2x - 5)",
+        "l. 4/[3(x + 1)] - 2/[5(x - 1)]"
+      ]
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "practice",
+      "subtopicId": "factorising-quadratic-denominators",
+      "title": "Exercise 13.2 (B)",
+      "instruction": "Simplify the following algebraic fractions. Factorise quadratic denominators where necessary.",
+      "questions": [
+        "a. (x + 3)/(x² - 1) + 1/(x + 1)",
+        "b. (t - 1)/(t + 1) + 1/(t² - 1)",
+        "c. 1/(x + 1) + 1/(x + 1)² + 1/(x² - 1)",
+        "d. 1/(a - 3) + 1/(a² - a - 6)",
+        "e. 1/(x + 3) + 1/(x² + x - 6)",
+        "f. 3/(x² + x - 2) - 1/(x² - x - 6)",
+        "g. 4/(p² + p - 6) - 2/(p² + 5p + 6)",
+        "h. 1/(x² + 4x + 4) - 1/[(x - 2)(x + 2)]",
+        "i. 3/(a² + 5a + 6) + 1/(a² + 4a + 3)",
+        "j. 1/(2a + 1) + 1/(a² + 3a + 2)"
+      ]
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Adding numerators without first making the denominators common.",
+        "Using an incorrect LCM for algebraic denominators.",
+        "Forgetting to factorise a quadratic denominator before finding the LCM.",
+        "Losing brackets when subtracting an algebraic numerator.",
+        "Failing to simplify the final fraction by cancelling a common factor."
+      ]
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "Algebraic fractions may contain algebraic expressions in their numerators, denominators, or both.",
+        "For unequal algebraic terms in the denominators, first find a common denominator.",
+        "For unequal binomial denominators, the LCM is found from the algebraic factors.",
+        "Quadratic denominators should first be factorised before finding the LCM.",
+        "After converting to a common denominator, combine and simplify the numerators.",
+        "Always simplify the final algebraic fraction."
+      ]
+    }
+  ]
+}

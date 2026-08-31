@@ -11,11 +11,8 @@ import org.springframework.security.authentication.UsernamePasswordAuthenticatio
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
-
 import org.springframework.security.web.authentication.WebAuthenticationDetailsSource;
-
 import org.springframework.stereotype.Component;
-
 import org.springframework.web.filter.OncePerRequestFilter;
 
 import java.io.IOException;
@@ -63,6 +60,10 @@ public class JwtAuthenticationFilter
         }
 
 
+        // -----------------------------------------------------
+        // Extract JWT
+        // -----------------------------------------------------
+
         final String jwt =
                 authHeader.substring(7).trim();
 
@@ -85,7 +86,7 @@ public class JwtAuthenticationFilter
         try {
 
             // -------------------------------------------------
-            // Extract email
+            // Extract username
             // -------------------------------------------------
 
             String username =
@@ -93,7 +94,7 @@ public class JwtAuthenticationFilter
 
 
             // -------------------------------------------------
-            // Authenticate only if no existing auth
+            // Authenticate only if no existing authentication
             // -------------------------------------------------
 
             if (username != null &&
@@ -122,20 +123,16 @@ public class JwtAuthenticationFilter
 
                     UsernamePasswordAuthenticationToken
                             authenticationToken =
-
                             new UsernamePasswordAuthenticationToken(
                                     userDetails,
                                     null,
-                                    userDetails
-                                            .getAuthorities()
+                                    userDetails.getAuthorities()
                             );
 
 
                     authenticationToken.setDetails(
                             new WebAuthenticationDetailsSource()
-                                    .buildDetails(
-                                            request
-                                    )
+                                    .buildDetails(request)
                     );
 
 
@@ -149,10 +146,8 @@ public class JwtAuthenticationFilter
 
         } catch (Exception e) {
 
-            /*
-             * Do not allow an invalid JWT to remain
-             * in the SecurityContext.
-             */
+            // Invalid JWT should not remain
+            // in SecurityContext.
 
             SecurityContextHolder.clearContext();
         }

@@ -1,0 +1,504 @@
+{
+  "lessonId": "alg-g9-lesson-02",
+  "grade": 9,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Factors of Algebraic Expressions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Factors of Algebraic Expressions",
+      "content": "Factorising algebraic expressions by identifying common factors, factorising expressions with four terms, factorising quadratic trinomials, and factorising differences of two squares."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Factorise algebraic expressions with four terms when the factors are binomial expressions.",
+        "Factorise trinomial quadratic expressions of the form x² + bx + c.",
+        "Factorise algebraic expressions written as a difference of two squares."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "common-factors",
+      "title": "What is a Factor?",
+      "content": "A factor is a number, algebraic term, or algebraic expression that is multiplied by another factor to form the given expression. For example, 2xy is formed by the product of 2, x and y, so 2, x and y are factors of 2xy."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "concept",
+      "subtopicId": "common-factors",
+      "title": "Common Factors",
+      "content": "In 2x + 2y, the two terms have the common factor 2. Therefore, the expression can be written as 2(x + y). Factorising means writing the expression as a product of its factors."
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "concept",
+      "subtopicId": "common-factors",
+      "title": "Highest Common Factor",
+      "content": "When several terms have a common numerical factor, use the highest common factor. For example, 6x + 6y is written as 6(x + y), not 2(3x + 3y)."
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "Example 1: 3x + 12",
+      "question": "Factorise 3x + 12.",
+      "steps": [
+        "The highest common factor of 3x and 12 is 3.",
+        "Take 3 outside the bracket.",
+        "Divide each term by 3."
+      ],
+      "answer": "3(x + 4)"
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "Example 2: 6a + 12b - 18",
+      "question": "Factorise 6a + 12b - 18.",
+      "steps": [
+        "The highest common factor is 6.",
+        "Divide each term by 6.",
+        "Write the common factor outside the bracket."
+      ],
+      "answer": "6(a + 2b - 3)"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "Example 3: -2x - 6y",
+      "question": "Factorise -2x - 6y.",
+      "steps": [
+        "A common factor is -2.",
+        "Divide each term by -2.",
+        "Write the remaining expression inside the bracket."
+      ],
+      "answer": "-2(x + 3y)"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "common-factors",
+      "title": "Example 4: 3x - 6xy",
+      "question": "Factorise 3x - 6xy.",
+      "steps": [
+        "The highest common factor is 3x.",
+        "Divide 3x by 3x and -6xy by 3x.",
+        "Write the quotient inside the bracket."
+      ],
+      "answer": "3x(1 - 2y)"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "practice",
+      "subtopicId": "common-factors",
+      "title": "Practice: Common Factors",
+      "questions": [
+        "8x + 12y",
+        "9a + 18y",
+        "3m + 6",
+        "20a - 30b",
+        "4p - 20q",
+        "12 - 4k",
+        "3a + 15b - 12",
+        "12a - 8b + 4",
+        "9 - 3b - 6c",
+        "-12x + 4y",
+        "-8a - 4b",
+        "-6 + 3m",
+        "ab + ac",
+        "p - pq",
+        "ab + ac - ad",
+        "3x + 6xy",
+        "6ab - 9bc",
+        "4ap + 4bp - 4ap",
+        "x³ + 2x",
+        "3m - 2nm²",
+        "6s - 12s²t"
+      ]
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "section",
+      "subtopicId": "four-term-factorisation",
+      "title": "Factorising Expressions with Four Terms",
+      "content": "Some algebraic expressions with four terms can be factorised by grouping the terms into two pairs and taking a common binomial factor."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "concept",
+      "subtopicId": "four-term-factorisation",
+      "title": "Area Model for Four Terms",
+      "content": "A large rectangle can be divided into four smaller rectangles with side lengths x, y, a and b. Their areas are ax, bx, ay and by. Therefore ax + ay + bx + by = (a + b)(x + y)."
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "concept",
+      "subtopicId": "four-term-factorisation",
+      "title": "Grouping Method",
+      "content": "Group four terms so that each pair has a common factor. Factorise each pair, then look for the common binomial factor."
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "four-term-factorisation",
+      "title": "Example 1: 3x + 6y + kx + 2ky",
+      "question": "Factorise 3x + 6y + kx + 2ky.",
+      "steps": [
+        "Group the terms: (3x + 6y) + (kx + 2ky).",
+        "Factorise each group: 3(x + 2y) + k(x + 2y).",
+        "Take out the common binomial factor."
+      ],
+      "answer": "(x + 2y)(3 + k)"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "example",
+      "subtopicId": "four-term-factorisation",
+      "title": "Example 2: a² - 3a + ab - 3b",
+      "question": "Factorise a² - 3a + ab - 3b.",
+      "steps": [
+        "Group the terms: (a² - 3a) + (ab - 3b).",
+        "Factorise: a(a - 3) + b(a - 3).",
+        "Take out the common binomial factor."
+      ],
+      "answer": "(a - 3)(a + b)"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "four-term-factorisation",
+      "title": "Example 3: x² + xy - x - y",
+      "question": "Factorise x² + xy - x - y.",
+      "steps": [
+        "Group the terms: (x² + xy) - (x + y).",
+        "Factorise: x(x + y) - 1(x + y).",
+        "Take out the common binomial factor."
+      ],
+      "answer": "(x + y)(x - 1)"
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "four-term-factorisation",
+      "title": "Example 4: ax + bx + ay + by",
+      "question": "Factorise ax + bx + ay + by.",
+      "steps": [
+        "Group the terms: (ax + bx) + (ay + by).",
+        "Factorise: x(a + b) + y(a + b).",
+        "Take out the common binomial factor."
+      ],
+      "answer": "(a + b)(x + y)"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "practice",
+      "subtopicId": "four-term-factorisation",
+      "title": "Exercise: Four-Term Factorisation",
+      "questions": [
+        "ax + ay + 3x + 3y",
+        "ax - 8a + 3x - 24",
+        "mp - mq - np + nq",
+        "ak + al - bk - bl",
+        "x² + 4x - 3x - 12",
+        "y² - 7y - 2y + 14",
+        "a² - 8a + 2a - 16",
+        "b² + 5b - 2b - 10",
+        "5 + 5x - y - xy",
+        "ax - a - x + 1"
+      ]
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "section",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Factorising Trinomial Quadratic Expressions",
+      "content": "A trinomial quadratic expression has three terms, one of which is a quadratic term. Expressions of the form x² + bx + c can sometimes be written as a product of two binomials."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "concept",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "The Middle-Term Method",
+      "content": "To factorise x² + bx + c, find two linear terms whose product is c times x² and whose sum is bx. Rewrite the middle term as the sum of these two terms, then factorise by grouping."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 1: x² + 5x + 6",
+      "question": "Factorise x² + 5x + 6.",
+      "steps": [
+        "The product of the first and last terms is 6x².",
+        "The middle term 5x can be written as 2x + 3x.",
+        "x² + 2x + 3x + 6 = x(x + 2) + 3(x + 2).",
+        "Take out the common factor."
+      ],
+      "answer": "(x + 2)(x + 3)"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 2: x² - 8x + 12",
+      "question": "Factorise x² - 8x + 12.",
+      "steps": [
+        "The product of the first and last terms is 12x².",
+        "Write -8x as -2x - 6x.",
+        "Group the terms: x(x - 2) - 6(x - 2).",
+        "Take out the common factor."
+      ],
+      "answer": "(x - 2)(x - 6)"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 3: y² + 2y - 15",
+      "question": "Factorise y² + 2y - 15.",
+      "steps": [
+        "The product of the first and last terms is -15y².",
+        "Write 2y as 5y - 3y.",
+        "y(y + 5) - 3(y + 5).",
+        "Take out the common factor."
+      ],
+      "answer": "(y - 3)(y + 5)"
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "example",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Example 4: a² - a - 20",
+      "question": "Factorise a² - a - 20.",
+      "steps": [
+        "The product of the first and last terms is -20a².",
+        "Write -a as -5a + 4a.",
+        "a(a + 4) - 5(a + 4).",
+        "Take out the common factor."
+      ],
+      "answer": "(a + 4)(a - 5)"
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "practice",
+      "subtopicId": "quadratic-trinomial-factorisation",
+      "title": "Exercise: Quadratic Trinomials",
+      "questions": [
+        "x² + 9x + 18",
+        "y² + 11y + 30",
+        "a² + 10a + 24",
+        "b² - 8b + 15",
+        "x² - 5x + 6",
+        "m² - 12m + 20",
+        "a² + a - 12",
+        "p² + 5p - 24",
+        "p² + 6p - 16",
+        "x² - x - 12",
+        "a² - 3a - 40",
+        "p² - 3p - 10",
+        "y² + 6y + 9",
+        "k² - 10k + 25",
+        "4 + 4x + x²",
+        "36 + 15x + x²",
+        "30 - 11a + a²",
+        "54 - 15y + y²"
+      ]
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "section",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Difference of Two Squares",
+      "content": "The product (x - y)(x + y) expands to x² - y². Therefore x² - y² is called a difference of two squares, and x - y and x + y are its factors."
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "concept",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Difference of Two Squares Identity",
+      "content": "a² - b² = (a - b)(a + b). The expression is a difference because the two squares are separated by subtraction."
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "concept",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Area Interpretation",
+      "content": "From a square of side a, cut out a square of side b. The remaining area is a² - b². Rearranging the remaining region forms a rectangle with dimensions a - b and a + b, so a² - b² = (a - b)(a + b)."
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 1: x² - 25",
+      "question": "Factorise x² - 25.",
+      "steps": [
+        "Recognise 25 as 5².",
+        "Use a² - b² = (a - b)(a + b)."
+      ],
+      "answer": "(x - 5)(x + 5)"
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 2: 9 - y²",
+      "question": "Factorise 9 - y².",
+      "steps": [
+        "Recognise 9 as 3².",
+        "Use the difference of two squares identity."
+      ],
+      "answer": "(3 - y)(3 + y)"
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 3: 4a² - 49",
+      "question": "Factorise 4a² - 49.",
+      "steps": [
+        "4a² = (2a)² and 49 = 7².",
+        "Apply the identity."
+      ],
+      "answer": "(2a - 7)(2a + 7)"
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 4: 1 - 4b²",
+      "question": "Factorise 1 - 4b².",
+      "steps": [
+        "1 = 1² and 4b² = (2b)².",
+        "Apply the identity."
+      ],
+      "answer": "(1 - 2b)(1 + 2b)"
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 5: 2x² - 72",
+      "question": "Factorise 2x² - 72.",
+      "steps": [
+        "Take out the common factor 2.",
+        "2x² - 72 = 2(x² - 36).",
+        "36 = 6².",
+        "Apply the difference of two squares identity."
+      ],
+      "answer": "2(x - 6)(x + 6)"
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 6: Numerical Difference of Squares",
+      "question": "Find the value of 33² - 17².",
+      "steps": [
+        "Use a² - b² = (a - b)(a + b).",
+        "33² - 17² = (33 - 17)(33 + 17).",
+        "Evaluate the two factors."
+      ],
+      "answer": "800"
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 7: Fractional Difference of Squares",
+      "question": "Factorise x²/4 - 1/9.",
+      "steps": [
+        "x²/4 = (x/2)².",
+        "1/9 = (1/3)².",
+        "Apply the identity."
+      ],
+      "answer": "(x/2 - 1/3)(x/2 + 1/3)"
+    },
+    {
+      "slideNumber": 36,
+      "slideType": "example",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Example 8: 1 - 9x²/16",
+      "question": "Factorise 1 - 9x²/16.",
+      "steps": [
+        "1 = 1².",
+        "9x²/16 = (3x/4)².",
+        "Apply the identity."
+      ],
+      "answer": "(1 - 3x/4)(1 + 3x/4)"
+    },
+    {
+      "slideNumber": 37,
+      "slideType": "practice",
+      "subtopicId": "difference-of-two-squares",
+      "title": "Exercise: Difference of Two Squares",
+      "questions": [
+        "x² - 100",
+        "m² - 36",
+        "p² - 81",
+        "4 - b²",
+        "16 - a²",
+        "64 - y²",
+        "x² - 4y²",
+        "9a² - 16b²",
+        "100x² - 1",
+        "25m² - n²",
+        "49 - 81p²",
+        "25a²b² - 9c²"
+      ]
+    },
+    {
+      "slideNumber": 38,
+      "slideType": "practice",
+      "subtopicId": "mixed-practice",
+      "title": "Miscellaneous Practice",
+      "questions": [
+        "Factorise ax + by - ay - bx by rearranging the terms as required.",
+        "Factorise 9p - 2q - 6q + 3p.",
+        "Factorise x - 12 + x².",
+        "Factorise 4 - k² - 3k.",
+        "Factorise 8x² - 50.",
+        "Factorise 3x² - 243.",
+        "Factorise a³b³ - ab.",
+        "Factorise 3 - 12q².",
+        "Find the value of 23² - 3².",
+        "Find the value of 45² - 5².",
+        "Find the value of 102² - 2²."
+      ]
+    },
+    {
+      "slideNumber": 39,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Taking out a common factor that is not the highest useful common factor.",
+        "Forgetting to change signs correctly when a negative factor is taken outside.",
+        "Grouping four terms so that the two groups do not have a common binomial factor.",
+        "Choosing two middle terms whose product is incorrect when factorising a quadratic trinomial.",
+        "Using the difference-of-two-squares rule on a sum of squares.",
+        "Forgetting to take out a common factor before applying the difference-of-two-squares rule."
+      ]
+    },
+    {
+      "slideNumber": 40,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "Factorising means writing an algebraic expression as a product of factors.",
+        "Use the highest common factor when factorising by a common factor.",
+        "Four-term expressions can sometimes be factorised by grouping pairs of terms.",
+        "For x² + bx + c, rewrite the middle term as two terms whose product matches the first and last terms.",
+        "A difference of two squares follows a² - b² = (a - b)(a + b).",
+        "Check a factorisation by multiplying the factors and recovering the original expression."
+      ]
+    }
+  ]
+}

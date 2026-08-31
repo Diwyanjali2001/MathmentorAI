@@ -4,14 +4,14 @@ import com.mathmentor.aibackend.dto.quiz.QuizRequest;
 import com.mathmentor.aibackend.dto.quiz.QuizResponse;
 import com.mathmentor.aibackend.enums.DifficultyLevel;
 import com.mathmentor.aibackend.service.QuizService;
-
+import com.mathmentor.aibackend.service.AIQuizService;
 import lombok.RequiredArgsConstructor;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
-
+import com.mathmentor.aibackend.dto.quiz.AIQuizRequest;
 import java.util.List;
 
 @RestController
@@ -20,25 +20,10 @@ import java.util.List;
 public class QuizController {
 
     private final QuizService quizService;
-
+private final AIQuizService aiQuizService;
 
     // =========================================================
     // CREATE QUIZ
-    // =========================================================
-    //
-    // POST /api/quizzes
-    //
-    // Teacher/Admin only
-    //
-    // Example:
-    //
-    // {
-    //     "title": "Algebra Basics",
-    //     "description": "Basic algebra practice quiz",
-    //     "subtopicId": 1,
-    //     "difficultyLevel": "EASY"
-    // }
-    //
     // =========================================================
 
     @PostMapping
@@ -59,12 +44,6 @@ public class QuizController {
     // =========================================================
     // GET ALL QUIZZES
     // =========================================================
-    //
-    // GET /api/quizzes
-    //
-    // Authenticated users
-    //
-    // =========================================================
 
     @GetMapping
     public ResponseEntity<List<QuizResponse>> getAllQuizzes() {
@@ -79,10 +58,6 @@ public class QuizController {
     // =========================================================
     // GET QUIZ BY ID
     // =========================================================
-    //
-    // GET /api/quizzes/{quizId}
-    //
-    // =========================================================
 
     @GetMapping("/{quizId}")
     public ResponseEntity<QuizResponse> getQuizById(
@@ -90,9 +65,7 @@ public class QuizController {
     ) {
 
         QuizResponse response =
-                quizService.getQuizById(
-                        quizId
-                );
+                quizService.getQuizById(quizId);
 
         return ResponseEntity.ok(response);
     }
@@ -100,10 +73,6 @@ public class QuizController {
 
     // =========================================================
     // GET QUIZZES BY SUBTOPIC
-    // =========================================================
-    //
-    // GET /api/quizzes/subtopic/{subtopicId}
-    //
     // =========================================================
 
     @GetMapping("/subtopic/{subtopicId}")
@@ -113,24 +82,21 @@ public class QuizController {
     ) {
 
         List<QuizResponse> quizzes =
-                quizService.getQuizzesBySubtopic(
-                        subtopicId
-                );
+                quizService.getQuizzesBySubtopic(subtopicId);
 
         return ResponseEntity.ok(quizzes);
     }
+@PostMapping("/ai")
+public ResponseEntity<?> generateAIQuiz(
+        @RequestBody AIQuizRequest request
+) {
 
-
+    return ResponseEntity.ok(
+            aiQuizService.generateAIQuiz(request)
+    );
+}
     // =========================================================
     // GET QUIZZES BY DIFFICULTY
-    // =========================================================
-    //
-    // GET /api/quizzes/difficulty/{difficultyLevel}
-    //
-    // Example:
-    //
-    // GET /api/quizzes/difficulty/EASY
-    //
     // =========================================================
 
     @GetMapping("/difficulty/{difficultyLevel}")
@@ -150,10 +116,6 @@ public class QuizController {
 
     // =========================================================
     // GET QUIZZES BY SUBTOPIC + DIFFICULTY
-    // =========================================================
-    //
-    // GET /api/quizzes/subtopic/{subtopicId}/difficulty/{difficultyLevel}
-    //
     // =========================================================
 
     @GetMapping(
@@ -178,10 +140,6 @@ public class QuizController {
     // =========================================================
     // SEARCH QUIZZES
     // =========================================================
-    //
-    // GET /api/quizzes/search?keyword=algebra
-    //
-    // =========================================================
 
     @GetMapping("/search")
     public ResponseEntity<List<QuizResponse>>
@@ -190,22 +148,43 @@ public class QuizController {
     ) {
 
         List<QuizResponse> quizzes =
-                quizService.searchQuizzes(
-                        keyword
-                );
+                quizService.searchQuizzes(keyword);
 
         return ResponseEntity.ok(quizzes);
     }
 
 
     // =========================================================
-    // UPDATE QUIZ
+    // AI QUIZ
     // =========================================================
     //
-    // PUT /api/quizzes/{quizId}
+    // POST /api/quizzes/ai
     //
-    // Teacher/Admin only
+    // Student/User can generate an AI quiz
     //
+    // Request:
+    //
+    // {
+    //     "grade": 10,
+    //     "subject": "algebra",
+    //     "language": "en"
+    // }
+    //
+    // =========================================================
+
+//     @PostMapping("/ai")
+//     public ResponseEntity<?> generateAIQuiz(
+//             @RequestBody java.util.Map<String, Object> request
+//     ) {
+
+//         return ResponseEntity.ok(
+//                 quizService.generateAIQuiz(request)
+//         );
+//     }
+
+
+    // =========================================================
+    // UPDATE QUIZ
     // =========================================================
 
     @PutMapping("/{quizId}")
@@ -228,12 +207,6 @@ public class QuizController {
     // =========================================================
     // DELETE QUIZ
     // =========================================================
-    //
-    // DELETE /api/quizzes/{quizId}
-    //
-    // Teacher/Admin only
-    //
-    // =========================================================
 
     @DeleteMapping("/{quizId}")
     @PreAuthorize("hasRole('TEACHER')")
@@ -241,9 +214,7 @@ public class QuizController {
             @PathVariable Long quizId
     ) {
 
-        quizService.deleteQuiz(
-                quizId
-        );
+        quizService.deleteQuiz(quizId);
 
         return ResponseEntity.ok(
                 "Quiz deleted successfully."
@@ -254,10 +225,6 @@ public class QuizController {
     // =========================================================
     // CHECK QUIZ EXISTS
     // =========================================================
-    //
-    // GET /api/quizzes/{quizId}/exists
-    //
-    // =========================================================
 
     @GetMapping("/{quizId}/exists")
     public ResponseEntity<Boolean> quizExists(
@@ -265,12 +232,8 @@ public class QuizController {
     ) {
 
         boolean exists =
-                quizService.quizExists(
-                        quizId
-                );
+                quizService.quizExists(quizId);
 
-        return ResponseEntity.ok(
-                exists
-        );
+        return ResponseEntity.ok(exists);
     }
 }

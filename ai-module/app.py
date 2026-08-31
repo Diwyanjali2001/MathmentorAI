@@ -1,6 +1,5 @@
 from flask import Flask, jsonify
 from flask_cors import CORS
-
 from config.settings import settings
 
 
@@ -13,10 +12,7 @@ def create_app() -> Flask:
     Create and configure the MathMentor AI Flask application.
     """
 
-    app = Flask(
-        __name__
-    )
-
+    app = Flask(__name__)
 
     # ========================================================
     # BASIC FLASK CONFIGURATION
@@ -24,14 +20,9 @@ def create_app() -> Flask:
 
     app.config["JSON_SORT_KEYS"] = False
 
-
     # ========================================================
     # CORS
     # ========================================================
-    #
-    # Allows the React frontend / Spring Boot environment
-    # to communicate with the Python AI API during development.
-    #
 
     CORS(
         app,
@@ -42,14 +33,12 @@ def create_app() -> Flask:
         }
     )
 
-
     # ========================================================
     # HEALTH CHECK
     # ========================================================
 
     @app.get("/api/ai/health")
     def health_check():
-
         return jsonify({
             "status": "UP",
             "service": settings.APP_NAME,
@@ -57,46 +46,31 @@ def create_app() -> Flask:
             "port": settings.APP_PORT
         }), 200
 
-
     # ========================================================
     # ROOT ENDPOINT
     # ========================================================
 
     @app.get("/")
     def root():
-
         return jsonify({
             "service": settings.APP_NAME,
             "status": "running",
-            "message":
-                "MathMentor AI Module is running."
+            "message": "MathMentor AI Module is running."
         }), 200
-
 
     # ========================================================
     # REGISTER BLUEPRINTS
     # ========================================================
 
-    from routes.weakness_routes import (
-        weakness_bp
-    )
+    from routes.weakness_routes import weakness_bp
+    from routes.quiz_routes import quiz_bp
+    from routes.mixed_quiz_routes import mixed_quiz_bp
+    from routes.recommendation_routes import recommendation_bp
+    from routes.tutor_routes import tutor_bp
 
-    from routes.quiz_routes import (
-        quiz_bp
-    )
-
-    from routes.mixed_quiz_routes import (
-        mixed_quiz_bp
-    )
-
-    from routes.recommendation_routes import (
-        recommendation_bp
-    )
-
-    from routes.tutor_routes import (
-        tutor_bp
-    )
-
+    # IMPORTANT:
+    # Lessons API
+    from routes.lesson_routes import lesson_bp
 
     # --------------------------------------------------------
     # Weakness
@@ -107,7 +81,6 @@ def create_app() -> Flask:
         url_prefix="/api/ai/weakness"
     )
 
-
     # --------------------------------------------------------
     # Quiz
     # --------------------------------------------------------
@@ -116,7 +89,6 @@ def create_app() -> Flask:
         quiz_bp,
         url_prefix="/api/ai/quiz"
     )
-
 
     # --------------------------------------------------------
     # Mixed Quiz
@@ -127,7 +99,6 @@ def create_app() -> Flask:
         url_prefix="/api/ai/mixed-quiz"
     )
 
-
     # --------------------------------------------------------
     # Recommendations
     # --------------------------------------------------------
@@ -136,7 +107,6 @@ def create_app() -> Flask:
         recommendation_bp,
         url_prefix="/api/ai/recommendations"
     )
-
 
     # --------------------------------------------------------
     # AI Tutor
@@ -147,6 +117,14 @@ def create_app() -> Flask:
         url_prefix="/api/ai/tutor"
     )
 
+    # --------------------------------------------------------
+    # Lessons
+    # --------------------------------------------------------
+
+    app.register_blueprint(
+        lesson_bp,
+        url_prefix="/api/ai/lessons"
+    )
 
     # ========================================================
     # 404 HANDLER
@@ -154,12 +132,10 @@ def create_app() -> Flask:
 
     @app.errorhandler(404)
     def not_found(error):
-
         return jsonify({
             "success": False,
             "error": "Endpoint not found."
         }), 404
-
 
     # ========================================================
     # 400 HANDLER
@@ -167,12 +143,10 @@ def create_app() -> Flask:
 
     @app.errorhandler(400)
     def bad_request(error):
-
         return jsonify({
             "success": False,
             "error": "Bad request."
         }), 400
-
 
     # ========================================================
     # 500 HANDLER
@@ -180,13 +154,10 @@ def create_app() -> Flask:
 
     @app.errorhandler(500)
     def internal_server_error(error):
-
         return jsonify({
             "success": False,
-            "error":
-                "Internal AI module server error."
+            "error": "Internal AI module server error."
         }), 500
-
 
     return app
 
@@ -203,12 +174,10 @@ app = create_app()
 # ============================================================
 
 if __name__ == "__main__":
-
     app.run(
         host=settings.APP_HOST,
         port=settings.APP_PORT,
         debug=(
-            settings.APP_ENV
-            == "development"
+            settings.APP_ENV == "development"
         )
     )

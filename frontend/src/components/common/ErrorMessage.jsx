@@ -1,4 +1,4 @@
-import { FiAlertCircle } from "react-icons/fi";
+import { FiAlertCircle, FiX } from "react-icons/fi";
 
 const ErrorMessage = ({
   message = "Something went wrong.",
@@ -9,11 +9,31 @@ const ErrorMessage = ({
   return (
     <div
       role="alert"
-      className={`alert alert-error ${className}`}
+      className={`
+        flex
+        w-full
+        items-start
+        gap-3
+        rounded-xl
+        border
+        border-error/20
+        bg-error/10
+        px-4
+        py-3
+        text-error
+        shadow-sm
+        ${className}
+      `}
     >
-      <FiAlertCircle className="text-xl" />
+      {/* Error Icon */}
+      <div className="mt-0.5 flex shrink-0 items-center justify-center">
+        <FiAlertCircle className="text-xl" />
+      </div>
 
-      <span>{message}</span>
+      {/* Message */}
+      <p className="flex-1 text-sm font-medium leading-6">
+        {message}
+      </p>
     </div>
   );
 };

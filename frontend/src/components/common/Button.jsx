@@ -1,3 +1,5 @@
+import { FiLoader } from "react-icons/fi";
+
 const Button = ({
   children,
   type = "button",
@@ -14,7 +16,7 @@ const Button = ({
     success: "btn-success",
     danger: "btn-error",
     warning: "btn-warning",
-    outline: "btn-outline",
+    outline: "btn-outline btn-primary",
     ghost: "btn-ghost",
   };
 
@@ -29,12 +31,35 @@ const Button = ({
       type={type}
       onClick={onClick}
       disabled={disabled || loading}
-      className={`btn ${variantClasses[variant]} ${sizeClasses[size]} ${className}`}
+      className={`
+        btn
+        rounded-xl
+        font-semibold
+        normal-case
+        transition-all
+        duration-200
+        active:scale-[0.98]
+
+        ${
+          variantClasses[variant] ||
+          variantClasses.primary
+        }
+
+        ${sizeClasses[size] || sizeClasses.md}
+
+        ${
+          disabled || loading
+            ? "cursor-not-allowed opacity-60"
+            : "hover:-translate-y-0.5 hover:shadow-md"
+        }
+
+        ${className}
+      `}
     >
       {loading ? (
         <>
-          <span className="loading loading-spinner loading-sm"></span>
-          Loading...
+          <FiLoader className="animate-spin text-base" />
+          <span>Loading...</span>
         </>
       ) : (
         children

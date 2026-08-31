@@ -1,72 +1,59 @@
-import { FiAlertCircle, FiCheck } from "react-icons/fi";
-
-const WrongAnswerExplanation = ({
-  question,
-  userAnswer,
-  correctAnswer,
-  explanation,
-}) => {
+const TypingIndicator = () => {
   return (
-    <div className="rounded-2xl border border-error/20 bg-error/5 p-5">
-
-      <div className="flex items-start gap-3">
-        <FiAlertCircle className="mt-1 shrink-0 text-xl text-error" />
-
-        <div>
-          <h3 className="font-bold text-error">
-            Let's understand the mistake
-          </h3>
-
-          {question && (
-            <p className="mt-2 text-sm">
-              <span className="font-semibold">
-                Question:
-              </span>{" "}
-              {question}
-            </p>
-          )}
-        </div>
+    <div className="flex items-end gap-3">
+      {/* AI Avatar */}
+      <div
+        className="
+          flex h-9 w-9 shrink-0 items-center justify-center
+          rounded-full
+          bg-gradient-to-br from-purple-600 to-violet-600
+          text-white
+          shadow-md
+        "
+      >
+        ✨
       </div>
 
-      <div className="mt-4 space-y-3">
+      {/* Typing Bubble */}
+      <div
+        className="
+          rounded-2xl rounded-bl-sm
+          border border-purple-100
+          bg-white
+          px-4 py-3
+          shadow-sm
+        "
+      >
+        <div className="flex items-center gap-1.5">
+          <span
+            className="
+              h-2 w-2 rounded-full
+              bg-purple-400
+              animate-bounce
+            "
+          />
 
-        <div className="rounded-xl bg-base-100 p-3">
-          <p className="text-xs text-base-content/60">
-            Your Answer
-          </p>
+          <span
+            className="
+              h-2 w-2 rounded-full
+              bg-purple-500
+              animate-bounce
+              [animation-delay:150ms]
+            "
+          />
 
-          <p className="font-semibold text-error">
-            {userAnswer}
-          </p>
+          <span
+            className="
+              h-2 w-2 rounded-full
+              bg-violet-600
+              animate-bounce
+              [animation-delay:300ms]
+            "
+          />
         </div>
-
-        <div className="rounded-xl bg-base-100 p-3">
-          <p className="text-xs text-base-content/60">
-            Correct Answer
-          </p>
-
-          <p className="flex items-center gap-2 font-semibold text-success">
-            <FiCheck />
-            {correctAnswer}
-          </p>
-        </div>
-
-        {explanation && (
-          <div className="rounded-xl bg-base-100 p-3">
-            <p className="text-xs text-base-content/60">
-              Explanation
-            </p>
-
-            <p className="mt-1 text-sm">
-              {explanation}
-            </p>
-          </div>
-        )}
-
       </div>
-
     </div>
   );
 };
 
-export default WrongAnswerExplanation;
+export default TypingIndicator;

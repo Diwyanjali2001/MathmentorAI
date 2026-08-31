@@ -1,0 +1,383 @@
+{
+  "lessonId": "alg-g6-lesson-01",
+  "grade": 6,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Algebraic Symbols",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Algebraic Symbols",
+      "content": "Introduction to algebraic symbols."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objective",
+      "content": "By studying this lesson, you will be able toidentify known terms, unknown terms and variables.",
+      "learningObjectives": [
+        "Identify known terms.",
+        "Identify unknown terms.",
+        "Identify variables."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "concept",
+      "subtopicId": "mathematical-symbols",
+      "title": "Symbols Used in Mathematics",
+      "content": "There are many symbols used in mathematics. The digits 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9 are ten symbols usedin the Hindu Arabic System."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "concept",
+      "subtopicId": "mathematical-symbols",
+      "title": "Digits and Numerals",
+      "content": "All numbers are written using the ten digits0 to 9. Numerals can be formed using these digits."
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "example",
+      "subtopicId": "mathematical-symbols",
+      "title": "Numerals Using Digits 1 and 2",
+      "content": "Several numerals can be written using only the digits 1 and 2.",
+      "examples": [
+        {
+          "exampleNumber": 1,
+          "question": "Write numerals using only the digits 1 and 2.",
+          "answer": "1, 11, 12, 21, 22, 111, 112, 121, 122, 211, 212, 221, 222"
+        }
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "concept",
+      "subtopicId": "mathematical-symbols",
+      "title": "Mathematical Operation Symbols",
+      "content": "Different mathematical operations are represented using symbols.",
+      "operations": [
+        {
+          "operation": "Addition",
+          "symbol": "+"
+        },
+        {
+          "operation": "Subtraction",
+          "symbol": "-"
+        },
+        {
+          "operation": "Multiplication",
+          "symbol": "×"
+        },
+        {
+          "operation": "Division",
+          "symbol": "÷"
+        }
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "concept",
+      "subtopicId": "mathematical-expressions",
+      "title": "Mathematical Expressions Using Symbols",
+      "content": "Mathematical expressions can be written using numbers and operation symbols such as 1, 2, 3, +, -, × and ÷."
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "example",
+      "subtopicId": "mathematical-expressions",
+      "title": "Example: Adding Five to Eight",
+      "question": "Express the statement 'thirteen is obtainedby adding five to eight' using mathematical symbols.",
+      "steps": [
+        "Identify the number being increased: 8.",
+        "Identify the number being added: 5.",
+        "Use the addition symbol.",
+        "Write the expression as 8 + 5 = 13."
+      ],
+      "answer": "8 + 5 = 13"
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "mathematical-expressions",
+      "title": "Example: Three Twos is Six",
+      "question": "Express the statement 'three twos is six' using mathematical symbols.",
+      "steps": [
+        "Identify the repeated number: 2.",
+        "Identify how many times it is used: 3.",
+        "Use the multiplication symbol.",
+        "Write the expression as 2 × 3 = 6."
+      ],
+      "answer": "2 × 3 = 6"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "mathematical-expressions",
+      "title": "Example: Two Threes is Six",
+      "question": "Express the statement 'two threes is six' using mathematical symbols.",
+      "steps": [
+        "Identify the repeated number: 3.",
+        "Identify how many times it is used: 2.",
+        "Use the multiplication symbol.",
+        "Write the expression as 3 × 2 = 6."
+      ],
+      "answer": "3 × 2 = 6"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "concept",
+      "subtopicId": "problem-solving-with-symbols",
+      "title": "Using Symbols to Solve Problems",
+      "content": "Symbols are used when solving mathematical problems. Statements expressed in words can first be translated into mathematical statements using symbols before the problem is solved."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "problem-solving-with-symbols",
+      "title": "Example: Milk Purchased During a Week",
+      "question": "A household purchases two litres of milk each day. Find the total number of litres purchased during a week.",
+      "steps": [
+        "The household purchases 2 litres each day.",
+        "There are 7 days in a week.",
+        "Multiply 2 litres by 7 days.",
+        "2 × 7 = 14."
+      ],
+      "answer": "14 litres"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "concept",
+      "subtopicId": "known-terms",
+      "title": "Known Terms",
+      "content": "A constant value which is known is called a known term. In mathematics, a known constant value is expressedby a number."
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "known-terms",
+      "title": "Example: Seven Days in a Week",
+      "question": "How can the number of days in a week be represented?",
+      "steps": [
+        "The number of days in a week is known.",
+        "The value is constant.",
+        "Represent the value using the number 7."
+      ],
+      "answer": "7 days"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "unknown-terms",
+      "title": "Unknown Terms",
+      "content": "A constant value which is not known is defined as an unknown term."
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "unknown-terms",
+      "title": "Example: Unknown Amount of Milk",
+      "question": "A household buys the same amount of milk each day, but the amount is not known. How can the amount be represented?",
+      "steps": [
+        "The household buys the same amount every day.",
+        "The amount is therefore a constant value.",
+        "The numerical value is not known.",
+        "Represent the unknown value using a letter."
+      ],
+      "answer": "An unknown amount can be represented using a letter such as a."
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "concept",
+      "subtopicId": "algebraic-symbols",
+      "title": "Algebraic Symbols",
+      "content": "An unknown term in a mathematical expressionis most often represented by a simple letter of the English alphabet. The symbols used to denote unknown terms are called algebraic symbols."
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "algebraic-symbols",
+      "title": "Example: Unknown Number of Olives",
+      "question": "Sita has a known number of olives, while the number of olives in Nimal's hand is unknown. How can Nimal's number be represented?",
+      "steps": [
+        "The number of olives in Sita's hand is known and can be represented by a number.",
+        "The number of olives in Nimal's hand is unknown.",
+        "Represent the unknown number using the letter b."
+      ],
+      "answer": "Nimal's number of olives can be represented by b."
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "algebraic-symbols",
+      "title": "Example: Classroom Length",
+      "question": "Represent the length of a classroom using an algebraic symbol.",
+      "steps": [
+        "The classroom length is an unknown constant.",
+        "Use the letter l to represent the length."
+      ],
+      "answer": "The length of the classroom is l metres."
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "algebraic-symbols",
+      "title": "Example: Number of Books",
+      "question": "Represent the number of books in a school library using an algebraic symbol.",
+      "steps": [
+        "The exact number of books is not specified.",
+        "Use the letter n to represent the number."
+      ],
+      "answer": "The number of books in the school library is n."
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "algebraic-symbols",
+      "title": "Example: Height of a Flag Pole",
+      "question": "Represent the height of a flag pole using an algebraic symbol.",
+      "steps": [
+        "The height is represented by an unknown constant.",
+        "Use the letter h to represent the height."
+      ],
+      "answer": "The height of the flag pole is h metres."
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "practice",
+      "subtopicId": "known-unknown",
+      "title": "Practice: Known or Unknown Constant",
+      "instruction": "Decide whether each value is a known constant or an unknown constant.",
+      "questions": [
+        "The number of days in January.",
+        "The number of books in Nimal's school bag.",
+        "The number of millilitres in one litre.",
+        "The number of words in the Grade 6 mathematics textbook.",
+        "The number of times you took a breath yesterday."
+      ]
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "section",
+      "subtopicId": "variables",
+      "title": "Variables",
+      "content": "A quantity that does not take a fixed value is called a variable."
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "concept",
+      "subtopicId": "variables",
+      "title": "Understanding Variables",
+      "content": "The selling price of a coconut does not takea fixed value. Since the price can vary, the price of a coconut is a variable."
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "concept",
+      "subtopicId": "variables",
+      "title": "Symbols Used for Variables",
+      "content": "Variables can be denoted using English letters such as x, y and z. These are also algebraic symbols."
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "variables",
+      "title": "Example 1: Daily Revenue",
+      "question": "Represent the daily revenue of a shop usinga variable.",
+      "steps": [
+        "The daily revenue can change.",
+        "Therefore it does not have one fixed value.",
+        "Represent it using the variable x."
+      ],
+      "answer": "The daily revenue is Rs x."
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "variables",
+      "title": "Example 2: Distance Travelled During an Hour",
+      "question": "Represent the distance a vehicle travels during an hour using a variable.",
+      "steps": [
+        "The distance can vary.",
+        "Represent the distance using y."
+      ],
+      "answer": "The distance travelled during an hour is y km."
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "example",
+      "subtopicId": "variables",
+      "title": "Example 3: Distance Travelled per Litre of Petrol",
+      "question": "Represent the distance travelled by a vehicle using one litre of petrol.",
+      "steps": [
+        "The distance travelled can vary.",
+        "Represent it using x."
+      ],
+      "answer": "The distance travelled using one litre of petrol is x km."
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "example",
+      "subtopicId": "variables",
+      "title": "Example 4: Number of Days in February",
+      "question": "Represent the number of days in February using a variable.",
+      "steps": [
+        "Represent the number of days using a suitable variable.",
+        "Use n as the variable."
+      ],
+      "answer": "The number of days in February is n."
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "practice",
+      "subtopicId": "variables",
+      "title": "Practice: Constant or Variable",
+      "instruction": "Decide whether each of the following is a constant value or a variable.",
+      "questions": [
+        "The number of players in a netball team.",
+        "The number of bananas in the first comb of a cluster of bananas.",
+        "The time taken for a jet to travel from the Katunayake International Airport to the New Delhi airport.",
+        "The number of sides of a square.",
+        "The number of centimetres in a metre.",
+        "The number of limes in one kilogram of limes.",
+        "The distance travelled by a vehicle on one litre of petrol.",
+        "The time taken by a student to travel from home to school.",
+        "The daily rainfall.",
+        "The price of one pound of gold in rupees.",
+        "The price of one US dollar in rupees.",
+        "The number of days in a year.",
+        "The daily attendance of the children in a particular school."
+      ]
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "Known constant values are defined as known terms.",
+        "Constant values which are not known are defined as unknown terms.",
+        "Unknown terms can be represented using simple lettersof the English alphabet.",
+        "The symbols used to denote unknown terms are called algebraic symbols.",
+        "A quantity that does not take a fixed value is calleda variable.",
+        "Variables can be denoted using English letters such as x, y and z."
+      ]
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "mathematical-symbols",
+      "questionId": "alg-g6-q001",
+      "title": "Quiz Example: Symbols Used to Represent Digits",
+      "question": "How many symbols are used to represent the digits in the Hindu Arabic System?",
+      "steps": [
+        "Identify the digits used in the Hindu Arabic System.",
+        "The digits are 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9.",
+        "Count the digits: there are 10 symbols.",
+        "Therefore, the correct answer is 10."
+      ],
+      "answer": "10"
+    }
+  ]
+}

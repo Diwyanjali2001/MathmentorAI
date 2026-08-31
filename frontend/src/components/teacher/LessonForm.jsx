@@ -1,20 +1,30 @@
 import { useState } from "react";
-import Input from "../common/Input";
-import Select from "../common/Select";
-import Button from "../common/Button";
+import { useNavigate } from "react-router-dom";
+import { toast } from "react-hot-toast";
+import {
+  FiBookOpen,
+  FiSave,
+  FiArrowLeft,
+} from "react-icons/fi";
 
-const LessonForm = ({
-  initialData = {},
-  onSubmit,
-  loading = false,
-}) => {
+import lessonService from "../../services/lessonService";
+
+const LessonForm = () => {
+  const navigate = useNavigate();
+
   const [formData, setFormData] = useState({
-    title: initialData.title || "",
-    description: initialData.description || "",
-    grade: initialData.grade || "",
-    topic: initialData.topic || "",
-    duration: initialData.duration || "",
+    title: "",
+    description: "",
+    grade: "",
+    subject: "Algebra",
+    topic: "",
   });
+
+  const [loading, setLoading] = useState(false);
+
+  // =========================================================
+  // HANDLE INPUT
+  // =========================================================
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -25,84 +35,89 @@ const LessonForm = ({
     }));
   };
 
-  const handleSubmit = (e) => {
+  // =========================================================
+  // CREATE LESSON
+  // =========================================================
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    onSubmit?.(formData);
+
+    if (!formData.title.trim()) {
+      toast.error("Please enter a lesson title.");
+      return;
+    }
+
+    if (!formData.grade) {
+      toast.error("Please select a grade.");
+      return;
+    }
+
+    if (!formData.topic.trim()) {
+      toast.error("Please enter a topic.");
+      return;
+    }
+
+    setLoading(true);
+
+    try {
+      // Send data to backend
+      const response = await lessonService.create({
+        title: formData.title.trim(),
+        description: formData.description.trim(),
+        grade: Number(formData.grade),
+        subject: formData.subject,
+        topic: formData.topic.trim(),
+      });
+
+      console.log("Lesson created:", response);
+
+      toast.success("Lesson created successfully!");
+
+      // Go back after successful creation
+      navigate("/teacher/lessons");
+
+    } catch (error) {
+      console.error("Create lesson error:", error);
+
+      toast.error(
+        error?.response?.data?.message ||
+        error?.response?.data?.error ||
+        "Failed to create lesson."
+      );
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
-    <form
-      onSubmit={handleSubmit}
-      className="space-y-5 rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm"
-    >
+    <form onSubmit={handleSubmit} className="space-y-6">
+
+      {/* =====================================================
+          LESSON TITLE
+      ====================================================== */}
+
       <div>
-        <h2 className="text-xl font-bold">
-          Lesson Information
-        </h2>
+        <label className="mb-2 block text-sm font-semibold text-gray-700">
+          Lesson Title
+        </label>
 
-        <p className="text-sm text-base-content/60">
-          Enter the basic details of the mathematics lesson.
-        </p>
-      </div>
-
-      <Input
-        label="Lesson Title"
-        name="title"
-        value={formData.title}
-        onChange={handleChange}
-        placeholder="Enter lesson title"
-        required
-      />
-
-      <div className="grid gap-4 md:grid-cols-2">
-        <Select
-          label="Grade"
-          name="grade"
-          value={formData.grade}
+        <input
+          type="text"
+          name="title"
+          value={formData.title}
           onChange={handleChange}
-          placeholder="Select Grade"
-          options={[
-            { value: "6", label: "Grade 6" },
-            { value: "7", label: "Grade 7" },
-            { value: "8", label: "Grade 8" },
-            { value: "9", label: "Grade 9" },
-            { value: "10", label: "Grade 10" },
-            { value: "11", label: "Grade 11" },
-          ]}
-          required
-        />
-
-        <Select
-          label="Topic"
-          name="topic"
-          value={formData.topic}
-          onChange={handleChange}
-          placeholder="Select Topic"
-          options={[
-            { value: "algebra", label: "Algebra" },
-            { value: "geometry", label: "Geometry" },
-            { value: "fractions", label: "Fractions" },
-            { value: "equations", label: "Equations" },
-            { value: "statistics", label: "Statistics" },
-          ]}
-          required
+          placeholder="Enter lesson title"
+          className="input input-bordered w-full border-purple-200 bg-white focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-100"
         />
       </div>
 
-      <Input
-        label="Duration (minutes)"
-        name="duration"
-        type="number"
-        value={formData.duration}
-        onChange={handleChange}
-        placeholder="30"
-      />
+      {/* =====================================================
+          DESCRIPTION
+      ====================================================== */}
 
       <div>
-        <label className="label">
-          <span className="label-text font-medium">
-            Description
-          </span>
+        <label className="mb-2 block text-sm font-semibold text-gray-700">
+          Description
         </label>
 
         <textarea
@@ -110,17 +125,118 @@ const LessonForm = ({
           value={formData.description}
           onChange={handleChange}
           placeholder="Enter lesson description"
-          className="textarea textarea-bordered min-h-32 w-full focus:textarea-primary"
+          rows={4}
+          className="textarea textarea-bordered w-full border-purple-200 bg-white focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-100"
         />
       </div>
 
-      <Button
-        type="submit"
-        loading={loading}
-        className="w-full"
-      >
-        Save Lesson
-      </Button>
+      {/* =====================================================
+          GRADE + SUBJECT
+      ====================================================== */}
+
+      <div className="grid gap-5 md:grid-cols-2">
+
+        {/* Grade */}
+        <div>
+          <label className="mb-2 block text-sm font-semibold text-gray-700">
+            Grade
+          </label>
+
+          <select
+            name="grade"
+            value={formData.grade}
+            onChange={handleChange}
+            className="select select-bordered w-full border-purple-200 bg-white focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-100"
+          >
+            <option value="">
+              Select Grade
+            </option>
+
+            <option value="6">Grade 6</option>
+            <option value="7">Grade 7</option>
+            <option value="8">Grade 8</option>
+            <option value="9">Grade 9</option>
+            <option value="10">Grade 10</option>
+            <option value="11">Grade 11</option>
+          </select>
+        </div>
+
+        {/* Subject */}
+        <div>
+          <label className="mb-2 block text-sm font-semibold text-gray-700">
+            Subject
+          </label>
+
+          <select
+            name="subject"
+            value={formData.subject}
+            onChange={handleChange}
+            className="select select-bordered w-full border-purple-200 bg-white focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-100"
+          >
+            <option value="Algebra">Algebra</option>
+            <option value="Geometry">Geometry</option>
+            <option value="Fractions">Fractions</option>
+            <option value="Statistics">Statistics</option>
+          </select>
+        </div>
+
+      </div>
+
+      {/* =====================================================
+          TOPIC
+      ====================================================== */}
+
+      <div>
+        <label className="mb-2 block text-sm font-semibold text-gray-700">
+          Topic
+        </label>
+
+        <input
+          type="text"
+          name="topic"
+          value={formData.topic}
+          onChange={handleChange}
+          placeholder="Example: Linear Equations"
+          className="input input-bordered w-full border-purple-200 bg-white focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-100"
+        />
+      </div>
+
+      {/* =====================================================
+          ACTIONS
+      ====================================================== */}
+
+      <div className="flex flex-col-reverse gap-3 border-t border-purple-100 pt-6 sm:flex-row sm:justify-end">
+
+        <button
+          type="button"
+          onClick={() => navigate(-1)}
+          disabled={loading}
+          className="btn btn-outline border-purple-200 text-purple-700 hover:border-purple-400 hover:bg-purple-50"
+        >
+          <FiArrowLeft />
+          Cancel
+        </button>
+
+        <button
+          type="submit"
+          disabled={loading}
+          className="btn border-0 bg-purple-700 text-white hover:bg-purple-800"
+        >
+          {loading ? (
+            <>
+              <span className="loading loading-spinner loading-sm" />
+              Creating...
+            </>
+          ) : (
+            <>
+              <FiSave />
+              Create Lesson
+            </>
+          )}
+        </button>
+
+      </div>
+
     </form>
   );
 };

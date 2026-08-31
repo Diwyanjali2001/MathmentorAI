@@ -8,13 +8,10 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration;
 import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
-
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
-
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
-
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 
@@ -68,13 +65,11 @@ public class SecurityConfig {
                 // CSRF
                 // -------------------------------------------------
 
-                .csrf(csrf ->
-                        csrf.disable()
-                )
+                .csrf(csrf -> csrf.disable())
 
 
                 // -------------------------------------------------
-                // Session Management
+                // SESSION MANAGEMENT
                 // -------------------------------------------------
 
                 .sessionManagement(session ->
@@ -85,7 +80,7 @@ public class SecurityConfig {
 
 
                 // -------------------------------------------------
-                // Authentication Error Handling
+                // AUTHENTICATION ERROR HANDLING
                 // -------------------------------------------------
 
                 .exceptionHandling(exception ->
@@ -96,49 +91,90 @@ public class SecurityConfig {
 
 
                 // -------------------------------------------------
-                // Authorization
+                // AUTHORIZATION
                 // -------------------------------------------------
 
-                .authorizeHttpRequests(auth ->
-
-                        auth
-
-                                // Authentication endpoints
-                                .requestMatchers(
-                                        "/api/auth/register",
-                                        "/api/auth/login",
-                                        "/api/auth/verify-otp",
-                                        "/api/auth/resend-otp",
-                                        "/api/auth/forgot-password",
-                                        "/api/auth/verify-reset-otp",
-                                        "/api/auth/reset-password"
-                                )
-                                .permitAll()
+                .authorizeHttpRequests(auth -> auth
 
 
-                                // Swagger / OpenAPI
-                                .requestMatchers(
-                                        "/swagger-ui/**",
-                                        "/v3/api-docs/**"
-                                )
-                                .permitAll()
+                        // =================================================
+                        // AUTHENTICATION ENDPOINTS
+                        // =================================================
+
+                        .requestMatchers(
+                                "/api/auth/register",
+                                "/api/auth/login",
+                                "/api/auth/verify-otp",
+                                "/api/auth/resend-otp",
+                                "/api/auth/forgot-password",
+                                "/api/auth/verify-reset-otp",
+                                "/api/auth/reset-password"
+                        )
+                        .permitAll()
 
 
-                                // Static resources if used
-                                .requestMatchers(
-                                        "/error"
-                                )
-                                .permitAll()
+                        // =================================================
+                        // AI LESSON ENDPOINTS
+                        // =================================================
+
+                        // React can access these without JWT.
+
+                        .requestMatchers(
+                                "/api/lessons/ai",
+                                "/api/lessons/ai/**"
+                        )
+                        .permitAll()
 
 
-                                // Everything else requires JWT
-                                .anyRequest()
-                                .authenticated()
+                        // =================================================
+                        // AI QUIZ ENDPOINT
+                        // =================================================
+
+                        // React can generate AI quizzes without JWT.
+                        //
+                        // POST /api/quizzes/ai
+                        //
+                        // This endpoint calls the Flask AI module.
+
+                        .requestMatchers(
+                                "/api/quizzes/ai",
+                                "/api/quizzes/ai/**"
+                        )
+                        .permitAll()
+
+
+                        // =================================================
+                        // SWAGGER / OPENAPI
+                        // =================================================
+
+                        .requestMatchers(
+                                "/swagger-ui/**",
+                                "/v3/api-docs/**"
+                        )
+                        .permitAll()
+
+
+                        // =================================================
+                        // ERROR
+                        // =================================================
+
+                        .requestMatchers(
+                                "/error"
+                        )
+                        .permitAll()
+
+
+                        // =================================================
+                        // EVERYTHING ELSE REQUIRES JWT
+                        // =================================================
+
+                        .anyRequest()
+                        .authenticated()
                 )
 
 
                 // -------------------------------------------------
-                // JWT Authentication Filter
+                // JWT AUTHENTICATION FILTER
                 // -------------------------------------------------
 
                 .addFilterBefore(

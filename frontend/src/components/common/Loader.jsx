@@ -9,15 +9,30 @@ const Loader = ({
   };
 
   return (
-    <div className="flex min-h-[150px] flex-col items-center justify-center gap-3">
-      <span
-        className={`loading loading-spinner ${sizeClasses[size]}`}
-      ></span>
+    <div className="flex min-h-[150px] flex-col items-center justify-center gap-4">
+      {/* Spinner */}
+      <div className="flex items-center justify-center">
+        <span
+          className={`
+            loading
+            loading-spinner
+            ${sizeClasses[size] || sizeClasses.md}
+            text-primary
+          `}
+        ></span>
+      </div>
 
+      {/* Loading Text */}
       {text && (
-        <p className="text-sm text-base-content/60">
-          {text}
-        </p>
+        <div className="text-center">
+          <p className="text-sm font-medium text-base-content/70">
+            {text}
+          </p>
+
+          <p className="mt-1 text-xs text-base-content/40">
+            Please wait...
+          </p>
+        </div>
       )}
     </div>
   );

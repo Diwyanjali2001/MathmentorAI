@@ -3,16 +3,12 @@ package com.mathmentor.aibackend.service;
 import com.mathmentor.aibackend.dto.auth.LoginRequest;
 import com.mathmentor.aibackend.dto.auth.LoginResponse;
 import com.mathmentor.aibackend.dto.auth.RegisterRequest;
-
 import com.mathmentor.aibackend.entity.Grade;
 import com.mathmentor.aibackend.entity.User;
-
 import com.mathmentor.aibackend.enums.Language;
 import com.mathmentor.aibackend.enums.Role;
-
 import com.mathmentor.aibackend.repository.GradeRepository;
 import com.mathmentor.aibackend.repository.UserRepository;
-
 import com.mathmentor.aibackend.security.JwtService;
 
 import lombok.RequiredArgsConstructor;
@@ -20,7 +16,6 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.crypto.password.PasswordEncoder;
-
 import org.springframework.stereotype.Service;
 
 @Service
@@ -28,15 +23,10 @@ import org.springframework.stereotype.Service;
 public class AuthService {
 
     private final UserRepository userRepository;
-
     private final GradeRepository gradeRepository;
-
     private final PasswordEncoder passwordEncoder;
-
     private final AuthenticationManager authenticationManager;
-
     private final JwtService jwtService;
-
     private final OTPService otpService;
 
 
@@ -44,55 +34,44 @@ public class AuthService {
     // REGISTER
     // =========================================================
 
-    public void register(
-            RegisterRequest request
-    ) {
+    public void register(RegisterRequest request) {
 
         // -----------------------------------------------------
         // Validate request
         // -----------------------------------------------------
 
         if (request == null) {
-
-            throw new RuntimeException(
-                    "Registration request is required"
-            );
+            throw new RuntimeException("Registration request is required");
         }
-
 
         if (request.getFirstName() == null ||
                 request.getFirstName().isBlank()) {
 
-            throw new RuntimeException(
-                    "First name is required"
-            );
+            throw new RuntimeException("First name is required");
         }
-
 
         if (request.getLastName() == null ||
                 request.getLastName().isBlank()) {
 
-            throw new RuntimeException(
-                    "Last name is required"
-            );
+            throw new RuntimeException("Last name is required");
         }
-
 
         if (request.getEmail() == null ||
                 request.getEmail().isBlank()) {
 
-            throw new RuntimeException(
-                    "Email is required"
-            );
+            throw new RuntimeException("Email is required");
         }
-
 
         if (request.getPassword() == null ||
                 request.getPassword().isBlank()) {
 
-            throw new RuntimeException(
-                    "Password is required"
-            );
+            throw new RuntimeException("Password is required");
+        }
+
+        if (request.getRole() == null ||
+                request.getRole().isBlank()) {
+
+            throw new RuntimeException("Role is required");
         }
 
 
@@ -100,19 +79,16 @@ public class AuthService {
         // Normalize email
         // -----------------------------------------------------
 
-        String email =
-                request.getEmail()
-                        .trim()
-                        .toLowerCase();
+        String email = request.getEmail()
+                .trim()
+                .toLowerCase();
 
 
         // -----------------------------------------------------
         // Check existing email
         // -----------------------------------------------------
 
-        if (userRepository
-                .findByEmail(email)
-                .isPresent()) {
+        if (userRepository.findByEmail(email).isPresent()) {
 
             throw new RuntimeException(
                     "Email already registered"
@@ -124,12 +100,7 @@ public class AuthService {
         // Create user
         // -----------------------------------------------------
 
-        User user =
-                new User();
-
-
-        // User entity has ONE name field
-        // RegisterRequest has firstName + lastName
+        User user = new User();
 
         String fullName =
                 request.getFirstName().trim()
@@ -137,7 +108,6 @@ public class AuthService {
                         + request.getLastName().trim();
 
         user.setName(fullName);
-
 
         user.setEmail(email);
 
@@ -153,29 +123,42 @@ public class AuthService {
         );
 
 
-        // -----------------------------------------------------
-        // Default role
-        // -----------------------------------------------------
+        // =====================================================
+        // ROLE
+        // =====================================================
 
-        /*
-         * In this project:
-         *
-         * Teacher = Admin/content manager
-         *
-         * New public registrations are students.
-         *
-         * Teacher accounts should be created/assigned
-         * separately by the appropriate administrative flow.
-         */
+        try {
 
-        user.setRole(
-                Role.STUDENT
-        );
+            Role role = Role.valueOf(
+                    request.getRole()
+                            .trim()
+                            .toUpperCase()
+            );
+
+            // Only Student and Teacher can register
+            // through public registration.
+
+            if (role != Role.STUDENT &&
+                    role != Role.TEACHER) {
+
+                throw new RuntimeException(
+                        "Only STUDENT or TEACHER can register"
+                );
+            }
+
+            user.setRole(role);
+
+        } catch (IllegalArgumentException e) {
+
+            throw new RuntimeException(
+                    "Invalid role: " + request.getRole()
+            );
+        }
 
 
-        // -----------------------------------------------------
-        // Language
-        // -----------------------------------------------------
+        // =====================================================
+        // LANGUAGE
+        // =====================================================
 
         if (request.getLanguage() == null ||
                 request.getLanguage().isBlank()) {
@@ -206,17 +189,22 @@ public class AuthService {
         }
 
 
-        // -----------------------------------------------------
-        // Student grade
-        // -----------------------------------------------------
+        // =====================================================
+        // STUDENT GRADE
+        // =====================================================
 
-        if (request.getGradeId() != null) {
+        if (roleIsStudent(user)) {
+
+            if (request.getGradeId() == null) {
+
+                throw new RuntimeException(
+                        "Grade is required for students"
+                );
+            }
 
             Grade grade =
                     gradeRepository
-                            .findById(
-                                    request.getGradeId()
-                            )
+                            .findById(request.getGradeId())
                             .orElseThrow(() ->
                                     new RuntimeException(
                                             "Grade not found with id: "
@@ -225,31 +213,46 @@ public class AuthService {
                             );
 
             user.setGrade(grade);
+
+        } else {
+
+            // Teacher does not need a grade
+            user.setGrade(null);
         }
 
 
-        // -----------------------------------------------------
-        // Account status
-        // -----------------------------------------------------
+        // =====================================================
+        // ACCOUNT STATUS
+        // =====================================================
 
         user.setEmailVerified(false);
 
         user.setEnabled(true);
 
 
-        // -----------------------------------------------------
-        // Save user
-        // -----------------------------------------------------
+        // =====================================================
+        // SAVE USER
+        // =====================================================
 
         User savedUser =
                 userRepository.save(user);
 
 
-        // -----------------------------------------------------
-        // Send registration OTP
-        // -----------------------------------------------------
+        // =====================================================
+        // SEND REGISTRATION OTP
+        // =====================================================
 
         otpService.sendOTP(savedUser);
+    }
+
+
+    // =========================================================
+    // Helper method
+    // =========================================================
+
+    private boolean roleIsStudent(User user) {
+
+        return user.getRole() == Role.STUDENT;
     }
 
 
@@ -257,9 +260,7 @@ public class AuthService {
     // LOGIN
     // =========================================================
 
-    public LoginResponse login(
-            LoginRequest request
-    ) {
+    public LoginResponse login(LoginRequest request) {
 
         if (request == null) {
 
@@ -268,7 +269,6 @@ public class AuthService {
             );
         }
 
-
         if (request.getEmail() == null ||
                 request.getEmail().isBlank()) {
 
@@ -276,7 +276,6 @@ public class AuthService {
                     "Email is required"
             );
         }
-
 
         if (request.getPassword() == null ||
                 request.getPassword().isBlank()) {
@@ -287,6 +286,10 @@ public class AuthService {
         }
 
 
+        // -----------------------------------------------------
+        // Normalize email
+        // -----------------------------------------------------
+
         String email =
                 request.getEmail()
                         .trim()
@@ -294,7 +297,7 @@ public class AuthService {
 
 
         // -----------------------------------------------------
-        // Authenticate email + password
+        // Authenticate
         // -----------------------------------------------------
 
         authenticationManager.authenticate(
@@ -350,8 +353,7 @@ public class AuthService {
         String token =
                 jwtService.generateToken(
 
-                        org.springframework
-                                .security
+                        org.springframework.security
                                 .core
                                 .userdetails
                                 .User
@@ -366,8 +368,7 @@ public class AuthService {
 
                                 .authorities(
                                         "ROLE_"
-                                                + user.getRole()
-                                                        .name()
+                                                + user.getRole().name()
                                 )
 
                                 .build()
@@ -402,11 +403,8 @@ public class AuthService {
         /*
          * JWT authentication is stateless.
          *
-         * Therefore the backend does not need to delete
-         * a server-side session.
-         *
-         * The client should remove the JWT token from
-         * localStorage/sessionStorage/cookie.
+         * The frontend should remove the JWT token
+         * from localStorage/sessionStorage/cookie.
          */
     }
 }

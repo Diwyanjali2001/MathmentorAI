@@ -1,0 +1,469 @@
+{
+  "lessonId": "alg-g11-lesson-03",
+  "grade": 11,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Equations",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Equations",
+      "content": "Simultaneous equations with fractional coefficients and methods for solving quadratic equations."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objectives",
+      "learningObjectives": [
+        "Construct simultaneous equations with rational coefficients.",
+        "Solve simultaneous equations with rational coefficients.",
+        "Solve quadratic equations by factorisation, completing the square and using the quadratic formula."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "section",
+      "subtopicId": "review-simultaneous-equations",
+      "title": "Solving Simultaneous Equations",
+      "content": "Review the methods used earlier for solving simultaneous equations before introducing fractional coefficients."
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "practice",
+      "subtopicId": "review-simultaneous-equations",
+      "title": "Review Exercise",
+      "questions": [
+        "6x + 2y = 1 ; 4x - y = 3",
+        "a + 2b = 3 ; 2a + 3b = 4",
+        "m - 4n = 6 ; 3m + 2n = 4",
+        "9p - 2q = 13 ; 7p - 3q = 0",
+        "2x + 3y = 12 ; 3x - 4y = 1",
+        "3a + 12 = 2b ; 13 + 2a = 3b"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "practice",
+      "subtopicId": "review-simultaneous-equations",
+      "title": "Review Exercise: Construct Equations",
+      "questions": [
+        "Sarath has twenty, two-rupee and five-rupee coins, which total Rs 55. Let x be the number of two-rupee coins and y the number of five-rupee coins. Construct two equations and solve.",
+        "Malini and Nalini have a certain amount of money. Adding Rs 30 to the sum of their amounts gives Rs 175. Nalini has Rs 95 less than twice the amount Malini has. Let x be Malini's amount and y Nalini's amount. Construct and solve the equations.",
+        "It costs Rs 65 to buy two books and a pen. One such book costs twice the cost of the pen. Construct two simultaneous equations and find the price of a book and a pen."
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "section",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "13.1 Simultaneous Equations with Fractional Coefficients",
+      "content": "When the unknowns have fractions as coefficients, first construct the equations and then clear the fractions by multiplying by suitable least common multiples."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Example 1: Constructing the Equations",
+      "question": "Kamal and Nimal have certain amounts of money. When 1/2 of Kamal's amount is added to 1/3 of Nimal's amount, the total is Rs 20. Also, 1/4 of Kamal's amount is equal to 1/6 of Nimal's amount. Find their amounts.",
+      "steps": [
+        "Let Kamal's amount be Rs x and Nimal's amount be Rs y.",
+        "1/2 x + 1/3 y = 20.",
+        "1/4 x = 1/6 y, so 1/4 x - 1/6 y = 0.",
+        "The two equations have fractional coefficients."
+      ],
+      "answer": "1/2 x + 1/3 y = 20 ; 1/4 x - 1/6 y = 0"
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Clearing the Fractions",
+      "content": "Multiply each equation by the least common multiple of the denominators so that the equivalent equations contain integers only.",
+      "steps": [
+        "Equation 1 is multiplied by 6.",
+        "Equation 2 is multiplied by 12."
+      ]
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Example 1: Convert to Integer Equations",
+      "steps": [
+        "Equation 1 × 6: 3x + 2y = 120.",
+        "Equation 2 × 12: 3x - 2y = 0.",
+        "Now solve the equivalent integer equations."
+      ],
+      "answer": "3x + 2y = 120 ; 3x - 2y = 0"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Example 1: Solve the Integer Equations",
+      "steps": [
+        "Add the equations: (3x + 2y) + (3x - 2y) = 120.",
+        "6x = 120.",
+        "x = 20.",
+        "Substitute x = 20 into 3x - 2y = 0.",
+        "60 - 2y = 0, so y = 30."
+      ],
+      "answer": "Kamal = Rs 20 ; Nimal = Rs 30"
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "concept",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Checking the Solution",
+      "content": "After finding the unknowns, substitute the values back into both original equations. The left-hand side must equal the right-hand side in each equation."
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Example 2: Substitution Method",
+      "question": "Solve 1/6 a - 1/5 b = -2 and 1/3 a + 1/4 b = 9.",
+      "steps": [
+        "Make a the subject of the first equation.",
+        "1/6 a = -2 + 1/5 b.",
+        "a = -12 + 6/5 b.",
+        "Substitute this expression for a into the second equation.",
+        "Use 20 as a common denominator for the remaining fractions.",
+        "b = 20.",
+        "Substitute b = 20 back to obtain a = 12."
+      ],
+      "answer": "a = 12, b = 20"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Example 2: Verify the Solution",
+      "steps": [
+        "Substitute a = 12 and b = 20 into the first equation.",
+        "Left-hand side = -2 = right-hand side.",
+        "Substitute a = 12 and b = 20 into the second equation.",
+        "Left-hand side = 9 = right-hand side."
+      ],
+      "answer": "The solution a = 12, b = 20 is correct."
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Example 3",
+      "question": "Solve 1/2 m + 2/3 n = 1 and 5/6 m + 1/3 n = 4.",
+      "steps": [
+        "Multiply the second equation by 2 so that the coefficient of n can be eliminated.",
+        "10/6 m + 2/3 n = 8.",
+        "Subtract the first equation.",
+        "7/6 m = 7.",
+        "m = 6.",
+        "Substitute m = 6 into the first equation.",
+        "3 + 2/3 n = 1.",
+        "n = -3."
+      ],
+      "answer": "m = 6, n = -3"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "practice",
+      "subtopicId": "simultaneous-equations-fractional-coefficients",
+      "title": "Exercise 13.1",
+      "questions": [
+        "Solve: 3/5 a + 1/3 b = 3 ; 1/2 a - 1/3 b = 8.",
+        "Solve: 3/5 x - 1/2 y = 9 ; 1/4 x - 1/2 y = 2.",
+        "Solve: 1/3 x + 1/2 y = 4 ; 1/2 x - y = 1.",
+        "Solve: 2/7 p - 1/3 q = 5 ; 1/2 p - 2/3 q = 12.",
+        "Solve: m/4 + 5n/3 = 36 ; 3m/8 - 5n/12 = -2.",
+        "Solve: 2x/3 + 3y/2 = -1 ; 4x - 5y = 22.",
+        "Construct and solve equations for a school association contributing 1/2 of refreshments and 1/3 of decorations, with the given total amounts in the problem."
+      ]
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "section",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "13.2 Solving Quadratic Equations by Factoring",
+      "content": "A quadratic equation has the form ax² + bx + c = 0. When it can be factorised, the roots are obtained by setting each factor equal to zero."
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "Example 1: x² - 5x + 6 = 0",
+      "steps": [
+        "Factorise: (x - 2)(x - 3) = 0.",
+        "Therefore x - 2 = 0 or x - 3 = 0."
+      ],
+      "answer": "x = 2 or x = 3"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "Example 2: 2x² + 3x - 9 = 0",
+      "steps": [
+        "2x² + 6x - 3x - 9 = 0.",
+        "2x(x + 3) - 3(x + 3) = 0.",
+        "(2x - 3)(x + 3) = 0.",
+        "Set each factor equal to zero."
+      ],
+      "answer": "x = 3/2 or x = -3"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "Example 3: Quadratic Equation Containing Fractions",
+      "question": "Find the roots of 3/(2x - 1) - 2/(3x + 2) = 1.",
+      "steps": [
+        "Take the common denominator (2x - 1)(3x + 2).",
+        "Cross multiply: 3(3x + 2) - 2(2x - 1) = (2x - 1)(3x + 2).",
+        "Expand and simplify to obtain 3x² - 5x - 5 = 0.",
+        "Factorise: (3x - 5)(x + 1) = 0.",
+        "Set each factor equal to zero."
+      ],
+      "answer": "x = 5/3 or x = -1"
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "Example 4: Consecutive Integers",
+      "question": "The product of two consecutive integers is 12. Find the two numbers.",
+      "steps": [
+        "Let the smaller integer be x.",
+        "The other integer is x + 1.",
+        "x(x + 1) = 12.",
+        "x² + x - 12 = 0.",
+        "(x - 3)(x + 4) = 0.",
+        "x = 3 or x = -4."
+      ],
+      "answer": "3 and 4, or -4 and -3"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "Example 5: Area of a Rectangle",
+      "question": "A rectangular plot has area 150 m². Its length is 5 m more than its width. Find its length and width.",
+      "steps": [
+        "Let the width be x m.",
+        "Length = x + 5 m.",
+        "Area: x(x + 5) = 150.",
+        "x² + 5x - 150 = 0.",
+        "(x - 10)(x + 15) = 0.",
+        "A length cannot be negative, so x = 10."
+      ],
+      "answer": "Width = 10 m; Length = 15 m"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "practice",
+      "subtopicId": "quadratic-equations-by-factorisation",
+      "title": "Exercise 13.2",
+      "questions": [
+        "x(x + 5) = 0",
+        "3/4 x(x + 1) = 0",
+        "(x - 4)(x + 3) = 0",
+        "x² - 2x = 0",
+        "x²/2 = 3x",
+        "x² + 7x + 12 = 0",
+        "(x - 2)(2x + 3) = x² + 2x + 4",
+        "4/x + 3/(x + 1) = 3",
+        "2/(x - 1) + 3/(x + 1) = 1",
+        "x² - 4 = 0",
+        "Solve x² - 12 = 0 by factoring.",
+        "Solve x² - 21 = 11 by factoring.",
+        "Solve x² + 17 = 37 by factoring.",
+        "The square of a number minus twice the number is 15. Find the number.",
+        "The product of two consecutive even integers is 120. Find the two integers."
+      ]
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "section",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "13.3 Solving a Quadratic Equation by Completing the Square",
+      "content": "Completing the square is useful when a quadratic expression is not easily factorised. The quadratic is rearranged into a perfect square."
+    },
+    {
+      "slideNumber": 24,
+      "slideType": "activity",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "Activity: Completing a Perfect Square",
+      "instruction": "Find the constant that must be added to complete each square.",
+      "questions": [
+        "x² + 6x + ... = (x + 3)²",
+        "x² + 8x + ...",
+        "x² - 14x + ...",
+        "x² + 3x + ...",
+        "x² + bx + ...",
+        "(x + ...)² = x² + 2ax + ...",
+        "(x + b)² = x² + ... + b²",
+        "(x + m)² = x² + ... + m²"
+      ]
+    },
+    {
+      "slideNumber": 25,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "Example 1: x² + 2x - 3 = 0",
+      "steps": [
+        "Move the constant: x² + 2x = 3.",
+        "Half of the coefficient of x is 1.",
+        "Add 1 to both sides.",
+        "x² + 2x + 1 = 4.",
+        "(x + 1)² = 4.",
+        "x + 1 = ±2."
+      ],
+      "answer": "x = 1 or x = -3"
+    },
+    {
+      "slideNumber": 26,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "Example 2: x² - 4x + 1 = 0",
+      "steps": [
+        "x² - 4x = -1.",
+        "Add 4 to both sides.",
+        "(x - 2)² = 3.",
+        "Take both square roots.",
+        "x - 2 = ±√3.",
+        "Using √3 ≈ 1.73 gives x ≈ 3.73 or x ≈ 0.27."
+      ],
+      "answer": "x = 2 ± √3 ≈ 3.73 or 0.27"
+    },
+    {
+      "slideNumber": 27,
+      "slideType": "example",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "Example 3: 2x² + 6x - 5 = 0",
+      "steps": [
+        "Divide by 2: x² + 3x - 5/2 = 0.",
+        "x² + 3x = 5/2.",
+        "Add (3/2)² to both sides.",
+        "(x + 3/2)² = 19/4.",
+        "x + 3/2 = ±√19/2.",
+        "Using √19 ≈ 4.36 gives x ≈ 0.68 or x ≈ -3.68."
+      ],
+      "answer": "x = (-3 ± √19)/2 ≈ 0.68 or -3.68"
+    },
+    {
+      "slideNumber": 28,
+      "slideType": "practice",
+      "subtopicId": "quadratic-equations-completing-square",
+      "title": "Exercise 13.3",
+      "questions": [
+        "Solve x² - 2x - 4 = 0 by completing the square.",
+        "Solve x² + 8x - 2 = 0 by completing the square.",
+        "Solve x² - 6x = 4 by completing the square.",
+        "Solve x² + 4x - 8 = 0 by completing the square.",
+        "Solve x(x + 8) = 8 by completing the square.",
+        "Solve x² + x = 4 by completing the square.",
+        "Solve 2x² + 5x = 4 by completing the square.",
+        "Solve 3x² = 3x + 1/2 by completing the square.",
+        "Solve 2/(x + 3) + 1/(2x + 3) = 1 by forming a suitable quadratic equation and solving."
+      ]
+    },
+    {
+      "slideNumber": 29,
+      "slideType": "section",
+      "subtopicId": "quadratic-formula",
+      "title": "13.4 Solving Quadratic Equations by Using the Quadratic Formula",
+      "content": "For a quadratic equation ax² + bx + c = 0, the quadratic formula gives both roots directly and is useful when factorisation or completing the square is inconvenient."
+    },
+    {
+      "slideNumber": 30,
+      "slideType": "formula",
+      "subtopicId": "quadratic-formula",
+      "title": "Deriving the Quadratic Formula",
+      "formula": "x = (-b ± √(b² - 4ac)) / (2a)",
+      "steps": [
+        "Start with ax² + bx + c = 0.",
+        "Divide through by a.",
+        "Complete the square after adding (b/2a)² to both sides.",
+        "Take square roots and rearrange."
+      ]
+    },
+    {
+      "slideNumber": 31,
+      "slideType": "concept",
+      "subtopicId": "quadratic-formula",
+      "title": "Identify a, b and c",
+      "content": "In ax² + bx + c = 0, a is the coefficient of x², b is the coefficient of x and c is the constant term. The ± sign gives two possible values of x."
+    },
+    {
+      "slideNumber": 32,
+      "slideType": "example",
+      "subtopicId": "quadratic-formula",
+      "title": "Example 1: 2x² + 7x + 3 = 0",
+      "steps": [
+        "a = 2, b = 7, c = 3.",
+        "Substitute into x = (-b ± √(b² - 4ac))/(2a).",
+        "x = (-7 ± √(49 - 24))/4.",
+        "x = (-7 ± 5)/4.",
+        "x = -1/2 or x = -3."
+      ],
+      "answer": "x = -1/2 or x = -3"
+    },
+    {
+      "slideNumber": 33,
+      "slideType": "example",
+      "subtopicId": "quadratic-formula",
+      "title": "Example 2: 4x² - 7x + 2 = 0",
+      "steps": [
+        "a = 4, b = -7, c = 2.",
+        "x = (7 ± √17)/8.",
+        "Using √17 ≈ 4.12.",
+        "x = 1.39 or x = 0.36."
+      ],
+      "answer": "x ≈ 1.39 or x ≈ 0.36"
+    },
+    {
+      "slideNumber": 34,
+      "slideType": "example",
+      "subtopicId": "quadratic-formula",
+      "title": "Example 3: x² + 2x - 1 = 0",
+      "steps": [
+        "a = 1, b = 2, c = -1.",
+        "x = (-2 ± √8)/2.",
+        "√8 = 2√2.",
+        "Using √2 ≈ 1.414.",
+        "x ≈ 0.414 or x ≈ -2.414."
+      ],
+      "answer": "x ≈ 0.41 or x ≈ -2.41"
+    },
+    {
+      "slideNumber": 35,
+      "slideType": "common_mistakes",
+      "title": "Common Mistakes",
+      "mistakes": [
+        "Not clearing fractional coefficients correctly before solving simultaneous equations.",
+        "Using only one of the two simultaneous equations after finding one unknown.",
+        "Forgetting that a quadratic equation can have two roots.",
+        "Applying the factorisation method without first obtaining an equation equal to zero.",
+        "Adding the wrong constant when completing the square.",
+        "Substituting incorrect values for a, b and c in the quadratic formula."
+      ]
+    },
+    {
+      "slideNumber": 36,
+      "slideType": "summary",
+      "title": "Lesson Summary",
+      "points": [
+        "Fractional-coefficient simultaneous equations can be converted to equivalent integer-coefficient equations.",
+        "Simultaneous equations can be solved by addition, subtraction or substitution.",
+        "Quadratic equations can be solved by factorisation when suitable factors are available.",
+        "Completing the square converts a quadratic into a perfect-square form.",
+        "The quadratic formula solves ax² + bx + c = 0 directly.",
+        "Always substitute the roots back into the original equation to check them."
+      ]
+    }
+  ]
+}

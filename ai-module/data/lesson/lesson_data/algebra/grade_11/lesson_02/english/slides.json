@@ -1,0 +1,272 @@
+{
+  "lessonId": "alg-g11-lesson-01",
+  "grade": 11,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonTitle": "Binomial Expressions",
+  "language": "en",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "Binomial Expressions",
+      "content": "Expanding the cube (third power) of a binomial expression."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "Learning Objective",
+      "learningObjectives": [
+        "Expand the cube (third power) of a binomial expression."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "review",
+      "title": "Review Exercise: Fill in the Blanks",
+      "instruction": "Complete the identities for squares of binomial expressions.",
+      "questions": [
+        "(a + b)² = a² + 2ab + ....",
+        "(a - b)² = .... - 2ab + b²",
+        "(x + 2)² = x² + 4x + ....",
+        "(y + 3)² = y² + .... + 9",
+        "(a - 5)² = .... - 10a + 25",
+        "(b - 1)² = b² - .... + ....",
+        "(4 + x)² = 16 + .... + ....",
+        "(7 - t)² = 49 - .... + t²",
+        "(2x + 1)² = 4x² + .... + 1",
+        "(3b - 2)² = .... - 12b + ...."
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "review",
+      "title": "Review Exercise: Expand",
+      "questions": [
+        "(2m + 3)²",
+        "(3x - 1)²",
+        "(5 + 2x)²",
+        "(2a + 3b)²",
+        "(3m - 2n)²",
+        "(2x + 5y)²"
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "review",
+      "title": "Review Exercise: Evaluate Squares",
+      "instruction": "Evaluate each square by writing the number as a square of a binomial.",
+      "questions": [
+        "32²",
+        "103²",
+        "18²",
+        "99²"
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "section",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "6.1 Cube of a Binomial Expression",
+      "content": "The cube of a binomial expression a + b is (a + b)³, the third power of (a + b). It means (a + b)(a + b)(a + b)."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "concept",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Understanding a Power of 3",
+      "content": "A power of 3 means that the expression is multiplied by itself three times.",
+      "examples": [
+        "3³ = 3 × 3² = 3 × 3 × 3 = 27",
+        "x³ = x × x × x",
+        "(2x)³ = (2x)(2x)(2x) = 8x³"
+      ]
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "concept",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Writing Cubes of Binomials as Repeated Products",
+      "examples": [
+        "(x + 1)³ = (x + 1)(x + 1)(x + 1)",
+        "(a - 2)³ = (a - 2)(a - 2)(a - 2)",
+        "(3 + m)³ = (3 + m)(3 + m)(3 + m)"
+      ],
+      "content": "The cube of a binomial can be expanded in a way similar to the square of a binomial."
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 1: (x + y)³",
+      "question": "Expand (x + y)³.",
+      "steps": [
+        "(x + y)³ = (x + y)(x + y)²",
+        "(x + y)² = x² + 2xy + y²",
+        "Multiply: x(x² + 2xy + y²) + y(x² + 2xy + y²)",
+        "= x³ + 2x²y + xy² + x²y + 2xy² + y³",
+        "= x³ + 3x²y + 3xy² + y³"
+      ],
+      "answer": "(x + y)³ = x³ + 3x²y + 3xy² + y³"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "formula",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Cube of a Binomial Formula",
+      "formula": "(x + y)³ = x³ + 3x²y + 3xy² + y³",
+      "content": "The terms represent: cube of the first term; three times the product of the square of the first term and the second term; three times the product of the first term and the square of the second term; cube of the second term."
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example: (m + n)³",
+      "steps": [
+        "(m + n)³ = m³ + 3m²n + 3mn² + n³"
+      ],
+      "answer": "m³ + 3m²n + 3mn² + n³"
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example: (a + 2)³",
+      "steps": [
+        "(a + 2)³ = a³ + 3a²(2) + 3a(2²) + 2³",
+        "= a³ + 6a² + 12a + 8"
+      ],
+      "answer": "a³ + 6a² + 12a + 8"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "concept",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Cube of a Difference",
+      "content": "To expand (x - y)³, treat x - y as x + (-y) or multiply (x - y)(x - y)²."
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 2: (x - y)³",
+      "steps": [
+        "(x - y)³ = (x - y)(x - y)²",
+        "(x - y)² = x² - 2xy + y²",
+        "Multiply: (x - y)(x² - 2xy + y²)",
+        "= x³ - 2x²y + xy² - x²y + 2xy² - y³",
+        "= x³ - 3x²y + 3xy² - y³"
+      ],
+      "answer": "(x - y)³ = x³ - 3x²y + 3xy² - y³"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Another Way to Expand (x - y)³",
+      "content": "Write x - y as x + (-y), then use the same cube-of-a-binomial pattern.",
+      "steps": [
+        "(x - y)³ = {x + (-y)}³",
+        "= x³ + 3x²(-y) + 3x(-y)² + (-y)³",
+        "= x³ - 3x²y + 3xy² - y³"
+      ],
+      "answer": "x³ - 3x²y + 3xy² - y³"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Examples of Cubes of Differences",
+      "examples": [
+        {
+          "expression": "(m - n)³",
+          "answer": "m³ - 3m²n + 3mn² - n³"
+        },
+        {
+          "expression": "(p - q)³",
+          "answer": "p³ - 3p²q + 3pq² - q³"
+        }
+      ]
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 3: (x + 5)³",
+      "steps": [
+        "(x + 5)³ = x³ + 3x² × 5 + 3x × 5² + 5³",
+        "= x³ + 15x² + 75x + 125"
+      ],
+      "answer": "x³ + 15x² + 75x + 125"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 4: (1 + x)³",
+      "steps": [
+        "(1 + x)³ = 1³ + 3 × 1² × x + 3 × 1 × x² + x³",
+        "= 1 + 3x + 3x² + x³"
+      ],
+      "answer": "1 + 3x + 3x² + x³"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 5: (y - 4)³",
+      "steps": [
+        "(y - 4)³ = y³ + 3y² × (-4) + 3y × (-4)² + (-4)³",
+        "= y³ - 12y² + 48y - 64"
+      ],
+      "answer": "y³ - 12y² + 48y - 64"
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 6: (5 - a)³",
+      "steps": [
+        "(5 - a)³ = 5³ - 3 × 5² × a + 3 × 5 × a² - a³",
+        "= 125 - 75a + 15a² - a³"
+      ],
+      "answer": "125 - 75a + 15a² - a³"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 7: (-2 + a)³",
+      "steps": [
+        "(-2 + a)³ = (-2)³ + 3 × (-2)² × a + 3 × (-2) × a² + a³",
+        "= -8 + 12a - 6a² + a³"
+      ],
+      "answer": "-8 + 12a - 6a² + a³"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 8: (-3 - b)³",
+      "steps": [
+        "(-3 - b)³ = (-3)³ + 3 × (-3)² × (-b) + 3 × (-3) × (-b)² + (-b)³",
+        "= -27 - 27b - 9b² - b³"
+      ],
+      "answer": "-27 - 27b - 9b² - b³"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "Example 8: Alternative Method",
+      "steps": [
+        "[-1(3 + b)]³ = (-1)³(3 + b)³",
+        "= -1(27 + 27b + 9b² + b³)",
+        "= -27 - 27b - 9b² - b³"
+      ],
+      "answer": "-27 - 27b - 9b² - b³"
+    }
+  ]
+}

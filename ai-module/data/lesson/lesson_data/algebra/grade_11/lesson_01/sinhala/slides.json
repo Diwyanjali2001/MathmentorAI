@@ -1,0 +1,273 @@
+{
+  "lessonId": "alg-g11-lesson-01",
+  "grade": 11,
+  "subjectId": "mathematics",
+  "subject": "ගණිතය",
+  "topicId": "algebra",
+  "topic": "වීජ ගණිතය",
+  "lessonTitle": "ද්විපද වීජීය ප්‍රකාශන",
+  "language": "si",
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slideType": "title",
+      "title": "ද්විපද වීජීය ප්‍රකාශන",
+      "content": "ද්විපද වීජීය ප්‍රකාශනයක ඝනය හෙවත් තුන්වන බලය විහිදීම."
+    },
+    {
+      "slideNumber": 2,
+      "slideType": "objectives",
+      "title": "ඉගෙනුම් අරමුණ",
+      "learningObjectives": [
+        "ද්විපද වීජීය ප්‍රකාශනයක ඝනය (තුන්වන බලය) විහිදීම."
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "slideType": "review",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය: හිස්තැන් පුරවන්න",
+      "instruction": "ද්විපද වීජීය ප්‍රකාශනවල වර්ග සඳහා සූත්‍ර භාවිත කර හිස්තැන් පුරවන්න.",
+      "questions": [
+        "(a + b)² = a² + 2ab + ....",
+        "(a - b)² = .... - 2ab + b²",
+        "(x + 2)² = x² + 4x + ....",
+        "(y + 3)² = y² + .... + 9",
+        "(a - 5)² = .... - 10a + 25",
+        "(b - 1)² = b² - .... + ....",
+        "(4 + x)² = 16 + .... + ....",
+        "(7 - t)² = 49 - .... + t²",
+        "(2x + 1)² = 4x² + .... + 1",
+        "(3b - 2)² = .... - 12b + ...."
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "slideType": "review",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය: විහිදවන්න",
+      "questions": [
+        "(2m + 3)²",
+        "(3x - 1)²",
+        "(5 + 2x)²",
+        "(2a + 3b)²",
+        "(3m - 2n)²",
+        "(2x + 5y)²"
+      ],
+      "instruction": "පහත ද්විපද ප්‍රකාශනවල වර්ග විහිදවන්න."
+    },
+    {
+      "slideNumber": 5,
+      "slideType": "review",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය: වර්ගවල අගය සොයන්න",
+      "instruction": "සෑම සංඛ්‍යාවක්ම ද්විපදයක වර්ගයක් ලෙස ලියා එහි අගය සොයන්න.",
+      "questions": [
+        "32²",
+        "103²",
+        "18²",
+        "99²"
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "slideType": "section",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "6.1 ද්විපද වීජීය ප්‍රකාශනයක ඝනය",
+      "content": "a + b නම් ද්විපද වීජීය ප්‍රකාශනයක ඝනය (a + b)³ වේ. එනම් (a + b)(a + b)(a + b) වේ."
+    },
+    {
+      "slideNumber": 7,
+      "slideType": "concept",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "තුන්වන බලය තේරුම් ගැනීම",
+      "content": "3 බලයක් යනු එකම ප්‍රකාශනය තුන් වරක් ගුණ කිරීමයි.",
+      "examples": [
+        "3³ = 3 × 3² = 3 × 3 × 3 = 27",
+        "x³ = x × x × x",
+        "(2x)³ = (2x)(2x)(2x) = 8x³"
+      ]
+    },
+    {
+      "slideNumber": 8,
+      "slideType": "concept",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "ද්විපදයක ඝන හැඩය නැවත නැවත ගුණිතයක් ලෙස ලිවීම",
+      "examples": [
+        "(x + 1)³ = (x + 1)(x + 1)(x + 1)",
+        "(a - 2)³ = (a - 2)(a - 2)(a - 2)",
+        "(3 + m)³ = (3 + m)(3 + m)(3 + m)"
+      ],
+      "content": "ද්විපදයක ඝනයත් එම ද්විපදය තුන් වරක් ගුණ කිරීමක් ලෙස ලිවිය හැක."
+    },
+    {
+      "slideNumber": 9,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 1: (x + y)³",
+      "question": "(x + y)³ විහිදවන්න.",
+      "steps": [
+        "(x + y)³ = (x + y)(x + y)²",
+        "(x + y)² = x² + 2xy + y²",
+        "x(x² + 2xy + y²) + y(x² + 2xy + y²) ලෙස ගුණ කරන්න.",
+        "= x³ + 2x²y + xy² + x²y + 2xy² + y³",
+        "= x³ + 3x²y + 3xy² + y³"
+      ],
+      "answer": "(x + y)³ = x³ + 3x²y + 3xy² + y³"
+    },
+    {
+      "slideNumber": 10,
+      "slideType": "formula",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "ද්විපදයක ඝනය සඳහා සූත්‍රය",
+      "formula": "(x + y)³ = x³ + 3x²y + 3xy² + y³",
+      "content": "පළමු පදයේ ඝනය, පළමු පදයේ වර්ගය හා දෙවන පදයේ ගුණිතයේ තුන් ගුණය, පළමු පදය හා දෙවන පදයේ වර්ගයේ ගුණිතයේ තුන් ගුණය, දෙවන පදයේ ඝනය ලෙස පද හතරක් ලැබේ."
+    },
+    {
+      "slideNumber": 11,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය: (m + n)³",
+      "steps": [
+        "(m + n)³ = m³ + 3m²n + 3mn² + n³"
+      ],
+      "answer": "m³ + 3m²n + 3mn² + n³"
+    },
+    {
+      "slideNumber": 12,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය: (a + 2)³",
+      "steps": [
+        "(a + 2)³ = a³ + 3a²(2) + 3a(2²) + 2³",
+        "= a³ + 6a² + 12a + 8"
+      ],
+      "answer": "a³ + 6a² + 12a + 8"
+    },
+    {
+      "slideNumber": 13,
+      "slideType": "concept",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "වෙනසක ඝනය",
+      "content": "(x - y)³ විහිදීමට x - y = x + (-y) ලෙස සලකා හෝ (x - y)(x - y)² ලෙස ගුණ කළ හැක."
+    },
+    {
+      "slideNumber": 14,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 2: (x - y)³",
+      "steps": [
+        "(x - y)³ = (x - y)(x - y)²",
+        "(x - y)² = x² - 2xy + y²",
+        "(x - y)(x² - 2xy + y²) ලෙස ගුණ කරන්න.",
+        "= x³ - 2x²y + xy² - x²y + 2xy² - y³",
+        "= x³ - 3x²y + 3xy² - y³"
+      ],
+      "answer": "(x - y)³ = x³ - 3x²y + 3xy² - y³"
+    },
+    {
+      "slideNumber": 15,
+      "slideType": "concept",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "(x - y)³ විහිදීමට තවත් ක්‍රමයක්",
+      "content": "Write x - y as x + (-y), then use the same cube-of-a-binomial pattern.",
+      "steps": [
+        "(x - y)³ = {x + (-y)}³",
+        "= x³ + 3x²(-y) + 3x(-y)² + (-y)³",
+        "= x³ - 3x²y + 3xy² - y³"
+      ],
+      "answer": "x³ - 3x²y + 3xy² - y³"
+    },
+    {
+      "slideNumber": 16,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "වෙනසක ඝන සඳහා උදාහරණ",
+      "examples": [
+        {
+          "expression": "(m - n)³",
+          "answer": "m³ - 3m²n + 3mn² - n³"
+        },
+        {
+          "expression": "(p - q)³",
+          "answer": "p³ - 3p²q + 3pq² - q³"
+        }
+      ]
+    },
+    {
+      "slideNumber": 17,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 3: (x + 5)³",
+      "steps": [
+        "(x + 5)³ = x³ + 3x² × 5 + 3x × 5² + 5³",
+        "= x³ + 15x² + 75x + 125"
+      ],
+      "answer": "x³ + 15x² + 75x + 125"
+    },
+    {
+      "slideNumber": 18,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 4: (1 + x)³",
+      "steps": [
+        "(1 + x)³ = 1³ + 3 × 1² × x + 3 × 1 × x² + x³",
+        "= 1 + 3x + 3x² + x³"
+      ],
+      "answer": "1 + 3x + 3x² + x³"
+    },
+    {
+      "slideNumber": 19,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 5: (y - 4)³",
+      "steps": [
+        "(y - 4)³ = y³ + 3y² × (-4) + 3y × (-4)² + (-4)³",
+        "= y³ - 12y² + 48y - 64"
+      ],
+      "answer": "y³ - 12y² + 48y - 64"
+    },
+    {
+      "slideNumber": 20,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 6: (5 - a)³",
+      "steps": [
+        "(5 - a)³ = 5³ - 3 × 5² × a + 3 × 5 × a² - a³",
+        "= 125 - 75a + 15a² - a³"
+      ],
+      "answer": "125 - 75a + 15a² - a³"
+    },
+    {
+      "slideNumber": 21,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 7: (-2 + a)³",
+      "steps": [
+        "(-2 + a)³ = (-2)³ + 3 × (-2)² × a + 3 × (-2) × a² + a³",
+        "= -8 + 12a - 6a² + a³"
+      ],
+      "answer": "-8 + 12a - 6a² + a³"
+    },
+    {
+      "slideNumber": 22,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 8: (-3 - b)³",
+      "steps": [
+        "(-3 - b)³ = (-3)³ + 3 × (-3)² × (-b) + 3 × (-3) × (-b)² + (-b)³",
+        "= -27 - 27b - 9b² - b³"
+      ],
+      "answer": "-27 - 27b - 9b² - b³"
+    },
+    {
+      "slideNumber": 23,
+      "slideType": "example",
+      "subtopicId": "cube-of-a-binomial-expression",
+      "title": "උදාහරණය 8: විකල්ප ක්‍රමය",
+      "steps": [
+        "[-1(3 + b)]³ = (-1)³(3 + b)³",
+        "= -1(27 + 27b + 9b² + b³)",
+        "= -27 - 27b - 9b² - b³"
+      ],
+      "answer": "-27 - 27b - 9b² - b³"
+    }
+  ]
+}

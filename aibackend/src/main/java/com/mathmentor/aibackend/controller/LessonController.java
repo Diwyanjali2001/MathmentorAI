@@ -1,13 +1,14 @@
 package com.mathmentor.aibackend.controller;
 
-import com.mathmentor.aibackend.dto.lesson.LessonRequest;
-import com.mathmentor.aibackend.dto.lesson.LessonResponse;
-import com.mathmentor.aibackend.dto.lesson.LessonSearchRequest;
+import com.mathmentor.aibackend.entity.Lesson;
+import com.mathmentor.aibackend.entity.LessonContent;
+import com.mathmentor.aibackend.repository.LessonContentRepository;
+import com.mathmentor.aibackend.repository.LessonRepository;
 import com.mathmentor.aibackend.service.LessonService;
+import com.mathmentor.aibackend.dto.lesson.LessonResponse;
 
 import lombok.RequiredArgsConstructor;
 
-import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -16,55 +17,24 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/lessons")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "*")
 public class LessonController {
+
+    private final LessonRepository lessonRepository;
+
+    private final LessonContentRepository lessonContentRepository;
 
     private final LessonService lessonService;
 
 
     // =========================================================
-    // CREATE LESSON
-    // =========================================================
-    //
-    // POST /api/lessons
-    //
-    // Example:
-    //
-    // {
-    //     "title": "Introduction to Algebra",
-    //     "description": "Basic algebra concepts",
-    //     "subtopicId": 1
-    // }
-    //
-    // =========================================================
-
-    @PostMapping
-    public ResponseEntity<LessonResponse> createLesson(
-            @RequestBody LessonRequest request
-    ) {
-
-        LessonResponse response =
-                lessonService.createLesson(request);
-
-        return ResponseEntity
-                .status(HttpStatus.CREATED)
-                .body(response);
-    }
-
-
-    // =========================================================
     // GET ALL LESSONS
-    // =========================================================
-    //
-    // GET /api/lessons
-    //
     // =========================================================
 
     @GetMapping
-    public ResponseEntity<List<LessonResponse>>
-    getAllLessons() {
+    public ResponseEntity<List<Lesson>> getAllLessons() {
 
-        List<LessonResponse> lessons =
-                lessonService.getAllLessons();
+        List<Lesson> lessons = lessonRepository.findAll();
 
         return ResponseEntity.ok(lessons);
     }
@@ -73,118 +43,141 @@ public class LessonController {
     // =========================================================
     // GET LESSON BY ID
     // =========================================================
-    //
-    // GET /api/lessons/{lessonId}
-    //
-    // =========================================================
 
     @GetMapping("/{lessonId}")
-    public ResponseEntity<LessonResponse> getLessonById(
+    public ResponseEntity<?> getLessonById(
             @PathVariable Long lessonId
     ) {
 
-        LessonResponse response =
-                lessonService.getLessonById(lessonId);
-
-        return ResponseEntity.ok(response);
-    }
-
-
-    // =========================================================
-    // GET LESSONS BY SUBTOPIC
-    // =========================================================
-    //
-    // GET /api/lessons/subtopic/{subtopicId}
-    //
-    // =========================================================
-
-    @GetMapping("/subtopic/{subtopicId}")
-    public ResponseEntity<List<LessonResponse>>
-    getLessonsBySubtopic(
-            @PathVariable Long subtopicId
-    ) {
-
-        List<LessonResponse> lessons =
-                lessonService.getLessonsBySubtopic(
-                        subtopicId
+        return lessonRepository.findById(lessonId)
+                .map(lesson -> ResponseEntity.ok(lesson))
+                .orElseGet(() ->
+                        ResponseEntity.notFound().build()
                 );
-
-        return ResponseEntity.ok(lessons);
     }
 
 
     // =========================================================
-    // SEARCH LESSONS
-    // =========================================================
-    //
-    // POST /api/lessons/search
-    //
-    // Example:
-    //
-    // {
-    //     "keyword": "algebra",
-    //     "gradeId": 1,
-    //     "subjectId": 1,
-    //     "topicId": 1,
-    //     "subtopicId": 1
-    // }
-    //
+    // GET LESSON CONTENT
     // =========================================================
 
-    @PostMapping("/search")
-    public ResponseEntity<List<LessonResponse>>
-    searchLessons(
-            @RequestBody LessonSearchRequest request
+    @GetMapping("/{lessonId}/content")
+    public ResponseEntity<?> getLessonContent(
+            @PathVariable Long lessonId
     ) {
 
-        List<LessonResponse> lessons =
-                lessonService.searchLessons(request);
+        if (!lessonRepository.existsById(lessonId)) {
+            return ResponseEntity.notFound().build();
+        }
 
-        return ResponseEntity.ok(lessons);
+        List<LessonContent> contents =
+                lessonContentRepository
+                        .findByLessonIdOrderByContentOrderAsc(lessonId);
+
+        return ResponseEntity.ok(contents);
+    }
+
+
+    // =========================================================
+    // GET LESSON + CONTENT
+    // =========================================================
+
+    @GetMapping("/{lessonId}/full")
+    public ResponseEntity<?> getFullLesson(
+            @PathVariable Long lessonId
+    ) {
+
+        return lessonRepository.findById(lessonId)
+                .map(lesson -> {
+
+                    List<LessonContent> contents =
+                            lessonContentRepository
+                                    .findByLessonIdOrderByContentOrderAsc(
+                                            lessonId
+                                    );
+
+                    lesson.setContents(contents);
+
+                    return ResponseEntity.ok(lesson);
+                })
+                .orElseGet(() ->
+                        ResponseEntity.notFound().build()
+                );
+    }
+
+
+    // =========================================================
+    // CREATE LESSON
+    // =========================================================
+
+    @PostMapping
+    public ResponseEntity<Lesson> createLesson(
+            @RequestBody Lesson lesson
+    ) {
+
+        Lesson savedLesson =
+                lessonRepository.save(lesson);
+
+        return ResponseEntity.ok(savedLesson);
     }
 
 
     // =========================================================
     // UPDATE LESSON
     // =========================================================
-    //
-    // PUT /api/lessons/{lessonId}
-    //
-    // =========================================================
 
     @PutMapping("/{lessonId}")
-    public ResponseEntity<LessonResponse> updateLesson(
+    public ResponseEntity<?> updateLesson(
             @PathVariable Long lessonId,
-            @RequestBody LessonRequest request
+            @RequestBody Lesson updatedLesson
     ) {
 
-        LessonResponse response =
-                lessonService.updateLesson(
-                        lessonId,
-                        request
-                );
+        return lessonRepository.findById(lessonId)
+                .map(existingLesson -> {
 
-        return ResponseEntity.ok(response);
+                    existingLesson.setTitle(
+                            updatedLesson.getTitle()
+                    );
+
+                    existingLesson.setDescription(
+                            updatedLesson.getDescription()
+                    );
+
+                    if (updatedLesson.getSubtopic() != null) {
+
+                        existingLesson.setSubtopic(
+                                updatedLesson.getSubtopic()
+                        );
+                    }
+
+                    Lesson savedLesson =
+                            lessonRepository.save(existingLesson);
+
+                    return ResponseEntity.ok(savedLesson);
+                })
+                .orElseGet(() ->
+                        ResponseEntity.notFound().build()
+                );
     }
 
 
     // =========================================================
     // DELETE LESSON
     // =========================================================
-    //
-    // DELETE /api/lessons/{lessonId}
-    //
-    // =========================================================
 
     @DeleteMapping("/{lessonId}")
-    public ResponseEntity<String> deleteLesson(
+    public ResponseEntity<?> deleteLesson(
             @PathVariable Long lessonId
     ) {
 
-        lessonService.deleteLesson(lessonId);
+        if (!lessonRepository.existsById(lessonId)) {
+            return ResponseEntity.notFound().build();
+        }
+
+        lessonRepository.deleteById(lessonId);
 
         return ResponseEntity.ok(
-                "Lesson deleted successfully."
+                "Lesson deleted successfully"
         );
     }
 
@@ -192,19 +185,56 @@ public class LessonController {
     // =========================================================
     // CHECK LESSON EXISTS
     // =========================================================
-    //
-    // GET /api/lessons/{lessonId}/exists
-    //
-    // =========================================================
 
     @GetMapping("/{lessonId}/exists")
     public ResponseEntity<Boolean> lessonExists(
             @PathVariable Long lessonId
     ) {
 
-        boolean exists =
-                lessonService.lessonExists(lessonId);
-
-        return ResponseEntity.ok(exists);
+        return ResponseEntity.ok(
+                lessonRepository.existsById(lessonId)
+        );
     }
+
+
+    // =========================================================
+    // IMPORT AI LESSON INTO DATABASE
+    // =========================================================
+
+//     @PostMapping("/ai/import")
+//     public ResponseEntity<?> importAILesson(
+
+//             @RequestParam String lessonId,
+
+//             @RequestParam Integer grade,
+
+//             @RequestParam String subject,
+
+//             @RequestParam String language,
+
+//             @RequestParam Long subtopicId
+
+//     ) {
+
+//         try {
+
+//             LessonResponse response =
+//                     lessonService.importAILessonToDatabase(
+//                             lessonId,
+//                             grade,
+//                             subject,
+//                             language,
+//                             subtopicId
+//                     );
+
+//             return ResponseEntity.ok(response);
+
+//         } catch (Exception e) {
+
+//             return ResponseEntity
+//                     .badRequest()
+//                     .body(e.getMessage());
+//         }
+//     }
+
 }

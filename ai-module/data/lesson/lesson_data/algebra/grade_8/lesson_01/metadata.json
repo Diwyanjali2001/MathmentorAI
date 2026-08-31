@@ -1,0 +1,18 @@
+{
+  "lessonId": "alg-g8-lesson-01",
+  "grade": 8,
+  "subjectId": "mathematics",
+  "subject": "Mathematics",
+  "topicId": "algebra",
+  "topic": "Algebra",
+  "lessonNumber": 1,
+  "title": "Algebraic Expressions",
+  "languages": [
+    "en",
+    "si"
+  ],
+  "availableLanguages": {
+    "en": true,
+    "si": true
+  }
+}

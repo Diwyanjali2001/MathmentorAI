@@ -14,4 +14,5 @@ public class RegisterRequest {
     private String password;
     private Long gradeId;
     private String language;
+    private String role;
 }
